@@ -1,0 +1,2739 @@
+[
+  {
+    "id": 1,
+    "english": "ability",
+    "phonetic": "/əˈbɪləti/",
+    "chinese": "能力",
+    "type": "单词"
+  },
+  {
+    "id": 2,
+    "english": "absent",
+    "phonetic": "/ˈæbsənt/",
+    "chinese": "缺席的；不在的",
+    "type": "单词"
+  },
+  {
+    "id": 3,
+    "english": "accept",
+    "phonetic": "/əkˈsept/",
+    "chinese": "接受",
+    "type": "单词"
+  },
+  {
+    "id": 4,
+    "english": "accident",
+    "phonetic": "/ˈæksɪdənt/",
+    "chinese": "事故；意外",
+    "type": "单词"
+  },
+  {
+    "id": 5,
+    "english": "achieve",
+    "phonetic": "/əˈtʃiːv/",
+    "chinese": "实现；取得",
+    "type": "单词"
+  },
+  {
+    "id": 6,
+    "english": "achievement",
+    "phonetic": "/əˈtʃiːvmənt/",
+    "chinese": "成就；成绩",
+    "type": "单词"
+  },
+  {
+    "id": 7,
+    "english": "active",
+    "phonetic": "/ˈæktɪv/",
+    "chinese": "积极的；活跃的",
+    "type": "单词"
+  },
+  {
+    "id": 8,
+    "english": "advantage",
+    "phonetic": "/ədˈvɑːntɪdʒ/",
+    "chinese": "优势；有利条件",
+    "type": "单词"
+  },
+  {
+    "id": 9,
+    "english": "advertisement",
+    "phonetic": "/ədˈvɜːtɪsmənt/",
+    "chinese": "广告",
+    "type": "单词"
+  },
+  {
+    "id": 10,
+    "english": "afford",
+    "phonetic": "/əˈfɔːd/",
+    "chinese": "买得起；承担得起",
+    "type": "单词"
+  },
+  {
+    "id": 11,
+    "english": "alive",
+    "phonetic": "/əˈlaɪv/",
+    "chinese": "活着的；有生气的",
+    "type": "单词"
+  },
+  {
+    "id": 12,
+    "english": "announce",
+    "phonetic": "/əˈnaʊns/",
+    "chinese": "宣布；宣告",
+    "type": "单词"
+  },
+  {
+    "id": 13,
+    "english": "ancient",
+    "phonetic": "/ˈeɪnʃənt/",
+    "chinese": "古代的；古老的",
+    "type": "单词"
+  },
+  {
+    "id": 14,
+    "english": "anybody",
+    "phonetic": "/ˈenibɒdi/",
+    "chinese": "任何人",
+    "type": "单词"
+  },
+  {
+    "id": 15,
+    "english": "anywhere",
+    "phonetic": "/ˈeniweə(r)/",
+    "chinese": "任何地方",
+    "type": "单词"
+  },
+  {
+    "id": 16,
+    "english": "appear",
+    "phonetic": "/əˈpɪə(r)/",
+    "chinese": "出现；显得",
+    "type": "单词"
+  },
+  {
+    "id": 17,
+    "english": "appreciate",
+    "phonetic": "/əˈpriːʃieɪt/",
+    "chinese": "感激；欣赏",
+    "type": "单词"
+  },
+  {
+    "id": 18,
+    "english": "attention",
+    "phonetic": "/əˈtenʃn/",
+    "chinese": "注意；关注",
+    "type": "单词"
+  },
+  {
+    "id": 19,
+    "english": "audience",
+    "phonetic": "/ˈɔːdiəns/",
+    "chinese": "观众；听众",
+    "type": "单词"
+  },
+  {
+    "id": 20,
+    "english": "awake",
+    "phonetic": "/əˈweɪk/",
+    "chinese": "醒着的",
+    "type": "单词"
+  },
+  {
+    "id": 21,
+    "english": "background",
+    "phonetic": "/ˈbækɡraʊnd/",
+    "chinese": "背景",
+    "type": "单词"
+  },
+  {
+    "id": 22,
+    "english": "bark",
+    "phonetic": "/bɑːk/",
+    "chinese": "吠叫；树皮",
+    "type": "单词"
+  },
+  {
+    "id": 23,
+    "english": "behave",
+    "phonetic": "/bɪˈheɪv/",
+    "chinese": "表现；举止",
+    "type": "单词"
+  },
+  {
+    "id": 24,
+    "english": "behaviour",
+    "phonetic": "/bɪˈheɪvjə(r)/",
+    "chinese": "行为；举止",
+    "type": "单词"
+  },
+  {
+    "id": 25,
+    "english": "believe",
+    "phonetic": "/bɪˈliːv/",
+    "chinese": "相信；认为",
+    "type": "单词"
+  },
+  {
+    "id": 26,
+    "english": "belong",
+    "phonetic": "/bɪˈlɒŋ/",
+    "chinese": "属于",
+    "type": "单词"
+  },
+  {
+    "id": 27,
+    "english": "blouse",
+    "phonetic": "/blaʊz/",
+    "chinese": "女式衬衫",
+    "type": "单词"
+  },
+  {
+    "id": 28,
+    "english": "boil",
+    "phonetic": "/bɔɪl/",
+    "chinese": "煮沸；烧开",
+    "type": "单词"
+  },
+  {
+    "id": 29,
+    "english": "boss",
+    "phonetic": "/bɒs/",
+    "chinese": "老板；上司",
+    "type": "单词"
+  },
+  {
+    "id": 30,
+    "english": "bowl",
+    "phonetic": "/bəʊl/",
+    "chinese": "碗",
+    "type": "单词"
+  },
+  {
+    "id": 31,
+    "english": "brave",
+    "phonetic": "/breɪv/",
+    "chinese": "勇敢的",
+    "type": "单词"
+  },
+  {
+    "id": 32,
+    "english": "cancel",
+    "phonetic": "/ˈkænsl/",
+    "chinese": "取消；撤销",
+    "type": "单词"
+  },
+  {
+    "id": 33,
+    "english": "capital",
+    "phonetic": "/ˈkæpɪtl/",
+    "chinese": "首都；资本",
+    "type": "单词"
+  },
+  {
+    "id": 34,
+    "english": "careless",
+    "phonetic": "/ˈkeələs/",
+    "chinese": "粗心的",
+    "type": "单词"
+  },
+  {
+    "id": 35,
+    "english": "cartoon",
+    "phonetic": "/kɑːˈtuːn/",
+    "chinese": "卡通；动画片",
+    "type": "单词"
+  },
+  {
+    "id": 36,
+    "english": "cause",
+    "phonetic": "/kɔːz/",
+    "chinese": "导致；原因",
+    "type": "单词"
+  },
+  {
+    "id": 37,
+    "english": "ceremony",
+    "phonetic": "/ˈserəməni/",
+    "chinese": "典礼；仪式",
+    "type": "单词"
+  },
+  {
+    "id": 38,
+    "english": "certain",
+    "phonetic": "/ˈsɜːtn/",
+    "chinese": "确定的；无疑的",
+    "type": "单词"
+  },
+  {
+    "id": 39,
+    "english": "chain",
+    "phonetic": "/tʃeɪn/",
+    "chinese": "链条；锁链",
+    "type": "单词"
+  },
+  {
+    "id": 40,
+    "english": "chance",
+    "phonetic": "/tʃɑːns/",
+    "chinese": "机会；可能性",
+    "type": "单词"
+  },
+  {
+    "id": 41,
+    "english": "cheat",
+    "phonetic": "/tʃiːt/",
+    "chinese": "欺骗；作弊",
+    "type": "单词"
+  },
+  {
+    "id": 42,
+    "english": "check",
+    "phonetic": "/tʃek/",
+    "chinese": "检查；核对",
+    "type": "单词"
+  },
+  {
+    "id": 43,
+    "english": "chemistry",
+    "phonetic": "/ˈkemɪstri/",
+    "chinese": "化学",
+    "type": "单词"
+  },
+  {
+    "id": 44,
+    "english": "choice",
+    "phonetic": "/tʃɔɪs/",
+    "chinese": "选择",
+    "type": "单词"
+  },
+  {
+    "id": 45,
+    "english": "circle",
+    "phonetic": "/ˈsɜːkl/",
+    "chinese": "圆圈；圈出",
+    "type": "单词"
+  },
+  {
+    "id": 46,
+    "english": "coast",
+    "phonetic": "/kəʊst/",
+    "chinese": "海岸",
+    "type": "单词"
+  },
+  {
+    "id": 47,
+    "english": "coin",
+    "phonetic": "/kɔɪn/",
+    "chinese": "硬币",
+    "type": "单词"
+  },
+  {
+    "id": 48,
+    "english": "communicate",
+    "phonetic": "/kəˈmjuːnɪkeɪt/",
+    "chinese": "交流；沟通",
+    "type": "单词"
+  },
+  {
+    "id": 49,
+    "english": "community",
+    "phonetic": "/kəˈmjuːnəti/",
+    "chinese": "社区",
+    "type": "单词"
+  },
+  {
+    "id": 50,
+    "english": "compare",
+    "phonetic": "/kəmˈpeə(r)/",
+    "chinese": "比较",
+    "type": "单词"
+  },
+  {
+    "id": 51,
+    "english": "compete",
+    "phonetic": "/kəmˈpiːt/",
+    "chinese": "竞争；比赛",
+    "type": "单词"
+  },
+  {
+    "id": 52,
+    "english": "concert",
+    "phonetic": "/ˈkɒnsət/",
+    "chinese": "音乐会",
+    "type": "单词"
+  },
+  {
+    "id": 53,
+    "english": "connect",
+    "phonetic": "/kəˈnekt/",
+    "chinese": "连接；联系",
+    "type": "单词"
+  },
+  {
+    "id": 54,
+    "english": "consider",
+    "phonetic": "/kənˈsɪdə(r)/",
+    "chinese": "考虑；认为",
+    "type": "单词"
+  },
+  {
+    "id": 55,
+    "english": "continue",
+    "phonetic": "/kənˈtɪnjuː/",
+    "chinese": "继续",
+    "type": "单词"
+  },
+  {
+    "id": 56,
+    "english": "control",
+    "phonetic": "/kənˈtrəʊl/",
+    "chinese": "控制；管理",
+    "type": "单词"
+  },
+  {
+    "id": 57,
+    "english": "convenient",
+    "phonetic": "/kənˈviːniənt/",
+    "chinese": "方便的",
+    "type": "单词"
+  },
+  {
+    "id": 58,
+    "english": "corner",
+    "phonetic": "/ˈkɔːnə(r)/",
+    "chinese": "角落；拐角",
+    "type": "单词"
+  },
+  {
+    "id": 59,
+    "english": "cost",
+    "phonetic": "/kɒst/",
+    "chinese": "花费；价钱",
+    "type": "单词"
+  },
+  {
+    "id": 60,
+    "english": "courage",
+    "phonetic": "/ˈkʌrɪdʒ/",
+    "chinese": "勇气",
+    "type": "单词"
+  },
+  {
+    "id": 61,
+    "english": "create",
+    "phonetic": "/kriˈeɪt/",
+    "chinese": "创造；创建",
+    "type": "单词"
+  },
+  {
+    "id": 62,
+    "english": "customer",
+    "phonetic": "/ˈkʌstəmə(r)/",
+    "chinese": "顾客",
+    "type": "单词"
+  },
+  {
+    "id": 63,
+    "english": "dare",
+    "phonetic": "/deə(r)/",
+    "chinese": "敢于；胆敢",
+    "type": "单词"
+  },
+  {
+    "id": 64,
+    "english": "dead",
+    "phonetic": "/ded/",
+    "chinese": "死的；失去生命的",
+    "type": "单词"
+  },
+  {
+    "id": 65,
+    "english": "deal",
+    "phonetic": "/diːl/",
+    "chinese": "处理；交易",
+    "type": "单词"
+  },
+  {
+    "id": 66,
+    "english": "doubt",
+    "phonetic": "/daʊt/",
+    "chinese": "怀疑；不相信",
+    "type": "单词"
+  },
+  {
+    "id": 67,
+    "english": "discover",
+    "phonetic": "/dɪˈskʌvə(r)/",
+    "chinese": "发现；发觉",
+    "type": "单词"
+  },
+  {
+    "id": 68,
+    "english": "discussion",
+    "phonetic": "/dɪˈskʌʃn/",
+    "chinese": "讨论；商讨",
+    "type": "单词"
+  },
+  {
+    "id": 69,
+    "english": "divide",
+    "phonetic": "/dɪˈvaɪd/",
+    "chinese": "分开；划分",
+    "type": "单词"
+  },
+  {
+    "id": 70,
+    "english": "doubtful",
+    "phonetic": "/ˈdaʊtfl/",
+    "chinese": "怀疑的",
+    "type": "单词"
+  },
+  {
+    "id": 71,
+    "english": "electric",
+    "phonetic": "/ɪˈlektrɪk/",
+    "chinese": "电的；电动的",
+    "type": "单词"
+  },
+  {
+    "id": 72,
+    "english": "electronic",
+    "phonetic": "/ɪˌlekˈtrɒnɪk/",
+    "chinese": "电子的",
+    "type": "单词"
+  },
+  {
+    "id": 73,
+    "english": "empty",
+    "phonetic": "/ˈempti/",
+    "chinese": "空的；倒空",
+    "type": "单词"
+  },
+  {
+    "id": 74,
+    "english": "endangered",
+    "phonetic": "/ɪnˈdeɪndʒəd/",
+    "chinese": "濒临灭绝的",
+    "type": "单词"
+  },
+  {
+    "id": 75,
+    "english": "enemy",
+    "phonetic": "/ˈenəmi/",
+    "chinese": "敌人",
+    "type": "单词"
+  },
+  {
+    "id": 76,
+    "english": "energy",
+    "phonetic": "/ˈenədʒi/",
+    "chinese": "能量；精力",
+    "type": "单词"
+  },
+  {
+    "id": 77,
+    "english": "environment",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "chinese": "环境",
+    "type": "单词"
+  },
+  {
+    "id": 78,
+    "english": "express",
+    "phonetic": "/ɪkˈspres/",
+    "chinese": "表达；表示",
+    "type": "单词"
+  },
+  {
+    "id": 79,
+    "english": "fair",
+    "phonetic": "/feə(r)/",
+    "chinese": "公平的；合理的",
+    "type": "单词"
+  },
+  {
+    "id": 80,
+    "english": "fairy",
+    "phonetic": "/ˈfeəri/",
+    "chinese": "仙女；小精灵",
+    "type": "单词"
+  },
+  {
+    "id": 81,
+    "english": "fetch",
+    "phonetic": "/fetʃ/",
+    "chinese": "取来；拿来",
+    "type": "单词"
+  },
+  {
+    "id": 82,
+    "english": "fool",
+    "phonetic": "/fuːl/",
+    "chinese": "愚弄；傻瓜",
+    "type": "单词"
+  },
+  {
+    "id": 83,
+    "english": "force",
+    "phonetic": "/fɔːs/",
+    "chinese": "强迫；力量",
+    "type": "单词"
+  },
+  {
+    "id": 84,
+    "english": "form",
+    "phonetic": "/fɔːm/",
+    "chinese": "形式；表格",
+    "type": "单词"
+  },
+  {
+    "id": 85,
+    "english": "fresh",
+    "phonetic": "/freʃ/",
+    "chinese": "新鲜的",
+    "type": "单词"
+  },
+  {
+    "id": 86,
+    "english": "general",
+    "phonetic": "/ˈdʒenrəl/",
+    "chinese": "普遍的；总的",
+    "type": "单词"
+  },
+  {
+    "id": 87,
+    "english": "gentleman",
+    "phonetic": "/ˈdʒentlmən/",
+    "chinese": "绅士；先生",
+    "type": "单词"
+  },
+  {
+    "id": 88,
+    "english": "gift",
+    "phonetic": "/ɡɪft/",
+    "chinese": "礼物；天赋",
+    "type": "单词"
+  },
+  {
+    "id": 89,
+    "english": "glove",
+    "phonetic": "/ɡlʌv/",
+    "chinese": "手套",
+    "type": "单词"
+  },
+  {
+    "id": 90,
+    "english": "guard",
+    "phonetic": "/ɡɑːd/",
+    "chinese": "守卫；保卫",
+    "type": "单词"
+  },
+  {
+    "id": 91,
+    "english": "hug",
+    "phonetic": "/hʌɡ/",
+    "chinese": "拥抱",
+    "type": "单词"
+  },
+  {
+    "id": 92,
+    "english": "humorous",
+    "phonetic": "/ˈhjuːmərəs/",
+    "chinese": "幽默的",
+    "type": "单词"
+  },
+  {
+    "id": 93,
+    "english": "insect",
+    "phonetic": "/ˈɪnsekt/",
+    "chinese": "昆虫",
+    "type": "单词"
+  },
+  {
+    "id": 94,
+    "english": "instruction",
+    "phonetic": "/ɪnˈstrʌkʃn/",
+    "chinese": "指示；说明",
+    "type": "单词"
+  },
+  {
+    "id": 95,
+    "english": "introduce",
+    "phonetic": "/ˌɪntrəˈdjuːs/",
+    "chinese": "介绍",
+    "type": "单词"
+  },
+  {
+    "id": 96,
+    "english": "invent",
+    "phonetic": "/ɪnˈvent/",
+    "chinese": "发明；创造",
+    "type": "单词"
+  },
+  {
+    "id": 97,
+    "english": "invention",
+    "phonetic": "/ɪnˈvenʃn/",
+    "chinese": "发明物；发明",
+    "type": "单词"
+  },
+  {
+    "id": 98,
+    "english": "invite",
+    "phonetic": "/ɪnˈvaɪt/",
+    "chinese": "邀请",
+    "type": "单词"
+  },
+  {
+    "id": 99,
+    "english": "iron",
+    "phonetic": "/ˈaɪən/",
+    "chinese": "铁；熨斗",
+    "type": "单词"
+  },
+  {
+    "id": 100,
+    "english": "journey",
+    "phonetic": "/ˈdʒɜːni/",
+    "chinese": "旅行；行程",
+    "type": "单词"
+  },
+  {
+    "id": 101,
+    "english": "kick",
+    "phonetic": "/kɪk/",
+    "chinese": "踢",
+    "type": "单词"
+  },
+  {
+    "id": 102,
+    "english": "kiss",
+    "phonetic": "/kɪs/",
+    "chinese": "亲吻",
+    "type": "单词"
+  },
+  {
+    "id": 103,
+    "english": "knock",
+    "phonetic": "/nɒk/",
+    "chinese": "敲；撞击",
+    "type": "单词"
+  },
+  {
+    "id": 104,
+    "english": "lab",
+    "phonetic": "/læb/",
+    "chinese": "实验室",
+    "type": "单词"
+  },
+  {
+    "id": 105,
+    "english": "litter",
+    "phonetic": "/ˈlɪtə(r)/",
+    "chinese": "垃圾；乱扔",
+    "type": "单词"
+  },
+  {
+    "id": 106,
+    "english": "local",
+    "phonetic": "/ˈləʊkl/",
+    "chinese": "当地的；本地的",
+    "type": "单词"
+  },
+  {
+    "id": 107,
+    "english": "lock",
+    "phonetic": "/lɒk/",
+    "chinese": "锁；锁住",
+    "type": "单词"
+  },
+  {
+    "id": 108,
+    "english": "magic",
+    "phonetic": "/ˈmædʒɪk/",
+    "chinese": "有魔力的；魔法",
+    "type": "单词"
+  },
+  {
+    "id": 109,
+    "english": "manner",
+    "phonetic": "/ˈmænə(r)/",
+    "chinese": "方式；礼貌",
+    "type": "单词"
+  },
+  {
+    "id": 110,
+    "english": "mark",
+    "phonetic": "/mɑːk/",
+    "chinese": "标记；分数",
+    "type": "单词"
+  },
+  {
+    "id": 111,
+    "english": "medical",
+    "phonetic": "/ˈmedɪkl/",
+    "chinese": "医学的；医疗的",
+    "type": "单词"
+  },
+  {
+    "id": 112,
+    "english": "memory",
+    "phonetic": "/ˈmeməri/",
+    "chinese": "记忆；记忆力",
+    "type": "单词"
+  },
+  {
+    "id": 113,
+    "english": "mention",
+    "phonetic": "/ˈmenʃn/",
+    "chinese": "提到；说起",
+    "type": "单词"
+  },
+  {
+    "id": 114,
+    "english": "metal",
+    "phonetic": "/ˈmetl/",
+    "chinese": "金属",
+    "type": "单词"
+  },
+  {
+    "id": 115,
+    "english": "mirror",
+    "phonetic": "/ˈmɪrə(r)/",
+    "chinese": "镜子",
+    "type": "单词"
+  },
+  {
+    "id": 116,
+    "english": "mistake",
+    "phonetic": "/mɪˈsteɪk/",
+    "chinese": "错误；弄错",
+    "type": "单词"
+  },
+  {
+    "id": 117,
+    "english": "modest",
+    "phonetic": "/ˈmɒdɪst/",
+    "chinese": "谦虚的",
+    "type": "单词"
+  },
+  {
+    "id": 118,
+    "english": "nod",
+    "phonetic": "/nɒd/",
+    "chinese": "点头",
+    "type": "单词"
+  },
+  {
+    "id": 119,
+    "english": "nobody",
+    "phonetic": "/ˈnəʊbədi/",
+    "chinese": "没有人",
+    "type": "单词"
+  },
+  {
+    "id": 120,
+    "english": "northern",
+    "phonetic": "/ˈnɔːðən/",
+    "chinese": "北方的",
+    "type": "单词"
+  },
+  {
+    "id": 121,
+    "english": "nurse",
+    "phonetic": "/nɜːs/",
+    "chinese": "护士",
+    "type": "单词"
+  },
+  {
+    "id": 122,
+    "english": "object",
+    "phonetic": "/ˈɒbdʒɪkt/",
+    "chinese": "物体；目标",
+    "type": "单词"
+  },
+  {
+    "id": 123,
+    "english": "occur",
+    "phonetic": "/əˈkɜː(r)/",
+    "chinese": "发生；出现",
+    "type": "单词"
+  },
+  {
+    "id": 124,
+    "english": "offer",
+    "phonetic": "/ˈɒfə(r)/",
+    "chinese": "主动提供；提议",
+    "type": "单词"
+  },
+  {
+    "id": 125,
+    "english": "opposite",
+    "phonetic": "/ˈɒpəzɪt/",
+    "chinese": "相反的；对面",
+    "type": "单词"
+  },
+  {
+    "id": 126,
+    "english": "pale",
+    "phonetic": "/peɪl/",
+    "chinese": "苍白的；灰白的",
+    "type": "单词"
+  },
+  {
+    "id": 127,
+    "english": "pardon",
+    "phonetic": "/ˈpɑːdn/",
+    "chinese": "原谅；宽恕",
+    "type": "单词"
+  },
+  {
+    "id": 128,
+    "english": "patient",
+    "phonetic": "/ˈpeɪʃnt/",
+    "chinese": "耐心的；病人",
+    "type": "单词"
+  },
+  {
+    "id": 129,
+    "english": "pencil-box",
+    "phonetic": "/ˈpensl bɒks/",
+    "chinese": "铅笔盒",
+    "type": "单词"
+  },
+  {
+    "id": 130,
+    "english": "period",
+    "phonetic": "/ˈpɪəriəd/",
+    "chinese": "时期；阶段",
+    "type": "单词"
+  },
+  {
+    "id": 131,
+    "english": "pity",
+    "phonetic": "/ˈpɪti/",
+    "chinese": "遗憾；同情",
+    "type": "单词"
+  },
+  {
+    "id": 132,
+    "english": "plastic",
+    "phonetic": "/ˈplæstɪk/",
+    "chinese": "塑料；塑料的",
+    "type": "单词"
+  },
+  {
+    "id": 133,
+    "english": "pollute",
+    "phonetic": "/pəˈluːt/",
+    "chinese": "污染",
+    "type": "单词"
+  },
+  {
+    "id": 134,
+    "english": "pollution",
+    "phonetic": "/pəˈluːʃn/",
+    "chinese": "污染",
+    "type": "单词"
+  },
+  {
+    "id": 135,
+    "english": "postcard",
+    "phonetic": "/ˈpəʊstkɑːd/",
+    "chinese": "明信片",
+    "type": "单词"
+  },
+  {
+    "id": 136,
+    "english": "praise",
+    "phonetic": "/preɪz/",
+    "chinese": "表扬；赞扬",
+    "type": "单词"
+  },
+  {
+    "id": 137,
+    "english": "prepare",
+    "phonetic": "/prɪˈpeə(r)/",
+    "chinese": "准备",
+    "type": "单词"
+  },
+  {
+    "id": 138,
+    "english": "present",
+    "phonetic": "/ˈpreznt/",
+    "chinese": "礼物；现在的",
+    "type": "单词"
+  },
+  {
+    "id": 139,
+    "english": "president",
+    "phonetic": "/ˈprezɪdənt/",
+    "chinese": "总统；主席",
+    "type": "单词"
+  },
+  {
+    "id": 140,
+    "english": "private",
+    "phonetic": "/ˈpraɪvət/",
+    "chinese": "私人的；私密的",
+    "type": "单词"
+  },
+  {
+    "id": 141,
+    "english": "produce",
+    "phonetic": "/prəˈdjuːs/",
+    "chinese": "生产；制造",
+    "type": "单词"
+  },
+  {
+    "id": 142,
+    "english": "program",
+    "phonetic": "/ˈprəʊɡræm/",
+    "chinese": "节目；程序",
+    "type": "单词"
+  },
+  {
+    "id": 143,
+    "english": "project",
+    "phonetic": "/ˈprɒdʒekt/",
+    "chinese": "项目；工程",
+    "type": "单词"
+  },
+  {
+    "id": 144,
+    "english": "pronounce",
+    "phonetic": "/prəˈnaʊns/",
+    "chinese": "发音",
+    "type": "单词"
+  },
+  {
+    "id": 145,
+    "english": "public",
+    "phonetic": "/ˈpʌblɪk/",
+    "chinese": "公共的；公众",
+    "type": "单词"
+  },
+  {
+    "id": 146,
+    "english": "punish",
+    "phonetic": "/ˈpʌnɪʃ/",
+    "chinese": "惩罚",
+    "type": "单词"
+  },
+  {
+    "id": 147,
+    "english": "purple",
+    "phonetic": "/ˈpɜːpl/",
+    "chinese": "紫色；紫色的",
+    "type": "单词"
+  },
+  {
+    "id": 148,
+    "english": "puzzle",
+    "phonetic": "/ˈpʌzl/",
+    "chinese": "谜；难题",
+    "type": "单词"
+  },
+  {
+    "id": 149,
+    "english": "realize",
+    "phonetic": "/ˈriːəlaɪz/",
+    "chinese": "意识到；实现",
+    "type": "单词"
+  },
+  {
+    "id": 150,
+    "english": "recall",
+    "phonetic": "/rɪˈkɔːl/",
+    "chinese": "回忆起；回想起",
+    "type": "单词"
+  },
+  {
+    "id": 151,
+    "english": "receive",
+    "phonetic": "/rɪˈsiːv/",
+    "chinese": "收到；接收",
+    "type": "单词"
+  },
+  {
+    "id": 152,
+    "english": "regret",
+    "phonetic": "/rɪˈɡret/",
+    "chinese": "后悔；懊悔",
+    "type": "单词"
+  },
+  {
+    "id": 153,
+    "english": "reject",
+    "phonetic": "/rɪˈdʒekt/",
+    "chinese": "拒绝；不接受",
+    "type": "单词"
+  },
+  {
+    "id": 154,
+    "english": "relaxed",
+    "phonetic": "/rɪˈlækst/",
+    "chinese": "放松的",
+    "type": "单词"
+  },
+  {
+    "id": 155,
+    "english": "require",
+    "phonetic": "/rɪˈkwaɪə(r)/",
+    "chinese": "需要；要求",
+    "type": "单词"
+  },
+  {
+    "id": 156,
+    "english": "review",
+    "phonetic": "/rɪˈvjuː/",
+    "chinese": "复习；回顾",
+    "type": "单词"
+  },
+  {
+    "id": 157,
+    "english": "risk",
+    "phonetic": "/rɪsk/",
+    "chinese": "风险；冒险",
+    "type": "单词"
+  },
+  {
+    "id": 158,
+    "english": "robot",
+    "phonetic": "/ˈrəʊbɒt/",
+    "chinese": "机器人",
+    "type": "单词"
+  },
+  {
+    "id": 159,
+    "english": "sail",
+    "phonetic": "/seɪl/",
+    "chinese": "航行；起航",
+    "type": "单词"
+  },
+  {
+    "id": 160,
+    "english": "scientific",
+    "phonetic": "/ˌsaɪənˈtɪfɪk/",
+    "chinese": "科学的",
+    "type": "单词"
+  },
+  {
+    "id": 161,
+    "english": "secret",
+    "phonetic": "/ˈsiːkrət/",
+    "chinese": "秘密；秘密的",
+    "type": "单词"
+  },
+  {
+    "id": 162,
+    "english": "seldom",
+    "phonetic": "/ˈseldəm/",
+    "chinese": "很少；不常",
+    "type": "单词"
+  },
+  {
+    "id": 163,
+    "english": "sense",
+    "phonetic": "/sens/",
+    "chinese": "感觉；意识",
+    "type": "单词"
+  },
+  {
+    "id": 164,
+    "english": "separate",
+    "phonetic": "/ˈsepəreɪt/",
+    "chinese": "分离；分开",
+    "type": "单词"
+  },
+  {
+    "id": 165,
+    "english": "silent",
+    "phonetic": "/ˈsaɪlənt/",
+    "chinese": "沉默的",
+    "type": "单词"
+  },
+  {
+    "id": 166,
+    "english": "silly",
+    "phonetic": "/ˈsɪli/",
+    "chinese": "愚蠢的",
+    "type": "单词"
+  },
+  {
+    "id": 167,
+    "english": "sink",
+    "phonetic": "/sɪŋk/",
+    "chinese": "下沉；沉没",
+    "type": "单词"
+  },
+  {
+    "id": 168,
+    "english": "smooth",
+    "phonetic": "/smuːð/",
+    "chinese": "光滑的；平稳的",
+    "type": "单词"
+  },
+  {
+    "id": 169,
+    "english": "social",
+    "phonetic": "/ˈsəʊʃl/",
+    "chinese": "社会的",
+    "type": "单词"
+  },
+  {
+    "id": 170,
+    "english": "sour",
+    "phonetic": "/ˈsaʊə(r)/",
+    "chinese": "酸的",
+    "type": "单词"
+  },
+  {
+    "id": 171,
+    "english": "speech",
+    "phonetic": "/spiːtʃ/",
+    "chinese": "演讲；发言",
+    "type": "单词"
+  },
+  {
+    "id": 172,
+    "english": "spread",
+    "phonetic": "/spred/",
+    "chinese": "传播；展开",
+    "type": "单词"
+  },
+  {
+    "id": 173,
+    "english": "standard",
+    "phonetic": "/ˈstændəd/",
+    "chinese": "标准；规范",
+    "type": "单词"
+  },
+  {
+    "id": 174,
+    "english": "stick",
+    "phonetic": "/stɪk/",
+    "chinese": "粘贴；棍子",
+    "type": "单词"
+  },
+  {
+    "id": 175,
+    "english": "strange",
+    "phonetic": "/streɪndʒ/",
+    "chinese": "奇怪的；陌生的",
+    "type": "单词"
+  },
+  {
+    "id": 176,
+    "english": "stupid",
+    "phonetic": "/ˈstjuːpɪd/",
+    "chinese": "愚蠢的",
+    "type": "单词"
+  },
+  {
+    "id": 177,
+    "english": "succeed",
+    "phonetic": "/səkˈsiːd/",
+    "chinese": "成功",
+    "type": "单词"
+  },
+  {
+    "id": 178,
+    "english": "suggest",
+    "phonetic": "/səˈdʒest/",
+    "chinese": "建议；提议",
+    "type": "单词"
+  },
+  {
+    "id": 179,
+    "english": "suit",
+    "phonetic": "/suːt/",
+    "chinese": "适合；套装",
+    "type": "单词"
+  },
+  {
+    "id": 180,
+    "english": "support",
+    "phonetic": "/səˈpɔːt/",
+    "chinese": "支持；支撑",
+    "type": "单词"
+  },
+  {
+    "id": 181,
+    "english": "suppose",
+    "phonetic": "/səˈpəʊz/",
+    "chinese": "猜想；认为",
+    "type": "单词"
+  },
+  {
+    "id": 182,
+    "english": "surprise",
+    "phonetic": "/səˈpraɪz/",
+    "chinese": "使惊讶；惊喜",
+    "type": "单词"
+  },
+  {
+    "id": 183,
+    "english": "survey",
+    "phonetic": "/ˈsɜːveɪ/",
+    "chinese": "调查",
+    "type": "单词"
+  },
+  {
+    "id": 184,
+    "english": "symbol",
+    "phonetic": "/ˈsɪmbl/",
+    "chinese": "象征；标志",
+    "type": "单词"
+  },
+  {
+    "id": 185,
+    "english": "talent",
+    "phonetic": "/ˈtælənt/",
+    "chinese": "天赋；才能",
+    "type": "单词"
+  },
+  {
+    "id": 186,
+    "english": "task",
+    "phonetic": "/tɑːsk/",
+    "chinese": "任务",
+    "type": "单词"
+  },
+  {
+    "id": 187,
+    "english": "taste",
+    "phonetic": "/teɪst/",
+    "chinese": "品尝；味道",
+    "type": "单词"
+  },
+  {
+    "id": 188,
+    "english": "textbook",
+    "phonetic": "/ˈtekstbʊk/",
+    "chinese": "课本",
+    "type": "单词"
+  },
+  {
+    "id": 189,
+    "english": "thirsty",
+    "phonetic": "/ˈθɜːsti/",
+    "chinese": "口渴的",
+    "type": "单词"
+  },
+  {
+    "id": 190,
+    "english": "throw",
+    "phonetic": "/θrəʊ/",
+    "chinese": "扔；抛",
+    "type": "单词"
+  },
+  {
+    "id": 191,
+    "english": "tiny",
+    "phonetic": "/ˈtaɪni/",
+    "chinese": "极小的",
+    "type": "单词"
+  },
+  {
+    "id": 192,
+    "english": "tool",
+    "phonetic": "/tuːl/",
+    "chinese": "工具",
+    "type": "单词"
+  },
+  {
+    "id": 193,
+    "english": "touch",
+    "phonetic": "/tʌtʃ/",
+    "chinese": "触摸；感动",
+    "type": "单词"
+  },
+  {
+    "id": 194,
+    "english": "trade",
+    "phonetic": "/treɪd/",
+    "chinese": "贸易；交易",
+    "type": "单词"
+  },
+  {
+    "id": 195,
+    "english": "translate",
+    "phonetic": "/trænsˈleɪt/",
+    "chinese": "翻译",
+    "type": "单词"
+  },
+  {
+    "id": 196,
+    "english": "treasure",
+    "phonetic": "/ˈtreʒə(r)/",
+    "chinese": "珍宝；财宝",
+    "type": "单词"
+  },
+  {
+    "id": 197,
+    "english": "treat",
+    "phonetic": "/triːt/",
+    "chinese": "对待；款待",
+    "type": "单词"
+  },
+  {
+    "id": 198,
+    "english": "trust",
+    "phonetic": "/trʌst/",
+    "chinese": "信任",
+    "type": "单词"
+  },
+  {
+    "id": 199,
+    "english": "ugly",
+    "phonetic": "/ˈʌɡli/",
+    "chinese": "丑陋的",
+    "type": "单词"
+  },
+  {
+    "id": 200,
+    "english": "unhappy",
+    "phonetic": "/ʌnˈhæpi/",
+    "chinese": "不开心的",
+    "type": "单词"
+  },
+  {
+    "id": 201,
+    "english": "unlucky",
+    "phonetic": "/ʌnˈlʌki/",
+    "chinese": "不幸的",
+    "type": "单词"
+  },
+  {
+    "id": 202,
+    "english": "unusual",
+    "phonetic": "/ʌnˈjuːʒuəl/",
+    "chinese": "不寻常的",
+    "type": "单词"
+  },
+  {
+    "id": 203,
+    "english": "valuable",
+    "phonetic": "/ˈvæljuəbl/",
+    "chinese": "有价值的；贵重的",
+    "type": "单词"
+  },
+  {
+    "id": 204,
+    "english": "victory",
+    "phonetic": "/ˈvɪktəri/",
+    "chinese": "胜利",
+    "type": "单词"
+  },
+  {
+    "id": 205,
+    "english": "warn",
+    "phonetic": "/wɔːn/",
+    "chinese": "警告；告诫",
+    "type": "单词"
+  },
+  {
+    "id": 206,
+    "english": "waste",
+    "phonetic": "/weɪst/",
+    "chinese": "浪费；废弃物",
+    "type": "单词"
+  },
+  {
+    "id": 207,
+    "english": "wealth",
+    "phonetic": "/welθ/",
+    "chinese": "财富",
+    "type": "单词"
+  },
+  {
+    "id": 208,
+    "english": "weight",
+    "phonetic": "/weɪt/",
+    "chinese": "重量",
+    "type": "单词"
+  },
+  {
+    "id": 209,
+    "english": "wisdom",
+    "phonetic": "/ˈwɪzdəm/",
+    "chinese": "智慧",
+    "type": "单词"
+  },
+  {
+    "id": 210,
+    "english": "wonder",
+    "phonetic": "/ˈwʌndə(r)/",
+    "chinese": "想知道；奇迹",
+    "type": "单词"
+  },
+  {
+    "id": 211,
+    "english": "wooden",
+    "phonetic": "/ˈwʊdn/",
+    "chinese": "木制的",
+    "type": "单词"
+  },
+  {
+    "id": 212,
+    "english": "worth",
+    "phonetic": "/wɜːθ/",
+    "chinese": "值得；价值",
+    "type": "单词"
+  },
+  {
+    "id": 213,
+    "english": "yourselves",
+    "phonetic": "/jɔːˈselvz/",
+    "chinese": "你们自己",
+    "type": "单词"
+  },
+  {
+    "id": 214,
+    "english": "a bit",
+    "phonetic": "/ə bɪt/",
+    "chinese": "一点；稍微",
+    "type": "词组"
+  },
+  {
+    "id": 215,
+    "english": "a number of",
+    "phonetic": "/ə ˈnʌmbə(r) ɒv/",
+    "chinese": "许多；若干",
+    "type": "词组"
+  },
+  {
+    "id": 216,
+    "english": "a pair of",
+    "phonetic": "/ə peə(r) ɒv/",
+    "chinese": "一双；一对",
+    "type": "词组"
+  },
+  {
+    "id": 217,
+    "english": "a variety of",
+    "phonetic": "/ə vəˈraɪəti ɒv/",
+    "chinese": "各种各样的",
+    "type": "词组"
+  },
+  {
+    "id": 218,
+    "english": "according to",
+    "phonetic": "/əˈkɔːdɪŋ tuː/",
+    "chinese": "根据；按照",
+    "type": "词组"
+  },
+  {
+    "id": 219,
+    "english": "after all",
+    "phonetic": "/ˈɑːftə(r) ɔːl/",
+    "chinese": "毕竟；终究",
+    "type": "词组"
+  },
+  {
+    "id": 220,
+    "english": "aim at",
+    "phonetic": "/eɪm æt/",
+    "chinese": "旨在；瞄准",
+    "type": "词组"
+  },
+  {
+    "id": 221,
+    "english": "all the time",
+    "phonetic": "/ɔːl ðə taɪm/",
+    "chinese": "一直；总是",
+    "type": "词组"
+  },
+  {
+    "id": 222,
+    "english": "allow sb. to do sth.",
+    "phonetic": "/əˈlaʊ sʌmbədi tu duː ˈsʌmθɪŋ/",
+    "chinese": "允许某人做某事",
+    "type": "词组"
+  },
+  {
+    "id": 223,
+    "english": "along with",
+    "phonetic": "/əˈlɒŋ wɪð/",
+    "chinese": "连同；和……一起",
+    "type": "词组"
+  },
+  {
+    "id": 224,
+    "english": "as soon as",
+    "phonetic": "/æz suːn æz/",
+    "chinese": "一……就……",
+    "type": "词组"
+  },
+  {
+    "id": 225,
+    "english": "as long as",
+    "phonetic": "/æz lɒŋ æz/",
+    "chinese": "只要",
+    "type": "词组"
+  },
+  {
+    "id": 226,
+    "english": "as well as",
+    "phonetic": "/æz wel æz/",
+    "chinese": "也；和……一样好",
+    "type": "词组"
+  },
+  {
+    "id": 227,
+    "english": "ask for help",
+    "phonetic": "/ɑːsk fɔː(r) help/",
+    "chinese": "寻求帮助",
+    "type": "词组"
+  },
+  {
+    "id": 228,
+    "english": "be afraid of",
+    "phonetic": "/bi əˈfreɪd ɒv/",
+    "chinese": "害怕",
+    "type": "词组"
+  },
+  {
+    "id": 229,
+    "english": "be angry with",
+    "phonetic": "/bi ˈæŋɡri wɪð/",
+    "chinese": "对……生气",
+    "type": "词组"
+  },
+  {
+    "id": 230,
+    "english": "be careful of",
+    "phonetic": "/bi ˈkeəfl ɒv/",
+    "chinese": "小心；注意",
+    "type": "词组"
+  },
+  {
+    "id": 231,
+    "english": "be different from",
+    "phonetic": "/bi ˈdɪfrənt frəm/",
+    "chinese": "与……不同",
+    "type": "词组"
+  },
+  {
+    "id": 232,
+    "english": "be good for",
+    "phonetic": "/bi ɡʊd fɔː(r)/",
+    "chinese": "对……有益",
+    "type": "词组"
+  },
+  {
+    "id": 233,
+    "english": "be harmful to",
+    "phonetic": "/bi ˈhɑːmfl tuː/",
+    "chinese": "对……有害",
+    "type": "词组"
+  },
+  {
+    "id": 234,
+    "english": "be known for",
+    "phonetic": "/bi nəʊn fɔː(r)/",
+    "chinese": "因……闻名",
+    "type": "词组"
+  },
+  {
+    "id": 235,
+    "english": "be proud of",
+    "phonetic": "/bi praʊd ɒv/",
+    "chinese": "为……自豪",
+    "type": "词组"
+  },
+  {
+    "id": 236,
+    "english": "be ready for",
+    "phonetic": "/bi ˈredi fɔː(r)/",
+    "chinese": "为……做好准备",
+    "type": "词组"
+  },
+  {
+    "id": 237,
+    "english": "be responsible for",
+    "phonetic": "/bi rɪˈspɒnsəbl fɔː(r)/",
+    "chinese": "对……负责",
+    "type": "词组"
+  },
+  {
+    "id": 238,
+    "english": "be strict with",
+    "phonetic": "/bi strɪkt wɪð/",
+    "chinese": "对……严格要求",
+    "type": "词组"
+  },
+  {
+    "id": 239,
+    "english": "be supposed to",
+    "phonetic": "/bi səˈpəʊzd tuː/",
+    "chinese": "应该；被期望",
+    "type": "词组"
+  },
+  {
+    "id": 240,
+    "english": "be used to",
+    "phonetic": "/bi juːzd tuː/",
+    "chinese": "习惯于",
+    "type": "词组"
+  },
+  {
+    "id": 241,
+    "english": "belong to",
+    "phonetic": "/bɪˈlɒŋ tuː/",
+    "chinese": "属于",
+    "type": "词组"
+  },
+  {
+    "id": 242,
+    "english": "break down",
+    "phonetic": "/breɪk daʊn/",
+    "chinese": "出故障；分解",
+    "type": "词组"
+  },
+  {
+    "id": 243,
+    "english": "bring back",
+    "phonetic": "/brɪŋ bæk/",
+    "chinese": "带回；使回忆起",
+    "type": "词组"
+  },
+  {
+    "id": 244,
+    "english": "call in",
+    "phonetic": "/kɔːl ɪn/",
+    "chinese": "召来；叫来",
+    "type": "词组"
+  },
+  {
+    "id": 245,
+    "english": "care about",
+    "phonetic": "/keə(r) əˈbaʊt/",
+    "chinese": "关心；在意",
+    "type": "词组"
+  },
+  {
+    "id": 246,
+    "english": "carry out",
+    "phonetic": "/ˈkæri aʊt/",
+    "chinese": "执行；实施",
+    "type": "词组"
+  },
+  {
+    "id": 247,
+    "english": "check out",
+    "phonetic": "/tʃek aʊt/",
+    "chinese": "结账；核实",
+    "type": "词组"
+  },
+  {
+    "id": 248,
+    "english": "come across",
+    "phonetic": "/kʌm əˈkrɒs/",
+    "chinese": "偶然遇见",
+    "type": "词组"
+  },
+  {
+    "id": 249,
+    "english": "come up with",
+    "phonetic": "/kʌm ʌp wɪð/",
+    "chinese": "提出；想出",
+    "type": "词组"
+  },
+  {
+    "id": 250,
+    "english": "compare with",
+    "phonetic": "/kəmˈpeə(r) wɪð/",
+    "chinese": "和……比较",
+    "type": "词组"
+  },
+  {
+    "id": 251,
+    "english": "connect with",
+    "phonetic": "/kəˈnekt wɪð/",
+    "chinese": "与……联系",
+    "type": "词组"
+  },
+  {
+    "id": 252,
+    "english": "deal with",
+    "phonetic": "/diːl wɪð/",
+    "chinese": "处理；应对",
+    "type": "词组"
+  },
+  {
+    "id": 253,
+    "english": "depend on",
+    "phonetic": "/dɪˈpend ɒn/",
+    "chinese": "依靠；取决于",
+    "type": "词组"
+  },
+  {
+    "id": 254,
+    "english": "divide into",
+    "phonetic": "/dɪˈvaɪd ˈɪntuː/",
+    "chinese": "分成",
+    "type": "词组"
+  },
+  {
+    "id": 255,
+    "english": "do harm to",
+    "phonetic": "/duː hɑːm tuː/",
+    "chinese": "对……造成伤害",
+    "type": "词组"
+  },
+  {
+    "id": 256,
+    "english": "drop by",
+    "phonetic": "/drɒp baɪ/",
+    "chinese": "顺便拜访",
+    "type": "词组"
+  },
+  {
+    "id": 257,
+    "english": "end up",
+    "phonetic": "/end ʌp/",
+    "chinese": "最终成为；以……结束",
+    "type": "词组"
+  },
+  {
+    "id": 258,
+    "english": "even though",
+    "phonetic": "/ˈiːvn ðəʊ/",
+    "chinese": "虽然；即使",
+    "type": "词组"
+  },
+  {
+    "id": 259,
+    "english": "fall behind",
+    "phonetic": "/fɔːl bɪˈhaɪnd/",
+    "chinese": "落后",
+    "type": "词组"
+  },
+  {
+    "id": 260,
+    "english": "feel like",
+    "phonetic": "/fiːl laɪk/",
+    "chinese": "想要；感觉像",
+    "type": "词组"
+  },
+  {
+    "id": 261,
+    "english": "find out",
+    "phonetic": "/faɪnd aʊt/",
+    "chinese": "查明；弄清",
+    "type": "词组"
+  },
+  {
+    "id": 262,
+    "english": "get in the way of",
+    "phonetic": "/ɡet ɪn ðə weɪ ɒv/",
+    "chinese": "妨碍",
+    "type": "词组"
+  },
+  {
+    "id": 263,
+    "english": "get on with",
+    "phonetic": "/ɡet ɒn wɪð/",
+    "chinese": "和睦相处；进展",
+    "type": "词组"
+  },
+  {
+    "id": 264,
+    "english": "give up",
+    "phonetic": "/ɡɪv ʌp/",
+    "chinese": "放弃",
+    "type": "词组"
+  },
+  {
+    "id": 265,
+    "english": "go by",
+    "phonetic": "/ɡəʊ baɪ/",
+    "chinese": "（时间）流逝；经过",
+    "type": "词组"
+  },
+  {
+    "id": 266,
+    "english": "go out of one's way",
+    "phonetic": "/ɡəʊ aʊt ɒv wʌnz weɪ/",
+    "chinese": "特地；格外努力",
+    "type": "词组"
+  },
+  {
+    "id": 267,
+    "english": "grow up",
+    "phonetic": "/ɡrəʊ ʌp/",
+    "chinese": "长大；成长",
+    "type": "词组"
+  },
+  {
+    "id": 268,
+    "english": "have a point",
+    "phonetic": "/hæv ə pɔɪnt/",
+    "chinese": "有道理",
+    "type": "词组"
+  },
+  {
+    "id": 269,
+    "english": "have in common",
+    "phonetic": "/hæv ɪn ˈkɒmən/",
+    "chinese": "有共同点",
+    "type": "词组"
+  },
+  {
+    "id": 270,
+    "english": "hear of",
+    "phonetic": "/hɪə(r) ɒv/",
+    "chinese": "听说",
+    "type": "词组"
+  },
+  {
+    "id": 271,
+    "english": "help out",
+    "phonetic": "/help aʊt/",
+    "chinese": "帮忙分担",
+    "type": "词组"
+  },
+  {
+    "id": 272,
+    "english": "hold on to",
+    "phonetic": "/həʊld ɒn tuː/",
+    "chinese": "坚持；抓住",
+    "type": "词组"
+  },
+  {
+    "id": 273,
+    "english": "in general",
+    "phonetic": "/ɪn ˈdʒenrəl/",
+    "chinese": "总的来说",
+    "type": "词组"
+  },
+  {
+    "id": 274,
+    "english": "in public",
+    "phonetic": "/ɪn ˈpʌblɪk/",
+    "chinese": "公开地",
+    "type": "词组"
+  },
+  {
+    "id": 275,
+    "english": "in person",
+    "phonetic": "/ɪn ˈpɜːsn/",
+    "chinese": "亲自",
+    "type": "词组"
+  },
+  {
+    "id": 276,
+    "english": "in that case",
+    "phonetic": "/ɪn ðæt keɪs/",
+    "chinese": "既然那样",
+    "type": "词组"
+  },
+  {
+    "id": 277,
+    "english": "in the end",
+    "phonetic": "/ɪn ði end/",
+    "chinese": "最后；终于",
+    "type": "词组"
+  },
+  {
+    "id": 278,
+    "english": "in this way",
+    "phonetic": "/ɪn ðɪs weɪ/",
+    "chinese": "这样；用这种方式",
+    "type": "词组"
+  },
+  {
+    "id": 279,
+    "english": "instead of",
+    "phonetic": "/ɪnˈsted ɒv/",
+    "chinese": "代替；而不是",
+    "type": "词组"
+  },
+  {
+    "id": 280,
+    "english": "keep away from",
+    "phonetic": "/kiːp əˈweɪ frəm/",
+    "chinese": "远离",
+    "type": "词组"
+  },
+  {
+    "id": 281,
+    "english": "keep on",
+    "phonetic": "/kiːp ɒn/",
+    "chinese": "继续；坚持",
+    "type": "词组"
+  },
+  {
+    "id": 282,
+    "english": "knock at",
+    "phonetic": "/nɒk æt/",
+    "chinese": "敲（门）",
+    "type": "词组"
+  },
+  {
+    "id": 283,
+    "english": "lay out",
+    "phonetic": "/leɪ aʊt/",
+    "chinese": "布置；摆放",
+    "type": "词组"
+  },
+  {
+    "id": 284,
+    "english": "lead to",
+    "phonetic": "/liːd tuː/",
+    "chinese": "导致；通向",
+    "type": "词组"
+  },
+  {
+    "id": 285,
+    "english": "let down",
+    "phonetic": "/let daʊn/",
+    "chinese": "使失望",
+    "type": "词组"
+  },
+  {
+    "id": 286,
+    "english": "look after",
+    "phonetic": "/lʊk ˈɑːftə(r)/",
+    "chinese": "照顾",
+    "type": "词组"
+  },
+  {
+    "id": 287,
+    "english": "look forward to",
+    "phonetic": "/lʊk ˈfɔːwəd tuː/",
+    "chinese": "期待",
+    "type": "词组"
+  },
+  {
+    "id": 288,
+    "english": "look up to",
+    "phonetic": "/lʊk ʌp tuː/",
+    "chinese": "钦佩；仰慕",
+    "type": "词组"
+  },
+  {
+    "id": 289,
+    "english": "make a decision",
+    "phonetic": "/meɪk ə dɪˈsɪʒn/",
+    "chinese": "做决定",
+    "type": "词组"
+  },
+  {
+    "id": 290,
+    "english": "make a difference",
+    "phonetic": "/meɪk ə ˈdɪfrəns/",
+    "chinese": "有影响；起作用",
+    "type": "词组"
+  },
+  {
+    "id": 291,
+    "english": "make an effort",
+    "phonetic": "/meɪk ən ˈefət/",
+    "chinese": "努力",
+    "type": "词组"
+  },
+  {
+    "id": 292,
+    "english": "make friends with",
+    "phonetic": "/meɪk frendz wɪð/",
+    "chinese": "和……交朋友",
+    "type": "词组"
+  },
+  {
+    "id": 293,
+    "english": "make sense",
+    "phonetic": "/meɪk sens/",
+    "chinese": "有道理",
+    "type": "词组"
+  },
+  {
+    "id": 294,
+    "english": "make sure",
+    "phonetic": "/meɪk ʃʊə(r)/",
+    "chinese": "确保；查明",
+    "type": "词组"
+  },
+  {
+    "id": 295,
+    "english": "make up",
+    "phonetic": "/meɪk ʌp/",
+    "chinese": "编造；组成；化妆",
+    "type": "词组"
+  },
+  {
+    "id": 296,
+    "english": "mind one's own business",
+    "phonetic": "/maɪnd wʌnz əʊn ˈbɪznəs/",
+    "chinese": "少管闲事",
+    "type": "词组"
+  },
+  {
+    "id": 297,
+    "english": "no longer",
+    "phonetic": "/nəʊ ˈlɒŋɡə(r)/",
+    "chinese": "不再",
+    "type": "词组"
+  },
+  {
+    "id": 298,
+    "english": "not only...but also...",
+    "phonetic": "/nɒt ˈəʊnli bʌt ˈɔːlsəʊ/",
+    "chinese": "不仅……而且……",
+    "type": "词组"
+  },
+  {
+    "id": 299,
+    "english": "of course",
+    "phonetic": "/əv kɔːs/",
+    "chinese": "当然",
+    "type": "词组"
+  },
+  {
+    "id": 300,
+    "english": "on purpose",
+    "phonetic": "/ɒn ˈpɜːpəs/",
+    "chinese": "故意",
+    "type": "词组"
+  },
+  {
+    "id": 301,
+    "english": "on time",
+    "phonetic": "/ɒn taɪm/",
+    "chinese": "准时",
+    "type": "词组"
+  },
+  {
+    "id": 302,
+    "english": "pay attention to",
+    "phonetic": "/peɪ əˈtenʃn tuː/",
+    "chinese": "注意；关注",
+    "type": "词组"
+  },
+  {
+    "id": 303,
+    "english": "pay for",
+    "phonetic": "/peɪ fɔː(r)/",
+    "chinese": "付款；付出代价",
+    "type": "词组"
+  },
+  {
+    "id": 304,
+    "english": "pick up",
+    "phonetic": "/pɪk ʌp/",
+    "chinese": "捡起；接人；学会",
+    "type": "词组"
+  },
+  {
+    "id": 305,
+    "english": "point out",
+    "phonetic": "/pɔɪnt aʊt/",
+    "chinese": "指出",
+    "type": "词组"
+  },
+  {
+    "id": 306,
+    "english": "prevent...from...",
+    "phonetic": "/prɪˈvent frəm/",
+    "chinese": "阻止……做……",
+    "type": "词组"
+  },
+  {
+    "id": 307,
+    "english": "put off",
+    "phonetic": "/pʊt ɒf/",
+    "chinese": "推迟",
+    "type": "词组"
+  },
+  {
+    "id": 308,
+    "english": "put up",
+    "phonetic": "/pʊt ʌp/",
+    "chinese": "张贴；搭建",
+    "type": "词组"
+  },
+  {
+    "id": 309,
+    "english": "regard...as...",
+    "phonetic": "/rɪˈɡɑːd æz/",
+    "chinese": "把……看作",
+    "type": "词组"
+  },
+  {
+    "id": 310,
+    "english": "remind sb. of sth.",
+    "phonetic": "/rɪˈmaɪnd sʌmbədi ɒv ˈsʌmθɪŋ/",
+    "chinese": "使某人想起某事",
+    "type": "词组"
+  },
+  {
+    "id": 311,
+    "english": "run out of",
+    "phonetic": "/rʌn aʊt ɒv/",
+    "chinese": "用完；耗尽",
+    "type": "词组"
+  },
+  {
+    "id": 312,
+    "english": "separate from",
+    "phonetic": "/ˈsepəreɪt frəm/",
+    "chinese": "与……分离",
+    "type": "词组"
+  },
+  {
+    "id": 313,
+    "english": "set up",
+    "phonetic": "/set ʌp/",
+    "chinese": "建立；设立",
+    "type": "词组"
+  },
+  {
+    "id": 314,
+    "english": "show up",
+    "phonetic": "/ʃəʊ ʌp/",
+    "chinese": "露面；赶到",
+    "type": "词组"
+  },
+  {
+    "id": 315,
+    "english": "so that",
+    "phonetic": "/səʊ ðæt/",
+    "chinese": "以便；为了",
+    "type": "词组"
+  },
+  {
+    "id": 316,
+    "english": "so...that...",
+    "phonetic": "/səʊ ðæt/",
+    "chinese": "如此……以至于……",
+    "type": "词组"
+  },
+  {
+    "id": 317,
+    "english": "stick to",
+    "phonetic": "/stɪk tuː/",
+    "chinese": "坚持；固守",
+    "type": "词组"
+  },
+  {
+    "id": 318,
+    "english": "stop...from...",
+    "phonetic": "/stɒp frəm/",
+    "chinese": "阻止……做……",
+    "type": "词组"
+  },
+  {
+    "id": 319,
+    "english": "take action",
+    "phonetic": "/teɪk ˈækʃn/",
+    "chinese": "采取行动",
+    "type": "词组"
+  },
+  {
+    "id": 320,
+    "english": "take care of",
+    "phonetic": "/teɪk keə(r) ɒv/",
+    "chinese": "照顾；处理",
+    "type": "词组"
+  },
+  {
+    "id": 321,
+    "english": "take place",
+    "phonetic": "/teɪk pleɪs/",
+    "chinese": "发生；举行",
+    "type": "词组"
+  },
+  {
+    "id": 322,
+    "english": "take pride in",
+    "phonetic": "/teɪk praɪd ɪn/",
+    "chinese": "为……感到自豪",
+    "type": "词组"
+  },
+  {
+    "id": 323,
+    "english": "take up",
+    "phonetic": "/teɪk ʌp/",
+    "chinese": "开始从事；占据",
+    "type": "词组"
+  },
+  {
+    "id": 324,
+    "english": "talk back",
+    "phonetic": "/tɔːk bæk/",
+    "chinese": "顶嘴",
+    "type": "词组"
+  },
+  {
+    "id": 325,
+    "english": "think back to",
+    "phonetic": "/θɪŋk bæk tuː/",
+    "chinese": "回想起",
+    "type": "词组"
+  },
+  {
+    "id": 326,
+    "english": "throw away",
+    "phonetic": "/θrəʊ əˈweɪ/",
+    "chinese": "扔掉；丢弃",
+    "type": "词组"
+  },
+  {
+    "id": 327,
+    "english": "try out",
+    "phonetic": "/traɪ aʊt/",
+    "chinese": "试用；参加选拔",
+    "type": "词组"
+  },
+  {
+    "id": 328,
+    "english": "turn into",
+    "phonetic": "/tɜːn ˈɪntuː/",
+    "chinese": "变成",
+    "type": "词组"
+  },
+  {
+    "id": 329,
+    "english": "turn off",
+    "phonetic": "/tɜːn ɒf/",
+    "chinese": "关掉",
+    "type": "词组"
+  },
+  {
+    "id": 330,
+    "english": "turn out",
+    "phonetic": "/tɜːn aʊt/",
+    "chinese": "结果是；证明是",
+    "type": "词组"
+  },
+  {
+    "id": 331,
+    "english": "used to",
+    "phonetic": "/juːst tuː/",
+    "chinese": "过去常常",
+    "type": "词组"
+  },
+  {
+    "id": 332,
+    "english": "wait for",
+    "phonetic": "/weɪt fɔː(r)/",
+    "chinese": "等待",
+    "type": "词组"
+  },
+  {
+    "id": 333,
+    "english": "wake up",
+    "phonetic": "/weɪk ʌp/",
+    "chinese": "醒来",
+    "type": "词组"
+  },
+  {
+    "id": 334,
+    "english": "warn sb. not to do sth.",
+    "phonetic": "/wɔːn sʌmbədi nɒt tu duː ˈsʌmθɪŋ/",
+    "chinese": "警告某人不要做某事",
+    "type": "词组"
+  },
+  {
+    "id": 335,
+    "english": "work out",
+    "phonetic": "/wɜːk aʊt/",
+    "chinese": "算出；成功解决",
+    "type": "词组"
+  },
+  {
+    "id": 336,
+    "english": "Would you like to go with me?",
+    "phonetic": "/wʊd juː laɪk tu ɡəʊ wɪð miː/",
+    "chinese": "你愿意和我一起去吗？",
+    "type": "短句"
+  },
+  {
+    "id": 337,
+    "english": "I don't know what to do.",
+    "phonetic": "/aɪ dəʊnt nəʊ wɒt tu duː/",
+    "chinese": "我不知道该做什么。",
+    "type": "短句"
+  },
+  {
+    "id": 338,
+    "english": "It is important to learn English well.",
+    "phonetic": "/ɪt ɪz ɪmˈpɔːtnt tu lɜːn ˈɪŋɡlɪʃ wel/",
+    "chinese": "学好英语很重要。",
+    "type": "短句"
+  },
+  {
+    "id": 339,
+    "english": "Could you tell me where the bank is?",
+    "phonetic": "/kʊd juː tel miː weə(r) ðə bæŋk ɪz/",
+    "chinese": "你能告诉我银行在哪里吗？",
+    "type": "短句"
+  },
+  {
+    "id": 340,
+    "english": "I wonder if you can help me.",
+    "phonetic": "/aɪ ˈwʌndə(r) ɪf juː kæn help miː/",
+    "chinese": "我想知道你是否可以帮我。",
+    "type": "短句"
+  },
+  {
+    "id": 341,
+    "english": "The harder you work, the better you will be.",
+    "phonetic": "/ðə ˈhɑːdə(r) juː wɜːk ðə ˈbetə(r) juː wɪl biː/",
+    "chinese": "你越努力，就会越优秀。",
+    "type": "短句"
+  },
+  {
+    "id": 342,
+    "english": "I used to be afraid of the dark.",
+    "phonetic": "/aɪ juːst tu bi əˈfreɪd ɒv ðə dɑːk/",
+    "chinese": "我过去常常害怕黑暗。",
+    "type": "短句"
+  },
+  {
+    "id": 343,
+    "english": "She is not only kind but also helpful.",
+    "phonetic": "/ʃiː ɪz nɒt ˈəʊnli kaɪnd bʌt ˈɔːlsəʊ ˈhelpfl/",
+    "chinese": "她不仅善良而且乐于助人。",
+    "type": "短句"
+  },
+  {
+    "id": 344,
+    "english": "If you try your best, you will succeed.",
+    "phonetic": "/ɪf juː traɪ jɔː(r) best juː wɪl səkˈsiːd/",
+    "chinese": "如果你尽最大努力，你就会成功。",
+    "type": "短句"
+  },
+  {
+    "id": 345,
+    "english": "I believe that you can make it.",
+    "phonetic": "/aɪ bɪˈliːv ðæt juː kæn meɪk ɪt/",
+    "chinese": "我相信你可以做到。",
+    "type": "短句"
+  },
+  {
+    "id": 346,
+    "english": "What do you think of this movie?",
+    "phonetic": "/wɒt duː juː θɪŋk ɒv ðɪs ˈmuːvi/",
+    "chinese": "你觉得这部电影怎么样？",
+    "type": "短句"
+  },
+  {
+    "id": 347,
+    "english": "It takes time to develop good habits.",
+    "phonetic": "/ɪt teɪks taɪm tu dɪˈveləp ɡʊd ˈhæbɪts/",
+    "chinese": "养成好习惯需要时间。",
+    "type": "短句"
+  },
+  {
+    "id": 348,
+    "english": "We should keep away from bad habits.",
+    "phonetic": "/wiː ʃʊd kiːp əˈweɪ frəm bæd ˈhæbɪts/",
+    "chinese": "我们应该远离坏习惯。",
+    "type": "短句"
+  },
+  {
+    "id": 349,
+    "english": "I regret arguing with my parents.",
+    "phonetic": "/aɪ rɪˈɡret ˈɑːɡjuːɪŋ wɪð maɪ ˈpeərənts/",
+    "chinese": "我后悔和父母争吵。",
+    "type": "短句"
+  },
+  {
+    "id": 350,
+    "english": "Everyone is supposed to follow the rules.",
+    "phonetic": "/ˈevriwʌn ɪz səˈpəʊzd tu ˈfɒləʊ ðə ruːlz/",
+    "chinese": "每个人都应该遵守规则。",
+    "type": "短句"
+  },
+  {
+    "id": 351,
+    "english": "Please tell me how I can get to the station.",
+    "phonetic": "/pliːz tel miː haʊ aɪ kæn ɡet tu ðə ˈsteɪʃn/",
+    "chinese": "请告诉我怎么去车站。",
+    "type": "短句"
+  },
+  {
+    "id": 352,
+    "english": "Learning is a lifelong journey.",
+    "phonetic": "/ˈlɜːnɪŋ ɪz ə ˈlaɪflɒŋ ˈdʒɜːni/",
+    "chinese": "学习是一场终身旅程。",
+    "type": "短句"
+  },
+  {
+    "id": 353,
+    "english": "It's a good way to review what you have learned.",
+    "phonetic": "/ɪts ə ɡʊd weɪ tu rɪˈvjuː wɒt juː hæv lɜːnd/",
+    "chinese": "这是复习所学内容的好方法。",
+    "type": "短句"
+  },
+  {
+    "id": 354,
+    "english": "He was late because he missed the early bus.",
+    "phonetic": "/hiː wəz leɪt bɪˈkɒz hiː mɪst ði ˈɜːli bʌs/",
+    "chinese": "他迟到了，因为错过了早班车。",
+    "type": "短句"
+  },
+  {
+    "id": 355,
+    "english": "The book is worth reading.",
+    "phonetic": "/ðə bʊk ɪz wɜːθ ˈriːdɪŋ/",
+    "chinese": "这本书值得一读。",
+    "type": "短句"
+  },
+  {
+    "id": 356,
+    "english": "Could you please repeat that?",
+    "phonetic": "/kʊd juː pliːz rɪˈpiːt ðæt/",
+    "chinese": "你能重复一遍吗？",
+    "type": "短句"
+  },
+  {
+    "id": 357,
+    "english": "I don't know whether he will come.",
+    "phonetic": "/aɪ dəʊnt nəʊ ˈweðə(r) hiː wɪl kʌm/",
+    "chinese": "我不知道他是否会来。",
+    "type": "短句"
+  },
+  {
+    "id": 358,
+    "english": "We are proud of our country.",
+    "phonetic": "/wiː ɑː(r) praʊd ɒv ˈaʊə(r) ˈkʌntri/",
+    "chinese": "我们为我们的国家感到自豪。",
+    "type": "短句"
+  },
+  {
+    "id": 359,
+    "english": "It is polite to greet others.",
+    "phonetic": "/ɪt ɪz pəˈlaɪt tu ɡriːt ˈʌðəz/",
+    "chinese": "问候别人是有礼貌的。",
+    "type": "短句"
+  },
+  {
+    "id": 360,
+    "english": "You should learn from your mistakes.",
+    "phonetic": "/juː ʃʊd lɜːn frəm jɔː(r) mɪˈsteɪks/",
+    "chinese": "你应该从错误中学习。",
+    "type": "短句"
+  },
+  {
+    "id": 361,
+    "english": "She used to have long hair.",
+    "phonetic": "/ʃiː juːst tu hæv lɒŋ heə(r)/",
+    "chinese": "她过去留长发。",
+    "type": "短句"
+  },
+  {
+    "id": 362,
+    "english": "No matter what you do, don't give up.",
+    "phonetic": "/nəʊ ˈmætə(r) wɒt juː duː dəʊnt ɡɪv ʌp/",
+    "chinese": "无论你做什么，都不要放弃。",
+    "type": "短句"
+  },
+  {
+    "id": 363,
+    "english": "I look forward to hearing from you soon.",
+    "phonetic": "/aɪ lʊk ˈfɔːwəd tu ˈhɪərɪŋ frəm juː suːn/",
+    "chinese": "我期待尽快收到你的来信。",
+    "type": "短句"
+  },
+  {
+    "id": 364,
+    "english": "The more you practice, the better you become.",
+    "phonetic": "/ðə mɔː(r) juː ˈpræktɪs ðə ˈbetə(r) juː bɪˈkʌm/",
+    "chinese": "你练习得越多，就变得越好。",
+    "type": "短句"
+  },
+  {
+    "id": 365,
+    "english": "We are supposed to shake hands when we meet.",
+    "phonetic": "/wiː ɑː(r) səˈpəʊzd tu ʃeɪk hændz wen wiː miːt/",
+    "chinese": "我们见面时应该握手。",
+    "type": "短句"
+  },
+  {
+    "id": 366,
+    "english": "It's important to keep our city clean.",
+    "phonetic": "/ɪts ɪmˈpɔːtnt tu kiːp ˈaʊə(r) ˈsɪti kliːn/",
+    "chinese": "保持城市清洁很重要。",
+    "type": "短句"
+  },
+  {
+    "id": 367,
+    "english": "Please pay attention to your pronunciation.",
+    "phonetic": "/pliːz peɪ əˈtenʃn tu jɔː(r) prəˌnʌnsiˈeɪʃn/",
+    "chinese": "请注意你的发音。",
+    "type": "短句"
+  },
+  {
+    "id": 368,
+    "english": "I can't tell you the truth.",
+    "phonetic": "/aɪ kɑːnt tel juː ðə truːθ/",
+    "chinese": "我不能告诉你真相。",
+    "type": "短句"
+  },
+  {
+    "id": 369,
+    "english": "He is good at dealing with problems.",
+    "phonetic": "/hiː ɪz ɡʊd æt ˈdiːlɪŋ wɪð ˈprɒbləmz/",
+    "chinese": "他擅长处理问题。",
+    "type": "短句"
+  },
+  {
+    "id": 370,
+    "english": "What are you going to do this weekend?",
+    "phonetic": "/wɒt ɑː(r) juː ˈɡəʊɪŋ tu duː ðɪs ˌwiːkˈend/",
+    "chinese": "这个周末你打算做什么？",
+    "type": "短句"
+  },
+  {
+    "id": 371,
+    "english": "I think that he is right.",
+    "phonetic": "/aɪ θɪŋk ðæt hiː ɪz raɪt/",
+    "chinese": "我认为他是对的。",
+    "type": "短句"
+  },
+  {
+    "id": 372,
+    "english": "They are talking about the coming exam.",
+    "phonetic": "/ðeɪ ɑː(r) ˈtɔːkɪŋ əˈbaʊt ðə ˈkʌmɪŋ ɪɡˈzæm/",
+    "chinese": "他们正在讨论即将到来的考试。",
+    "type": "短句"
+  },
+  {
+    "id": 373,
+    "english": "We should try our best to protect the environment.",
+    "phonetic": "/wiː ʃʊd traɪ ˈaʊə(r) best tu prəˈtekt ði ɪnˈvaɪrənmənt/",
+    "chinese": "我们应该尽力保护环境。",
+    "type": "短句"
+  },
+  {
+    "id": 374,
+    "english": "Could you help me pick up the pen?",
+    "phonetic": "/kʊd juː help miː pɪk ʌp ðə pen/",
+    "chinese": "你能帮我捡起这支笔吗？",
+    "type": "短句"
+  },
+  {
+    "id": 375,
+    "english": "I am afraid that I can't make it.",
+    "phonetic": "/aɪ æm əˈfreɪd ðæt aɪ kɑːnt meɪk ɪt/",
+    "chinese": "恐怕我做不到。",
+    "type": "短句"
+  },
+  {
+    "id": 376,
+    "english": "It is a pity that you can't join us.",
+    "phonetic": "/ɪt ɪz ə ˈpɪti ðæt juː kɑːnt dʒɔɪn əs/",
+    "chinese": "很遗憾你不能加入我们。",
+    "type": "短句"
+  },
+  {
+    "id": 377,
+    "english": "She has been to Shanghai twice.",
+    "phonetic": "/ʃiː hæz biːn tu ˈʃæŋhaɪ twaɪs/",
+    "chinese": "她去过上海两次。",
+    "type": "短句"
+  },
+  {
+    "id": 378,
+    "english": "The tea is produced in Hangzhou.",
+    "phonetic": "/ðə tiː ɪz prəˈdjuːst ɪn hæŋˈdʒəʊ/",
+    "chinese": "这种茶产自杭州。",
+    "type": "短句"
+  },
+  {
+    "id": 379,
+    "english": "I don't mind if you open the window.",
+    "phonetic": "/aɪ dəʊnt maɪnd ɪf juː ˈəʊpən ðə ˈwɪndəʊ/",
+    "chinese": "我不介意你打开窗户。",
+    "type": "短句"
+  },
+  {
+    "id": 380,
+    "english": "What a wonderful piece of music!",
+    "phonetic": "/wɒt ə ˈwʌndəfl piːs ɒv ˈmjuːzɪk/",
+    "chinese": "多么美妙的一首乐曲啊！",
+    "type": "短句"
+  },
+  {
+    "id": 381,
+    "english": "You are not allowed to smoke here.",
+    "phonetic": "/juː ɑː(r) nɒt əˈlaʊd tu sməʊk hɪə(r)/",
+    "chinese": "这里不允许吸烟。",
+    "type": "短句"
+  },
+  {
+    "id": 382,
+    "english": "He suggested that we should start early.",
+    "phonetic": "/hiː səˈdʒestɪd ðæt wiː ʃʊd stɑːt ˈɜːli/",
+    "chinese": "他建议我们早点出发。",
+    "type": "短句"
+  },
+  {
+    "id": 383,
+    "english": "We will have a class meeting tomorrow.",
+    "phonetic": "/wiː wɪl hæv ə klɑːs ˈmiːtɪŋ təˈmɒrəʊ/",
+    "chinese": "明天我们将开一次班会。",
+    "type": "短句"
+  },
+  {
+    "id": 384,
+    "english": "I didn't realize my mistake until then.",
+    "phonetic": "/aɪ ˈdɪdnt ˈriːəlaɪz maɪ mɪˈsteɪk ənˈtɪl ðen/",
+    "chinese": "直到那时我才意识到我的错误。",
+    "type": "短句"
+  },
+  {
+    "id": 385,
+    "english": "Please keep quiet in the library.",
+    "phonetic": "/pliːz kiːp ˈkwaɪət ɪn ðə ˈlaɪbrəri/",
+    "chinese": "在图书馆里请保持安静。",
+    "type": "短句"
+  },
+  {
+    "id": 386,
+    "english": "It takes me half an hour to get to school.",
+    "phonetic": "/ɪt teɪks miː hɑːf ən ˈaʊə(r) tu ɡet tu skuːl/",
+    "chinese": "我花半小时到校。",
+    "type": "短句"
+  },
+  {
+    "id": 387,
+    "english": "He is too young to go to school.",
+    "phonetic": "/hiː ɪz tuː jʌŋ tu ɡəʊ tu skuːl/",
+    "chinese": "他太小，还不能上学。",
+    "type": "短句"
+  },
+  {
+    "id": 388,
+    "english": "I would rather stay at home than go out.",
+    "phonetic": "/aɪ wʊd ˈrɑːðə(r) steɪ æt həʊm ðæn ɡəʊ aʊt/",
+    "chinese": "我宁愿待在家里也不愿外出。",
+    "type": "短句"
+  },
+  {
+    "id": 389,
+    "english": "Can you tell me how to improve my English?",
+    "phonetic": "/kæn juː tel miː haʊ tu ɪmˈpruːv maɪ ˈɪŋɡlɪʃ/",
+    "chinese": "你能告诉我怎样提高我的英语吗？",
+    "type": "短句"
+  },
+  {
+    "id": 390,
+    "english": "We must do something to stop pollution.",
+    "phonetic": "/wiː mʌst duː ˈsʌmθɪŋ tu stɒp pəˈluːʃn/",
+    "chinese": "我们必须做些事来制止污染。",
+    "type": "短句"
+  },
+  {
+    "id": 391,
+    "english": "I am thankful for your help.",
+    "phonetic": "/aɪ æm ˈθæŋkfl fɔː(r) jɔː(r) help/",
+    "chinese": "我很感谢你的帮助。",
+    "type": "短句"
+  }
+]

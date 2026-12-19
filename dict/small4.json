@@ -1,0 +1,2888 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "english": "PE",
+      "phonetic": "/ˌpiː ˈiː/",
+      "chinese": "体育（课）",
+      "type": "单词"
+    },
+    {
+      "id": 2,
+      "english": "job",
+      "phonetic": "/dʒɒb/",
+      "chinese": "工作；职业",
+      "type": "单词"
+    },
+    {
+      "id": 3,
+      "english": "doctor",
+      "phonetic": "/ˈdɒktə(r)/",
+      "chinese": "医生",
+      "type": "单词"
+    },
+    {
+      "id": 4,
+      "english": "farmer",
+      "phonetic": "/ˈfɑːmə(r)/",
+      "chinese": "农场主；农民",
+      "type": "单词"
+    },
+    {
+      "id": 5,
+      "english": "nurse",
+      "phonetic": "/nɜːs/",
+      "chinese": "护士",
+      "type": "单词"
+    },
+    {
+      "id": 6,
+      "english": "worker",
+      "phonetic": "/ˈwɜːkə(r)/",
+      "chinese": "工人",
+      "type": "单词"
+    },
+    {
+      "id": 7,
+      "english": "office worker",
+      "phonetic": "/ˈɒfɪs ˈwɜːkə(r)/",
+      "chinese": "公司职员",
+      "type": "单词"
+    },
+    {
+      "id": 8,
+      "english": "factory worker",
+      "phonetic": "/ˈfæktri ˈwɜːkə(r)/",
+      "chinese": "工厂工人",
+      "type": "单词"
+    },
+    {
+      "id": 9,
+      "english": "busy",
+      "phonetic": "/ˈbɪzi/",
+      "chinese": "忙碌的",
+      "type": "单词"
+    },
+    {
+      "id": 10,
+      "english": "tired",
+      "phonetic": "/ˈtaɪəd/",
+      "chinese": "疲倦的",
+      "type": "单词"
+    },
+    {
+      "id": 11,
+      "english": "chore",
+      "phonetic": "/tʃɔː(r)/",
+      "chinese": "家庭杂务",
+      "type": "单词"
+    },
+    {
+      "id": 12,
+      "english": "cook",
+      "phonetic": "/kʊk/",
+      "chinese": "烹饪；煮；厨师",
+      "type": "单词"
+    },
+    {
+      "id": 13,
+      "english": "clean",
+      "phonetic": "/kliːn/",
+      "chinese": "打扫；干净的",
+      "type": "单词"
+    },
+    {
+      "id": 14,
+      "english": "room",
+      "phonetic": "/ruːm/",
+      "chinese": "房间",
+      "type": "单词"
+    },
+    {
+      "id": 15,
+      "english": "sweep",
+      "phonetic": "/swiːp/",
+      "chinese": "扫",
+      "type": "单词"
+    },
+    {
+      "id": 16,
+      "english": "floor",
+      "phonetic": "/flɔː(r)/",
+      "chinese": "地板；地面",
+      "type": "单词"
+    },
+    {
+      "id": 17,
+      "english": "together",
+      "phonetic": "/təˈɡeðə(r)/",
+      "chinese": "在一起；共同",
+      "type": "单词"
+    },
+    {
+      "id": 18,
+      "english": "fun",
+      "phonetic": "/fʌn/",
+      "chinese": "享乐；乐趣",
+      "type": "单词"
+    },
+    {
+      "id": 19,
+      "english": "helpful",
+      "phonetic": "/ˈhelpfl/",
+      "chinese": "有帮助的；有用的",
+      "type": "单词"
+    },
+    {
+      "id": 20,
+      "english": "people",
+      "phonetic": "/ˈpiːpl/",
+      "chinese": "人；人们",
+      "type": "单词"
+    },
+    {
+      "id": 21,
+      "english": "child",
+      "phonetic": "/tʃaɪld/",
+      "chinese": "儿童；小孩",
+      "type": "单词"
+    },
+    {
+      "id": 22,
+      "english": "children",
+      "phonetic": "/ˈtʃɪldrən/",
+      "chinese": "儿童（复数）",
+      "type": "单词"
+    },
+    {
+      "id": 23,
+      "english": "his",
+      "phonetic": "/hɪz/",
+      "chinese": "他的",
+      "type": "单词"
+    },
+    {
+      "id": 24,
+      "english": "strong",
+      "phonetic": "/strɒŋ/",
+      "chinese": "强壮的",
+      "type": "单词"
+    },
+    {
+      "id": 25,
+      "english": "hair",
+      "phonetic": "/heə(r)/",
+      "chinese": "头发",
+      "type": "单词"
+    },
+    {
+      "id": 26,
+      "english": "kind",
+      "phonetic": "/kaɪnd/",
+      "chinese": "友好的",
+      "type": "单词"
+    },
+    {
+      "id": 27,
+      "english": "quiet",
+      "phonetic": "/ˈkwaɪət/",
+      "chinese": "文静的",
+      "type": "单词"
+    },
+    {
+      "id": 28,
+      "english": "best",
+      "phonetic": "/best/",
+      "chinese": "最好的",
+      "type": "单词"
+    },
+    {
+      "id": 29,
+      "english": "read",
+      "phonetic": "/riːd/",
+      "chinese": "阅读",
+      "type": "单词"
+    },
+    {
+      "id": 30,
+      "english": "Chinese",
+      "phonetic": "/ˌtʃaɪˈniːz/",
+      "chinese": "中文；中国人；中国的",
+      "type": "单词"
+    },
+    {
+      "id": 31,
+      "english": "play",
+      "phonetic": "/pleɪ/",
+      "chinese": "玩耍",
+      "type": "单词"
+    },
+    {
+      "id": 32,
+      "english": "game",
+      "phonetic": "/ɡeɪm/",
+      "chinese": "游戏",
+      "type": "单词"
+    },
+    {
+      "id": 33,
+      "english": "football",
+      "phonetic": "/ˈfʊtbɔːl/",
+      "chinese": "足球运动",
+      "type": "单词"
+    },
+    {
+      "id": 34,
+      "english": "basketball",
+      "phonetic": "/ˈbɑːskɪtbɔːl/",
+      "chinese": "篮球运动",
+      "type": "单词"
+    },
+    {
+      "id": 35,
+      "english": "always",
+      "phonetic": "/ˈɔːlweɪz/",
+      "chinese": "总是",
+      "type": "单词"
+    },
+    {
+      "id": 36,
+      "english": "both",
+      "phonetic": "/bəʊθ/",
+      "chinese": "两者",
+      "type": "单词"
+    },
+    {
+      "id": 37,
+      "english": "afternoon",
+      "phonetic": "/ˌɑːftəˈnuːn/",
+      "chinese": "下午",
+      "type": "单词"
+    },
+    {
+      "id": 38,
+      "english": "there",
+      "phonetic": "/ðeə(r)/",
+      "chinese": "（表示存在或发生）那里",
+      "type": "单词"
+    },
+    {
+      "id": 39,
+      "english": "playground",
+      "phonetic": "/ˈpleɪɡraʊnd/",
+      "chinese": "游乐场；操场",
+      "type": "单词"
+    },
+    {
+      "id": 40,
+      "english": "park",
+      "phonetic": "/pɑːk/",
+      "chinese": "公园",
+      "type": "单词"
+    },
+    {
+      "id": 41,
+      "english": "over",
+      "phonetic": "/ˈəʊvə(r)/",
+      "chinese": "在……的远端（或对面）",
+      "type": "单词"
+    },
+    {
+      "id": 42,
+      "english": "hospital",
+      "phonetic": "/ˈhɒspɪtl/",
+      "chinese": "医院",
+      "type": "单词"
+    },
+    {
+      "id": 43,
+      "english": "shop",
+      "phonetic": "/ʃɒp/",
+      "chinese": "商店",
+      "type": "单词"
+    },
+    {
+      "id": 44,
+      "english": "toilet",
+      "phonetic": "/ˈtɔɪlət/",
+      "chinese": "厕所；卫生间",
+      "type": "单词"
+    },
+    {
+      "id": 45,
+      "english": "bus stop",
+      "phonetic": "/bʌs stɒp/",
+      "chinese": "公共汽车站",
+      "type": "单词"
+    },
+    {
+      "id": 46,
+      "english": "library",
+      "phonetic": "/ˈlaɪbrəri/",
+      "chinese": "图书馆",
+      "type": "单词"
+    },
+    {
+      "id": 47,
+      "english": "sport",
+      "phonetic": "/spɔːt/",
+      "chinese": "体育运动",
+      "type": "单词"
+    },
+    {
+      "id": 48,
+      "english": "walk",
+      "phonetic": "/wɔːk/",
+      "chinese": "散步；行走",
+      "type": "单词"
+    },
+    {
+      "id": 49,
+      "english": "community",
+      "phonetic": "/kəˈmjuːnəti/",
+      "chinese": "社区",
+      "type": "单词"
+    },
+    {
+      "id": 50,
+      "english": "favourite",
+      "phonetic": "/ˈfeɪvərɪt/",
+      "chinese": "最喜欢的",
+      "type": "单词"
+    },
+    {
+      "id": 51,
+      "english": "place",
+      "phonetic": "/pleɪs/",
+      "chinese": "地方；场所",
+      "type": "单词"
+    },
+    {
+      "id": 52,
+      "english": "photo",
+      "phonetic": "/ˈfəʊtəʊ/",
+      "chinese": "照片",
+      "type": "单词"
+    },
+    {
+      "id": 53,
+      "english": "story",
+      "phonetic": "/ˈstɔːri/",
+      "chinese": "故事",
+      "type": "单词"
+    },
+    {
+      "id": 54,
+      "english": "buy",
+      "phonetic": "/baɪ/",
+      "chinese": "购买",
+      "type": "单词"
+    },
+    {
+      "id": 55,
+      "english": "firefighter",
+      "phonetic": "/ˈfaɪəfaɪtə(r)/",
+      "chinese": "消防队员",
+      "type": "单词"
+    },
+    {
+      "id": 56,
+      "english": "why",
+      "phonetic": "/waɪ/",
+      "chinese": "为什么",
+      "type": "单词"
+    },
+    {
+      "id": 57,
+      "english": "driver",
+      "phonetic": "/ˈdraɪvə(r)/",
+      "chinese": "司机",
+      "type": "单词"
+    },
+    {
+      "id": 58,
+      "english": "cleaner",
+      "phonetic": "/ˈkliːnə(r)/",
+      "chinese": "清洁工",
+      "type": "单词"
+    },
+    {
+      "id": 59,
+      "english": "delivery worker",
+      "phonetic": "/dɪˈlɪvəri ˈwɜːkə(r)/",
+      "chinese": "快递员",
+      "type": "单词"
+    },
+    {
+      "id": 60,
+      "english": "police officer",
+      "phonetic": "/pəˈliːs ˈɒfɪsə(r)/",
+      "chinese": "警察；警员",
+      "type": "单词"
+    },
+    {
+      "id": 61,
+      "english": "a lot of",
+      "phonetic": "/ə lɒt əv/",
+      "chinese": "大量；许多",
+      "type": "单词"
+    },
+    {
+      "id": 62,
+      "english": "now",
+      "phonetic": "/naʊ/",
+      "chinese": "现在",
+      "type": "单词"
+    },
+    {
+      "id": 63,
+      "english": "old",
+      "phonetic": "/əʊld/",
+      "chinese": "过去的；年纪大的；老的",
+      "type": "单词"
+    },
+    {
+      "id": 64,
+      "english": "tell",
+      "phonetic": "/tel/",
+      "chinese": "讲述；告诉",
+      "type": "单词"
+    },
+    {
+      "id": 65,
+      "english": "everyone",
+      "phonetic": "/ˈevriwʌn/",
+      "chinese": "每人",
+      "type": "单词"
+    },
+    {
+      "id": 66,
+      "english": "speak",
+      "phonetic": "/spiːk/",
+      "chinese": "说话；发言",
+      "type": "单词"
+    },
+    {
+      "id": 67,
+      "english": "weather",
+      "phonetic": "/ˈweðə(r)/",
+      "chinese": "天气",
+      "type": "单词"
+    },
+    {
+      "id": 68,
+      "english": "sunny",
+      "phonetic": "/ˈsʌni/",
+      "chinese": "阳光充足的",
+      "type": "单词"
+    },
+    {
+      "id": 69,
+      "english": "hot",
+      "phonetic": "/hɒt/",
+      "chinese": "热的；烫的",
+      "type": "单词"
+    },
+    {
+      "id": 70,
+      "english": "bad",
+      "phonetic": "/bæd/",
+      "chinese": "令人不快的；坏的",
+      "type": "单词"
+    },
+    {
+      "id": 71,
+      "english": "cold",
+      "phonetic": "/kəʊld/",
+      "chinese": "寒冷的；冷的",
+      "type": "单词"
+    },
+    {
+      "id": 72,
+      "english": "windy",
+      "phonetic": "/ˈwɪndi/",
+      "chinese": "多风的；有风的",
+      "type": "单词"
+    },
+    {
+      "id": 73,
+      "english": "cloudy",
+      "phonetic": "/ˈklaʊdi/",
+      "chinese": "多云的；阴天的",
+      "type": "单词"
+    },
+    {
+      "id": 74,
+      "english": "rainy",
+      "phonetic": "/ˈreɪni/",
+      "chinese": "阴雨的；多雨的",
+      "type": "单词"
+    },
+    {
+      "id": 75,
+      "english": "snowy",
+      "phonetic": "/ˈsnəʊi/",
+      "chinese": "下雪的；多雪的",
+      "type": "单词"
+    },
+    {
+      "id": 76,
+      "english": "cool",
+      "phonetic": "/kuːl/",
+      "chinese": "凉爽的",
+      "type": "单词"
+    },
+    {
+      "id": 77,
+      "english": "warm",
+      "phonetic": "/wɔːm/",
+      "chinese": "温暖的",
+      "type": "单词"
+    },
+    {
+      "id": 78,
+      "english": "tomorrow",
+      "phonetic": "/təˈmɒrəʊ/",
+      "chinese": "在明天",
+      "type": "单词"
+    },
+    {
+      "id": 79,
+      "english": "rain",
+      "phonetic": "/reɪn/",
+      "chinese": "下雨；雨",
+      "type": "单词"
+    },
+    {
+      "id": 80,
+      "english": "closed",
+      "phonetic": "/kləʊzd/",
+      "chinese": "关闭的",
+      "type": "单词"
+    },
+    {
+      "id": 81,
+      "english": "film",
+      "phonetic": "/fɪlm/",
+      "chinese": "电影",
+      "type": "单词"
+    },
+    {
+      "id": 82,
+      "english": "idea",
+      "phonetic": "/aɪˈdɪə/",
+      "chinese": "想法；主意",
+      "type": "单词"
+    },
+    {
+      "id": 83,
+      "english": "fly",
+      "phonetic": "/flaɪ/",
+      "chinese": "操纵（飞行器等）；飞",
+      "type": "单词"
+    },
+    {
+      "id": 84,
+      "english": "kite",
+      "phonetic": "/kaɪt/",
+      "chinese": "风筝",
+      "type": "单词"
+    },
+    {
+      "id": 85,
+      "english": "snowman",
+      "phonetic": "/ˈsnəʊmæn/",
+      "chinese": "雪人",
+      "type": "单词"
+    },
+    {
+      "id": 86,
+      "english": "their",
+      "phonetic": "/ðeə(r)/",
+      "chinese": "他们的；她们的；它们的",
+      "type": "单词"
+    },
+    {
+      "id": 87,
+      "english": "swim",
+      "phonetic": "/swɪm/",
+      "chinese": "游泳",
+      "type": "单词"
+    },
+    {
+      "id": 88,
+      "english": "Sydney",
+      "phonetic": "/ˈsɪdni/",
+      "chinese": "悉尼",
+      "type": "单词"
+    },
+    {
+      "id": 89,
+      "english": "whose",
+      "phonetic": "/huːz/",
+      "chinese": "谁的",
+      "type": "单词"
+    },
+    {
+      "id": 90,
+      "english": "sweater",
+      "phonetic": "/ˈswetə(r)/",
+      "chinese": "毛衣",
+      "type": "单词"
+    },
+    {
+      "id": 91,
+      "english": "sock",
+      "phonetic": "/sɒk/",
+      "chinese": "短袜",
+      "type": "单词"
+    },
+    {
+      "id": 92,
+      "english": "mine",
+      "phonetic": "/maɪn/",
+      "chinese": "我的（东西）",
+      "type": "单词"
+    },
+    {
+      "id": 93,
+      "english": "wear",
+      "phonetic": "/weə(r)/",
+      "chinese": "穿；戴",
+      "type": "单词"
+    },
+    {
+      "id": 94,
+      "english": "shirt",
+      "phonetic": "/ʃɜːt/",
+      "chinese": "衬衫",
+      "type": "单词"
+    },
+    {
+      "id": 95,
+      "english": "coat",
+      "phonetic": "/kəʊt/",
+      "chinese": "大衣；外套",
+      "type": "单词"
+    },
+    {
+      "id": 96,
+      "english": "dress",
+      "phonetic": "/dres/",
+      "chinese": "连衣裙",
+      "type": "单词"
+    },
+    {
+      "id": 97,
+      "english": "which",
+      "phonetic": "/wɪtʃ/",
+      "chinese": "哪一个；哪一些",
+      "type": "单词"
+    },
+    {
+      "id": 98,
+      "english": "season",
+      "phonetic": "/ˈsiːzn/",
+      "chinese": "季节",
+      "type": "单词"
+    },
+    {
+      "id": 99,
+      "english": "winter",
+      "phonetic": "/ˈwɪntə(r)/",
+      "chinese": "冬天",
+      "type": "单词"
+    },
+    {
+      "id": 100,
+      "english": "snow",
+      "phonetic": "/snəʊ/",
+      "chinese": "下雪；雪",
+      "type": "单词"
+    },
+    {
+      "id": 101,
+      "english": "spring",
+      "phonetic": "/sprɪŋ/",
+      "chinese": "春天",
+      "type": "单词"
+    },
+    {
+      "id": 102,
+      "english": "summer",
+      "phonetic": "/ˈsʌmə(r)/",
+      "chinese": "夏天",
+      "type": "单词"
+    },
+    {
+      "id": 103,
+      "english": "autumn",
+      "phonetic": "/ˈɔːtəm/",
+      "chinese": "秋天",
+      "type": "单词"
+    },
+    {
+      "id": 104,
+      "english": "T-shirt",
+      "phonetic": "/ˈtiː ʃɜːt/",
+      "chinese": "T恤衫",
+      "type": "单词"
+    },
+    {
+      "id": 105,
+      "english": "fall",
+      "phonetic": "/fɔːl/",
+      "chinese": "落下；秋天",
+      "type": "单词"
+    },
+    {
+      "id": 106,
+      "english": "leaf",
+      "phonetic": "/liːf/",
+      "chinese": "叶",
+      "type": "单词"
+    },
+    {
+      "id": 107,
+      "english": "glove",
+      "phonetic": "/ɡlʌv/",
+      "chinese": "手套",
+      "type": "单词"
+    },
+    {
+      "id": 108,
+      "english": "then",
+      "phonetic": "/ðen/",
+      "chinese": "然后；那时",
+      "type": "单词"
+    },
+    {
+      "id": 109,
+      "english": "first floor",
+      "phonetic": "/ˌfɜːst ˈflɔː(r)/",
+      "chinese": "一楼",
+      "type": "单词"
+    },
+    {
+      "id": 110,
+      "english": "second floor",
+      "phonetic": "/ˈsekənd ˈflɔː(r)/",
+      "chinese": "二楼",
+      "type": "单词"
+    },
+    {
+      "id": 111,
+      "english": "teachers' office",
+      "phonetic": "/ˈtiːtʃəz ˈɒfɪs/",
+      "chinese": "教师办公室",
+      "type": "单词"
+    },
+    {
+      "id": 112,
+      "english": "computer room",
+      "phonetic": "/kəmˈpjuːtə(r) ruːm/",
+      "chinese": "计算机房",
+      "type": "单词"
+    },
+    {
+      "id": 113,
+      "english": "art room",
+      "phonetic": "/ɑːt ruːm/",
+      "chinese": "美术教室",
+      "type": "单词"
+    },
+    {
+      "id": 114,
+      "english": "music room",
+      "phonetic": "/ˈmjuːzɪk ruːm/",
+      "chinese": "音乐教室",
+      "type": "单词"
+    },
+    {
+      "id": 115,
+      "english": "class",
+      "phonetic": "/klɑːs/",
+      "chinese": "班；班级",
+      "type": "单词"
+    },
+    {
+      "id": 116,
+      "english": "homework",
+      "phonetic": "/ˈhəʊmwɜːk/",
+      "chinese": "作业",
+      "type": "单词"
+    },
+    {
+      "id": 117,
+      "english": "way",
+      "phonetic": "/weɪ/",
+      "chinese": "方向",
+      "type": "单词"
+    },
+    {
+      "id": 118,
+      "english": "breakfast",
+      "phonetic": "/ˈbrekfəst/",
+      "chinese": "早餐；早饭",
+      "type": "单词"
+    },
+    {
+      "id": 119,
+      "english": "lunch",
+      "phonetic": "/lʌntʃ/",
+      "chinese": "午餐；午饭",
+      "type": "单词"
+    },
+    {
+      "id": 120,
+      "english": "dinner",
+      "phonetic": "/ˈdɪnə(r)/",
+      "chinese": "（中午或晚上吃的）正餐",
+      "type": "单词"
+    },
+    {
+      "id": 121,
+      "english": "English class",
+      "phonetic": "/ˈɪŋɡlɪʃ klɑːs/",
+      "chinese": "英语课",
+      "type": "单词"
+    },
+    {
+      "id": 122,
+      "english": "music class",
+      "phonetic": "/ˈmjuːzɪk klɑːs/",
+      "chinese": "音乐课",
+      "type": "单词"
+    },
+    {
+      "id": 123,
+      "english": "PE class",
+      "phonetic": "/ˌpiː ˈiː klɑːs/",
+      "chinese": "体育课",
+      "type": "单词"
+    },
+    {
+      "id": 124,
+      "english": "o'clock",
+      "phonetic": "/əˈklɒk/",
+      "chinese": "（表示整点）……点钟",
+      "type": "单词"
+    },
+    {
+      "id": 125,
+      "english": "kid",
+      "phonetic": "/kɪd/",
+      "chinese": "小孩",
+      "type": "单词"
+    },
+    {
+      "id": 126,
+      "english": "thirty",
+      "phonetic": "/ˈθɜːti/",
+      "chinese": "三十",
+      "type": "单词"
+    },
+    {
+      "id": 127,
+      "english": "forty",
+      "phonetic": "/ˈfɔːti/",
+      "chinese": "四十",
+      "type": "单词"
+    },
+    {
+      "id": 128,
+      "english": "outside",
+      "phonetic": "/ˌaʊtˈsaɪd/",
+      "chinese": "在户外",
+      "type": "单词"
+    },
+    {
+      "id": 129,
+      "english": "degree",
+      "phonetic": "/dɪˈɡriː/",
+      "chinese": "度；度数",
+      "type": "单词"
+    },
+    {
+      "id": 130,
+      "english": "world",
+      "phonetic": "/wɜːld/",
+      "chinese": "世界",
+      "type": "单词"
+    },
+    {
+      "id": 131,
+      "english": "London",
+      "phonetic": "/ˈlʌndən/",
+      "chinese": "伦敦",
+      "type": "单词"
+    },
+    {
+      "id": 132,
+      "english": "Moscow",
+      "phonetic": "/ˈmɒskəʊ/",
+      "chinese": "莫斯科",
+      "type": "单词"
+    },
+    {
+      "id": 133,
+      "english": "Singapore",
+      "phonetic": "/ˌsɪŋəˈpɔː(r)/",
+      "chinese": "新加坡",
+      "type": "单词"
+    },
+    {
+      "id": 134,
+      "english": "tomato",
+      "phonetic": "/təˈmɑːtəʊ/",
+      "chinese": "西红柿",
+      "type": "单词"
+    },
+    {
+      "id": 135,
+      "english": "potato",
+      "phonetic": "/pəˈteɪtəʊ/",
+      "chinese": "马铃薯；土豆",
+      "type": "单词"
+    },
+    {
+      "id": 136,
+      "english": "green beans",
+      "phonetic": "/ɡriːn biːnz/",
+      "chinese": "豆角；四季豆",
+      "type": "单词"
+    },
+    {
+      "id": 137,
+      "english": "carrot",
+      "phonetic": "/ˈkærət/",
+      "chinese": "胡萝卜",
+      "type": "单词"
+    },
+    {
+      "id": 138,
+      "english": "horse",
+      "phonetic": "/hɔːs/",
+      "chinese": "马",
+      "type": "单词"
+    },
+    {
+      "id": 139,
+      "english": "cow",
+      "phonetic": "/kaʊ/",
+      "chinese": "母牛；奶牛",
+      "type": "单词"
+    },
+    {
+      "id": 140,
+      "english": "sheep",
+      "phonetic": "/ʃiːp/",
+      "chinese": "羊；绵羊",
+      "type": "单词"
+    },
+    {
+      "id": 141,
+      "english": "hen",
+      "phonetic": "/hen/",
+      "chinese": "母鸡",
+      "type": "单词"
+    },
+    {
+      "id": 142,
+      "english": "these",
+      "phonetic": "/ðiːz/",
+      "chinese": "这些",
+      "type": "单词"
+    },
+    {
+      "id": 143,
+      "english": "those",
+      "phonetic": "/ðəʊz/",
+      "chinese": "那些",
+      "type": "单词"
+    },
+    {
+      "id": 144,
+      "english": "animal",
+      "phonetic": "/ˈænɪml/",
+      "chinese": "兽；动物",
+      "type": "单词"
+    },
+    {
+      "id": 145,
+      "english": "farm",
+      "phonetic": "/fɑːm/",
+      "chinese": "农场",
+      "type": "单词"
+    },
+    {
+      "id": 146,
+      "english": "goat",
+      "phonetic": "/ɡəʊt/",
+      "chinese": "山羊",
+      "type": "单词"
+    },
+    {
+      "id": 147,
+      "english": "eat",
+      "phonetic": "/iːt/",
+      "chinese": "吃",
+      "type": "单词"
+    },
+    {
+      "id": 148,
+      "english": "yum",
+      "phonetic": "/jʌm/",
+      "chinese": "（表示味道或气味非常好）",
+      "type": "单词"
+    },
+    {
+      "id": 149,
+      "english": "vegetable",
+      "phonetic": "/ˈvedʒtəbl/",
+      "chinese": "蔬菜",
+      "type": "单词"
+    },
+    {
+      "id": 150,
+      "english": "clothes",
+      "phonetic": "/kləʊðz/",
+      "chinese": "衣服；服装",
+      "type": "单词"
+    },
+    {
+      "id": 151,
+      "english": "pants",
+      "phonetic": "/pænts/",
+      "chinese": "裤子",
+      "type": "单词"
+    },
+    {
+      "id": 152,
+      "english": "hat",
+      "phonetic": "/hæt/",
+      "chinese": "（常指带檐的）帽子",
+      "type": "单词"
+    },
+    {
+      "id": 153,
+      "english": "skirt",
+      "phonetic": "/skɜːt/",
+      "chinese": "女裙",
+      "type": "单词"
+    },
+    {
+      "id": 154,
+      "english": "socks",
+      "phonetic": "/sɒks/",
+      "chinese": "短袜（复数）",
+      "type": "单词"
+    },
+    {
+      "id": 155,
+      "english": "shoes",
+      "phonetic": "/ʃuːz/",
+      "chinese": "鞋（复数）",
+      "type": "单词"
+    },
+    {
+      "id": 156,
+      "english": "shorts",
+      "phonetic": "/ʃɔːts/",
+      "chinese": "短裤",
+      "type": "单词"
+    },
+    {
+      "id": 157,
+      "english": "yours",
+      "phonetic": "/jɔːz/",
+      "chinese": "你的；你们的（东西）",
+      "type": "单词"
+    },
+    {
+      "id": 158,
+      "english": "pack",
+      "phonetic": "/pæk/",
+      "chinese": "收拾（行李）",
+      "type": "单词"
+    },
+    {
+      "id": 159,
+      "english": "wait",
+      "phonetic": "/weɪt/",
+      "chinese": "等待",
+      "type": "单词"
+    },
+    {
+      "id": 160,
+      "english": "gloves",
+      "phonetic": "/ɡlʌvz/",
+      "chinese": "（分手指的）手套",
+      "type": "单词"
+    },
+    {
+      "id": 161,
+      "english": "scarf",
+      "phonetic": "/skɑːf/",
+      "chinese": "围巾；披巾",
+      "type": "单词"
+    },
+    {
+      "id": 162,
+      "english": "umbrella",
+      "phonetic": "/ʌmˈbrelə/",
+      "chinese": "伞；雨伞",
+      "type": "单词"
+    },
+    {
+      "id": 163,
+      "english": "sunglasses",
+      "phonetic": "/ˈsʌnɡlɑːsɪz/",
+      "chinese": "太阳镜",
+      "type": "单词"
+    },
+    {
+      "id": 164,
+      "english": "pretty",
+      "phonetic": "/ˈprɪti/",
+      "chinese": "美观的；精致的",
+      "type": "单词"
+    },
+    {
+      "id": 165,
+      "english": "expensive",
+      "phonetic": "/ɪkˈspensɪv/",
+      "chinese": "昂贵的；花钱多的",
+      "type": "单词"
+    },
+    {
+      "id": 166,
+      "english": "cheap",
+      "phonetic": "/tʃiːp/",
+      "chinese": "花钱少的；便宜的",
+      "type": "单词"
+    },
+    {
+      "id": 167,
+      "english": "nice",
+      "phonetic": "/naɪs/",
+      "chinese": "好的",
+      "type": "单词"
+    },
+    {
+      "id": 168,
+      "english": "how much",
+      "phonetic": "/haʊ mʌtʃ/",
+      "chinese": "多少钱",
+      "type": "单词"
+    },
+    {
+      "id": 169,
+      "english": "eighty",
+      "phonetic": "/ˈeɪti/",
+      "chinese": "八十",
+      "type": "单词"
+    },
+    {
+      "id": 170,
+      "english": "dollar",
+      "phonetic": "/ˈdɒlə(r)/",
+      "chinese": "元（美国、加拿大等国的货币单位）",
+      "type": "单词"
+    },
+    {
+      "id": 171,
+      "english": "sale",
+      "phonetic": "/seɪl/",
+      "chinese": "特价销售；大减价",
+      "type": "单词"
+    },
+    {
+      "id": 172,
+      "english": "more",
+      "phonetic": "/mɔː(r)/",
+      "chinese": "更多的",
+      "type": "单词"
+    },
+    {
+      "id": 173,
+      "english": "us",
+      "phonetic": "/ʌs/",
+      "chinese": "我们（宾格）",
+      "type": "单词"
+    },
+    {
+      "id": 174,
+      "english": "try on",
+      "phonetic": "/traɪ ɒn/",
+      "chinese": "试穿",
+      "type": "单词"
+    },
+    {
+      "id": 175,
+      "english": "size",
+      "phonetic": "/saɪz/",
+      "chinese": "尺码；号",
+      "type": "单词"
+    },
+    {
+      "id": 176,
+      "english": "friend",
+      "phonetic": "/frend/",
+      "chinese": "朋友",
+      "type": "单词"
+    },
+    {
+      "id": 177,
+      "english": "tall",
+      "phonetic": "/tɔːl/",
+      "chinese": "高的",
+      "type": "单词"
+    },
+    {
+      "id": 178,
+      "english": "short",
+      "phonetic": "/ʃɔːt/",
+      "chinese": "矮的；短的",
+      "type": "单词"
+    },
+    {
+      "id": 179,
+      "english": "thin",
+      "phonetic": "/θɪn/",
+      "chinese": "瘦的",
+      "type": "单词"
+    },
+    {
+      "id": 180,
+      "english": "long",
+      "phonetic": "/lɒŋ/",
+      "chinese": "长的",
+      "type": "单词"
+    },
+    {
+      "id": 181,
+      "english": "eye",
+      "phonetic": "/aɪ/",
+      "chinese": "眼睛",
+      "type": "单词"
+    },
+    {
+      "id": 182,
+      "english": "ear",
+      "phonetic": "/ɪə(r)/",
+      "chinese": "耳朵",
+      "type": "单词"
+    },
+    {
+      "id": 183,
+      "english": "mouth",
+      "phonetic": "/maʊθ/",
+      "chinese": "嘴",
+      "type": "单词"
+    },
+    {
+      "id": 184,
+      "english": "face",
+      "phonetic": "/feɪs/",
+      "chinese": "脸",
+      "type": "单词"
+    },
+    {
+      "id": 185,
+      "english": "smile",
+      "phonetic": "/smaɪl/",
+      "chinese": "微笑",
+      "type": "单词"
+    },
+    {
+      "id": 186,
+      "english": "special",
+      "phonetic": "/ˈspeʃl/",
+      "chinese": "特别的",
+      "type": "单词"
+    },
+    {
+      "id": 187,
+      "english": "different",
+      "phonetic": "/ˈdɪfrənt/",
+      "chinese": "不同的",
+      "type": "单词"
+    },
+    {
+      "id": 188,
+      "english": "weiqi",
+      "phonetic": "/ˈweɪtʃiː/",
+      "chinese": "围棋",
+      "type": "单词"
+    },
+    {
+      "id": 189,
+      "english": "share",
+      "phonetic": "/ʃeə(r)/",
+      "chinese": "分享",
+      "type": "单词"
+    },
+    {
+      "id": 190,
+      "english": "museum",
+      "phonetic": "/mjuˈziːəm/",
+      "chinese": "博物馆",
+      "type": "单词"
+    },
+    {
+      "id": 191,
+      "english": "garden",
+      "phonetic": "/ˈɡɑːdn/",
+      "chinese": "花园",
+      "type": "单词"
+    },
+    {
+      "id": 192,
+      "english": "cinema",
+      "phonetic": "/ˈsɪnəmə/",
+      "chinese": "电影院",
+      "type": "单词"
+    },
+    {
+      "id": 193,
+      "english": "gift",
+      "phonetic": "/ɡɪft/",
+      "chinese": "礼物",
+      "type": "单词"
+    },
+    {
+      "id": 194,
+      "english": "listen",
+      "phonetic": "/ˈlɪsn/",
+      "chinese": "听",
+      "type": "单词"
+    },
+    {
+      "id": 195,
+      "english": "sorry",
+      "phonetic": "/ˈsɒri/",
+      "chinese": "对不起",
+      "type": "单词"
+    },
+    {
+      "id": 196,
+      "english": "late",
+      "phonetic": "/leɪt/",
+      "chinese": "迟到",
+      "type": "单词"
+    },
+    {
+      "id": 197,
+      "english": "ready",
+      "phonetic": "/ˈredi/",
+      "chinese": "准备好的",
+      "type": "单词"
+    },
+    {
+      "id": 198,
+      "english": "blackboard",
+      "phonetic": "/ˈblækbɔːd/",
+      "chinese": "黑板",
+      "type": "单词"
+    },
+    {
+      "id": 199,
+      "english": "desk",
+      "phonetic": "/desk/",
+      "chinese": "书桌；课桌",
+      "type": "单词"
+    },
+    {
+      "id": 200,
+      "english": "chair",
+      "phonetic": "/tʃeə(r)/",
+      "chinese": "椅子",
+      "type": "单词"
+    },
+    {
+      "id": 201,
+      "english": "tidy",
+      "phonetic": "/ˈtaɪdi/",
+      "chinese": "整洁的；整理",
+      "type": "单词"
+    },
+    {
+      "id": 202,
+      "english": "music",
+      "phonetic": "/ˈmjuːzɪk/",
+      "chinese": "音乐",
+      "type": "单词"
+    },
+    {
+      "id": 203,
+      "english": "door",
+      "phonetic": "/dɔː(r)/",
+      "chinese": "门",
+      "type": "单词"
+    },
+    {
+      "id": 204,
+      "english": "window",
+      "phonetic": "/ˈwɪndəʊ/",
+      "chinese": "窗",
+      "type": "单词"
+    },
+    {
+      "id": 205,
+      "english": "fan",
+      "phonetic": "/fæn/",
+      "chinese": "风扇",
+      "type": "单词"
+    },
+    {
+      "id": 206,
+      "english": "when",
+      "phonetic": "/wen/",
+      "chinese": "当……时",
+      "type": "单词"
+    },
+    {
+      "id": 207,
+      "english": "light",
+      "phonetic": "/laɪt/",
+      "chinese": "灯",
+      "type": "单词"
+    },
+    {
+      "id": 208,
+      "english": "picture",
+      "phonetic": "/ˈpɪktʃə(r)/",
+      "chinese": "画；图画",
+      "type": "单词"
+    },
+    {
+      "id": 209,
+      "english": "wall",
+      "phonetic": "/wɔːl/",
+      "chinese": "墙壁",
+      "type": "单词"
+    },
+    {
+      "id": 210,
+      "english": "duty",
+      "phonetic": "/ˈdjuːti/",
+      "chinese": "值日；职责",
+      "type": "单词"
+    },
+    {
+      "id": 211,
+      "english": "rule",
+      "phonetic": "/ruːl/",
+      "chinese": "规则",
+      "type": "单词"
+    },
+    {
+      "id": 212,
+      "english": "follow",
+      "phonetic": "/ˈfɒləʊ/",
+      "chinese": "遵守；跟随",
+      "type": "单词"
+    },
+    {
+      "id": 213,
+      "english": "keep",
+      "phonetic": "/kiːp/",
+      "chinese": "保持",
+      "type": "单词"
+    },
+    {
+      "id": 214,
+      "english": "turn off",
+      "phonetic": "/tɜːn ɒf/",
+      "chinese": "关掉",
+      "type": "单词"
+    },
+    {
+      "id": 215,
+      "english": "hand out",
+      "phonetic": "/hænd aʊt/",
+      "chinese": "分发",
+      "type": "单词"
+    },
+    {
+      "id": 216,
+      "english": "put up",
+      "phonetic": "/pʊt ʌp/",
+      "chinese": "举起；张贴",
+      "type": "单词"
+    },
+    {
+      "id": 217,
+      "english": "hurry up",
+      "phonetic": "/ˈhʌri ʌp/",
+      "chinese": "快点",
+      "type": "单词"
+    },
+    {
+      "id": 218,
+      "english": "be late for class",
+      "phonetic": "/biː leɪt fɔː(r) klɑːs/",
+      "chinese": "上课迟到",
+      "type": "短语"
+    },
+    {
+      "id": 219,
+      "english": "clean the blackboard",
+      "phonetic": "/kliːn ðə ˈblækbɔːd/",
+      "chinese": "擦黑板",
+      "type": "短语"
+    },
+    {
+      "id": 220,
+      "english": "clean the floor",
+      "phonetic": "/kliːn ðə flɔː(r)/",
+      "chinese": "扫地",
+      "type": "短语"
+    },
+    {
+      "id": 221,
+      "english": "turn off the lights",
+      "phonetic": "/tɜːn ɒf ðə laɪts/",
+      "chinese": "关灯",
+      "type": "短语"
+    },
+    {
+      "id": 222,
+      "english": "be on duty",
+      "phonetic": "/biː ɒn ˈdjuːti/",
+      "chinese": "值日",
+      "type": "短语"
+    },
+    {
+      "id": 223,
+      "english": "keep the classroom clean",
+      "phonetic": "/kiːp ðə ˈklɑːsruːm kliːn/",
+      "chinese": "保持教室干净",
+      "type": "短语"
+    },
+    {
+      "id": 224,
+      "english": "watch TV",
+      "phonetic": "/wɒtʃ ˌtiː ˈviː/",
+      "chinese": "看电视",
+      "type": "短语"
+    },
+    {
+      "id": 225,
+      "english": "do homework",
+      "phonetic": "/duː ˈhəʊmwɜːk/",
+      "chinese": "做作业",
+      "type": "短语"
+    },
+    {
+      "id": 226,
+      "english": "get up",
+      "phonetic": "/ɡet ʌp/",
+      "chinese": "起床",
+      "type": "短语"
+    },
+    {
+      "id": 227,
+      "english": "go to school",
+      "phonetic": "/ɡəʊ tuː skuːl/",
+      "chinese": "去上学",
+      "type": "短语"
+    },
+    {
+      "id": 228,
+      "english": "go home",
+      "phonetic": "/ɡəʊ həʊm/",
+      "chinese": "回家",
+      "type": "短语"
+    },
+    {
+      "id": 229,
+      "english": "go to bed",
+      "phonetic": "/ɡəʊ tuː bed/",
+      "chinese": "上床睡觉",
+      "type": "短语"
+    },
+    {
+      "id": 230,
+      "english": "go to the playground",
+      "phonetic": "/ɡəʊ tuː ðə ˈpleɪɡraʊnd/",
+      "chinese": "去操场",
+      "type": "短语"
+    },
+    {
+      "id": 231,
+      "english": "have breakfast",
+      "phonetic": "/hæv ˈbrekfəst/",
+      "chinese": "吃早餐",
+      "type": "短语"
+    },
+    {
+      "id": 232,
+      "english": "have lunch",
+      "phonetic": "/hæv lʌntʃ/",
+      "chinese": "吃午餐",
+      "type": "短语"
+    },
+    {
+      "id": 233,
+      "english": "have dinner",
+      "phonetic": "/hæv ˈdɪnə(r)/",
+      "chinese": "吃晚餐",
+      "type": "短语"
+    },
+    {
+      "id": 234,
+      "english": "time for class",
+      "phonetic": "/taɪm fɔː(r) klɑːs/",
+      "chinese": "上课时间到了",
+      "type": "短语"
+    },
+    {
+      "id": 235,
+      "english": "weather report",
+      "phonetic": "/ˈweðə(r) rɪˈpɔːt/",
+      "chinese": "天气预报",
+      "type": "短语"
+    },
+    {
+      "id": 236,
+      "english": "be careful",
+      "phonetic": "/biː ˈkeəfl/",
+      "chinese": "小心",
+      "type": "短语"
+    },
+    {
+      "id": 237,
+      "english": "in Beijing",
+      "phonetic": "/ɪn ˌbeɪˈdʒɪŋ/",
+      "chinese": "在北京",
+      "type": "短语"
+    },
+    {
+      "id": 238,
+      "english": "at the farm",
+      "phonetic": "/æt ðə fɑːm/",
+      "chinese": "在农场",
+      "type": "短语"
+    },
+    {
+      "id": 239,
+      "english": "these tomatoes",
+      "phonetic": "/ðiːz təˈmɑːtəʊz/",
+      "chinese": "这些西红柿",
+      "type": "短语"
+    },
+    {
+      "id": 240,
+      "english": "how many horses",
+      "phonetic": "/haʊ ˈmeni ˈhɔːsɪz/",
+      "chinese": "多少匹马",
+      "type": "短语"
+    },
+    {
+      "id": 241,
+      "english": "whose coat",
+      "phonetic": "/huːz kəʊt/",
+      "chinese": "谁的外套",
+      "type": "短语"
+    },
+    {
+      "id": 242,
+      "english": "put on your shirt",
+      "phonetic": "/pʊt ɒn jɔː(r) ʃɜːt/",
+      "chinese": "穿上你的衬衫",
+      "type": "短语"
+    },
+    {
+      "id": 243,
+      "english": "try on",
+      "phonetic": "/traɪ ɒn/",
+      "chinese": "试穿",
+      "type": "短语"
+    },
+    {
+      "id": 244,
+      "english": "how much",
+      "phonetic": "/haʊ mʌtʃ/",
+      "chinese": "多少钱",
+      "type": "短语"
+    },
+    {
+      "id": 245,
+      "english": "on the first floor",
+      "phonetic": "/ɒn ðə ˌfɜːst ˈflɔː(r)/",
+      "chinese": "在一楼",
+      "type": "短语"
+    },
+    {
+      "id": 246,
+      "english": "next to the library",
+      "phonetic": "/nekst tuː ðə ˈlaɪbrəri/",
+      "chinese": "紧邻图书馆",
+      "type": "短语"
+    },
+    {
+      "id": 247,
+      "english": "teachers' office",
+      "phonetic": "/ˈtiːtʃəz ˈɒfɪs/",
+      "chinese": "教师办公室",
+      "type": "短语"
+    },
+    {
+      "id": 248,
+      "english": "help at home",
+      "phonetic": "/help æt həʊm/",
+      "chinese": "在家帮忙",
+      "type": "短语"
+    },
+    {
+      "id": 249,
+      "english": "do some chores",
+      "phonetic": "/duː sʌm tʃɔːz/",
+      "chinese": "做一些家务活",
+      "type": "短语"
+    },
+    {
+      "id": 250,
+      "english": "clean the room",
+      "phonetic": "/kliːn ðə ruːm/",
+      "chinese": "打扫房间",
+      "type": "短语"
+    },
+    {
+      "id": 251,
+      "english": "sweep the floor",
+      "phonetic": "/swiːp ðə flɔː(r)/",
+      "chinese": "扫地",
+      "type": "短语"
+    },
+    {
+      "id": 252,
+      "english": "look after",
+      "phonetic": "/lʊk ˈɑːftə(r)/",
+      "chinese": "照顾",
+      "type": "短语"
+    },
+    {
+      "id": 253,
+      "english": "cook together",
+      "phonetic": "/kʊk təˈɡeðə(r)/",
+      "chinese": "一起做饭",
+      "type": "短语"
+    },
+    {
+      "id": 254,
+      "english": "have fun",
+      "phonetic": "/hæv fʌn/",
+      "chinese": "玩得开心",
+      "type": "短语"
+    },
+    {
+      "id": 255,
+      "english": "make the bed",
+      "phonetic": "/meɪk ðə bed/",
+      "chinese": "铺床",
+      "type": "短语"
+    },
+    {
+      "id": 256,
+      "english": "make a gift",
+      "phonetic": "/meɪk ə ɡɪft/",
+      "chinese": "制作一个礼物",
+      "type": "短语"
+    },
+    {
+      "id": 257,
+      "english": "busy and tired",
+      "phonetic": "/ˈbɪzi ænd ˈtaɪəd/",
+      "chinese": "又忙又累",
+      "type": "短语"
+    },
+    {
+      "id": 258,
+      "english": "a new friend",
+      "phonetic": "/ə njuː frend/",
+      "chinese": "一个新朋友",
+      "type": "短语"
+    },
+    {
+      "id": 259,
+      "english": "your friend's name",
+      "phonetic": "/jɔː(r) frendz neɪm/",
+      "chinese": "你朋友的名字",
+      "type": "短语"
+    },
+    {
+      "id": 260,
+      "english": "tall and strong",
+      "phonetic": "/tɔːl ænd strɒŋ/",
+      "chinese": "又高又壮",
+      "type": "短语"
+    },
+    {
+      "id": 261,
+      "english": "short and thin",
+      "phonetic": "/ʃɔːt ænd θɪn/",
+      "chinese": "又矮又瘦",
+      "type": "短语"
+    },
+    {
+      "id": 262,
+      "english": "quiet and kind",
+      "phonetic": "/ˈkwaɪət ænd kaɪnd/",
+      "chinese": "安静而善良",
+      "type": "短语"
+    },
+    {
+      "id": 263,
+      "english": "long hair",
+      "phonetic": "/lɒŋ heə(r)/",
+      "chinese": "长头发",
+      "type": "短语"
+    },
+    {
+      "id": 264,
+      "english": "best friend",
+      "phonetic": "/best frend/",
+      "chinese": "最好的朋友",
+      "type": "短语"
+    },
+    {
+      "id": 265,
+      "english": "read books",
+      "phonetic": "/riːd bʊks/",
+      "chinese": "读书",
+      "type": "短语"
+    },
+    {
+      "id": 266,
+      "english": "play games",
+      "phonetic": "/pleɪ ɡeɪmz/",
+      "chinese": "玩游戏",
+      "type": "短语"
+    },
+    {
+      "id": 267,
+      "english": "play football",
+      "phonetic": "/pleɪ ˈfʊtbɔːl/",
+      "chinese": "踢足球",
+      "type": "短语"
+    },
+    {
+      "id": 268,
+      "english": "play basketball",
+      "phonetic": "/pleɪ ˈbɑːskɪtbɔːl/",
+      "chinese": "打篮球",
+      "type": "短语"
+    },
+    {
+      "id": 269,
+      "english": "help me with",
+      "phonetic": "/help miː wɪð/",
+      "chinese": "帮助我做……",
+      "type": "短语"
+    },
+    {
+      "id": 270,
+      "english": "make others smile",
+      "phonetic": "/meɪk ˈʌðəz smaɪl/",
+      "chinese": "让其他人微笑",
+      "type": "短语"
+    },
+    {
+      "id": 271,
+      "english": "in a community",
+      "phonetic": "/ɪn ə kəˈmjuːnəti/",
+      "chinese": "在一个社区里",
+      "type": "短语"
+    },
+    {
+      "id": 272,
+      "english": "take a walk",
+      "phonetic": "/teɪk ə wɔːk/",
+      "chinese": "散步",
+      "type": "短语"
+    },
+    {
+      "id": 273,
+      "english": "do sports",
+      "phonetic": "/duː spɔːts/",
+      "chinese": "做运动",
+      "type": "短语"
+    },
+    {
+      "id": 274,
+      "english": "go shopping",
+      "phonetic": "/ɡəʊ ˈʃɒpɪŋ/",
+      "chinese": "去购物",
+      "type": "短语"
+    },
+    {
+      "id": 275,
+      "english": "see a doctor",
+      "phonetic": "/siː ə ˈdɒktə(r)/",
+      "chinese": "看医生",
+      "type": "短语"
+    },
+    {
+      "id": 276,
+      "english": "read stories",
+      "phonetic": "/riːd ˈstɔːriz/",
+      "chinese": "读故事",
+      "type": "短语"
+    },
+    {
+      "id": 277,
+      "english": "buy gifts",
+      "phonetic": "/baɪ ɡɪfts/",
+      "chinese": "买礼物",
+      "type": "短语"
+    },
+    {
+      "id": 278,
+      "english": "feel cold",
+      "phonetic": "/fiːl kəʊld/",
+      "chinese": "感到寒冷",
+      "type": "短语"
+    },
+    {
+      "id": 279,
+      "english": "go back home",
+      "phonetic": "/ɡəʊ bæk həʊm/",
+      "chinese": "回家",
+      "type": "短语"
+    },
+    {
+      "id": 280,
+      "english": "a gym",
+      "phonetic": "/ə dʒɪm/",
+      "chinese": "一个体育馆",
+      "type": "短语"
+    },
+    {
+      "id": 281,
+      "english": "fly a kite",
+      "phonetic": "/flaɪ ə kaɪt/",
+      "chinese": "放风筝",
+      "type": "短语"
+    },
+    {
+      "id": 282,
+      "english": "make a snowman",
+      "phonetic": "/meɪk ə ˈsnəʊmæn/",
+      "chinese": "堆雪人",
+      "type": "短语"
+    },
+    {
+      "id": 283,
+      "english": "wear a sweater",
+      "phonetic": "/weə(r) ə ˈswetə(r)/",
+      "chinese": "穿毛衣",
+      "type": "短语"
+    },
+    {
+      "id": 284,
+      "english": "wear shorts",
+      "phonetic": "/weə(r) ʃɔːts/",
+      "chinese": "穿短裤",
+      "type": "短语"
+    },
+    {
+      "id": 285,
+      "english": "play in the snow",
+      "phonetic": "/pleɪ ɪn ðə snəʊ/",
+      "chinese": "在雪里玩",
+      "type": "短语"
+    },
+    {
+      "id": 286,
+      "english": "get together",
+      "phonetic": "/ɡet təˈɡeðə(r)/",
+      "chinese": "聚会",
+      "type": "短语"
+    },
+    {
+      "id": 287,
+      "english": "what about you",
+      "phonetic": "/wɒt əˈbaʊt juː/",
+      "chinese": "你呢",
+      "type": "短语"
+    },
+    {
+      "id": 288,
+      "english": "on Christmas Day",
+      "phonetic": "/ɒn ˈkrɪsməs deɪ/",
+      "chinese": "在圣诞节",
+      "type": "短语"
+    },
+    {
+      "id": 289,
+      "english": "come from",
+      "phonetic": "/kʌm frɒm/",
+      "chinese": "来自于",
+      "type": "短语"
+    },
+    {
+      "id": 290,
+      "english": "be good for",
+      "phonetic": "/biː ɡʊd fɔː(r)/",
+      "chinese": "有益于",
+      "type": "短语"
+    },
+    {
+      "id": 291,
+      "english": "have a look",
+      "phonetic": "/hæv ə lʊk/",
+      "chinese": "看一看",
+      "type": "短语"
+    },
+    {
+      "id": 292,
+      "english": "set the table",
+      "phonetic": "/set ðə ˈteɪbl/",
+      "chinese": "摆放餐具",
+      "type": "短语"
+    },
+    {
+      "id": 293,
+      "english": "clear the table",
+      "phonetic": "/klɪə(r) ðə ˈteɪbl/",
+      "chinese": "收拾餐桌",
+      "type": "短语"
+    },
+    {
+      "id": 294,
+      "english": "a knife and fork",
+      "phonetic": "/ə naɪf ænd fɔːk/",
+      "chinese": "一副刀叉",
+      "type": "短语"
+    },
+    {
+      "id": 295,
+      "english": "use chopsticks",
+      "phonetic": "/juːz ˈtʃɒpstɪks/",
+      "chinese": "使用筷子",
+      "type": "短语"
+    },
+    {
+      "id": 296,
+      "english": "under the fan",
+      "phonetic": "/ˈʌndə(r) ðə fæn/",
+      "chinese": "在风扇下面",
+      "type": "短语"
+    },
+    {
+      "id": 297,
+      "english": "on the desk",
+      "phonetic": "/ɒn ðə desk/",
+      "chinese": "在桌子上",
+      "type": "短语"
+    },
+    {
+      "id": 298,
+      "english": "in the music room",
+      "phonetic": "/ɪn ðə ˈmjuːzɪk ruːm/",
+      "chinese": "在音乐教室里",
+      "type": "短语"
+    },
+    {
+      "id": 299,
+      "english": "check the time",
+      "phonetic": "/tʃek ðə taɪm/",
+      "chinese": "查看时间",
+      "type": "短语"
+    },
+    {
+      "id": 300,
+      "english": "put back the desks and chairs",
+      "phonetic": "/pʊt bæk ðə desks ænd tʃeəz/",
+      "chinese": "把桌椅放回原位",
+      "type": "短语"
+    },
+    {
+      "id": 301,
+      "english": "wear warm clothes",
+      "phonetic": "/weə(r) wɔːm kləʊðz/",
+      "chinese": "穿暖和的衣服",
+      "type": "短语"
+    },
+    {
+      "id": 302,
+      "english": "weather forecast",
+      "phonetic": "/ˈweðə(r) ˈfɔːkɑːst/",
+      "chinese": "天气预报",
+      "type": "短语"
+    },
+    {
+      "id": 303,
+      "english": "Is this your father?",
+      "phonetic": "/ɪz ðɪs jɔː(r) ˈfɑːðə(r)/",
+      "chinese": "这是你的父亲吗？",
+      "type": "短句"
+    },
+    {
+      "id": 304,
+      "english": "Yes, it is. He's a PE teacher.",
+      "phonetic": "/jes ɪt ɪz hiːz ə ˌpiː ˈiː ˈtiːtʃə(r)/",
+      "chinese": "是的。他是一位体育老师。",
+      "type": "短句"
+    },
+    {
+      "id": 305,
+      "english": "What's your mother's job?",
+      "phonetic": "/wɒts jɔː(r) ˈmʌðəz dʒɒb/",
+      "chinese": "你妈妈做什么工作？",
+      "type": "短句"
+    },
+    {
+      "id": 306,
+      "english": "She's a doctor.",
+      "phonetic": "/ʃiːz ə ˈdɒktə(r)/",
+      "chinese": "她是位医生。",
+      "type": "短句"
+    },
+    {
+      "id": 307,
+      "english": "Mum and Dad are busy and tired.",
+      "phonetic": "/mʌm ænd dæd ɑː(r) ˈbɪzi ænd ˈtaɪəd/",
+      "chinese": "爸爸妈妈又忙又累。",
+      "type": "短句"
+    },
+    {
+      "id": 308,
+      "english": "We can do some chores.",
+      "phonetic": "/wiː kæn duː sʌm tʃɔːz/",
+      "chinese": "我们可以做一些家务活。",
+      "type": "短句"
+    },
+    {
+      "id": 309,
+      "english": "What's your friend's name?",
+      "phonetic": "/wɒts jɔː(r) frendz neɪm/",
+      "chinese": "你的朋友叫什么名字？",
+      "type": "短句"
+    },
+    {
+      "id": 310,
+      "english": "His name is Zhang Peng.",
+      "phonetic": "/hɪz neɪm ɪz ʒɑːŋ pəŋ/",
+      "chinese": "他叫张鹏。",
+      "type": "短句"
+    },
+    {
+      "id": 311,
+      "english": "He's tall and strong.",
+      "phonetic": "/hiːz tɔːl ænd strɒŋ/",
+      "chinese": "他又高又壮。",
+      "type": "短句"
+    },
+    {
+      "id": 312,
+      "english": "He's also kind. He often helps me.",
+      "phonetic": "/hiːz ˈɔːlsəʊ kaɪnd hiː ˈɒfn helps miː/",
+      "chinese": "他也很友善，经常帮助我。",
+      "type": "短句"
+    },
+    {
+      "id": 313,
+      "english": "Who's your best friend?",
+      "phonetic": "/huːz jɔː(r) best frend/",
+      "chinese": "谁是你最好的朋友？",
+      "type": "短句"
+    },
+    {
+      "id": 314,
+      "english": "She often makes me smile.",
+      "phonetic": "/ʃiː ˈɒfn meɪks miː smaɪl/",
+      "chinese": "她经常逗我开心。",
+      "type": "短句"
+    },
+    {
+      "id": 315,
+      "english": "Your neighbours are very friendly.",
+      "phonetic": "/jɔː(r) ˈneɪbəz ɑː(r) ˈveri ˈfrendli/",
+      "chinese": "你的邻居都很友好。",
+      "type": "短句"
+    },
+    {
+      "id": 316,
+      "english": "There is a playground. We all play there.",
+      "phonetic": "/ðeə(r) ɪz ə ˈpleɪɡraʊnd wiː ɔːl pleɪ ðeə(r)/",
+      "chinese": "这里有一个操场，我们都在那里玩。",
+      "type": "短句"
+    },
+    {
+      "id": 317,
+      "english": "There is a park in your community.",
+      "phonetic": "/ðeə(r) ɪz ə pɑːk ɪn jɔː(r) kəˈmjuːnəti/",
+      "chinese": "你的社区里有公园。",
+      "type": "短句"
+    },
+    {
+      "id": 318,
+      "english": "My favourite place is the museum.",
+      "phonetic": "/maɪ ˈfeɪvərɪt pleɪs ɪz ðə mjuˈziːəm/",
+      "chinese": "我最喜欢的地方是博物馆。",
+      "type": "短句"
+    },
+    {
+      "id": 319,
+      "english": "Our neighbour is a firefighter.",
+      "phonetic": "/ˈaʊə(r) ˈneɪbə(r) ɪz ə ˈfaɪəfaɪtə(r)/",
+      "chinese": "我们的邻居是一名消防员。",
+      "type": "短句"
+    },
+    {
+      "id": 320,
+      "english": "He often helps people.",
+      "phonetic": "/hiː ˈɒfn helps ˈpiːpl/",
+      "chinese": "他经常帮助人们。",
+      "type": "短句"
+    },
+    {
+      "id": 321,
+      "english": "That's an important job.",
+      "phonetic": "/ðæts æn ɪmˈpɔːtnt dʒɒb/",
+      "chinese": "那是一份重要的工作。",
+      "type": "短句"
+    },
+    {
+      "id": 322,
+      "english": "What do people do to help the community?",
+      "phonetic": "/wɒt duː ˈpiːpl duː tuː help ðə kəˈmjuːnəti/",
+      "chinese": "人们做什么来帮助社区？",
+      "type": "短句"
+    },
+    {
+      "id": 323,
+      "english": "We are community volunteers.",
+      "phonetic": "/wiː ɑː(r) kəˈmjuːnəti ˌvɒlənˈtɪəz/",
+      "chinese": "我们是社区志愿者。",
+      "type": "短句"
+    },
+    {
+      "id": 324,
+      "english": "What's the weather like?",
+      "phonetic": "/wɒts ðə ˈweðə(r) laɪk/",
+      "chinese": "天气怎么样？",
+      "type": "短句"
+    },
+    {
+      "id": 325,
+      "english": "It's cold and windy outside.",
+      "phonetic": "/ɪts kəʊld ænd ˈwɪndi ˌaʊtˈsaɪd/",
+      "chinese": "外面又冷又刮风。",
+      "type": "短句"
+    },
+    {
+      "id": 326,
+      "english": "Can I wear this new shirt today?",
+      "phonetic": "/kæn aɪ weə(r) ðɪs njuː ʃɜːt təˈdeɪ/",
+      "chinese": "我今天可以穿这件新衬衫吗？",
+      "type": "短句"
+    },
+    {
+      "id": 327,
+      "english": "It's cold outside. Put on your coat.",
+      "phonetic": "/ɪts kəʊld ˌaʊtˈsaɪd pʊt ɒn jɔː(r) kəʊt/",
+      "chinese": "外面很冷，穿上你的外套。",
+      "type": "短句"
+    },
+    {
+      "id": 328,
+      "english": "Whose sweater is this?",
+      "phonetic": "/huːz ˈswetə(r) ɪz ðɪs/",
+      "chinese": "这是谁的毛衣？",
+      "type": "短句"
+    },
+    {
+      "id": 329,
+      "english": "It's mine.",
+      "phonetic": "/ɪts maɪn/",
+      "chinese": "它是我的。",
+      "type": "短句"
+    },
+    {
+      "id": 330,
+      "english": "Which season do you like best?",
+      "phonetic": "/wɪtʃ ˈsiːzn duː juː laɪk best/",
+      "chinese": "你最喜欢哪个季节？",
+      "type": "短句"
+    },
+    {
+      "id": 331,
+      "english": "I like spring best.",
+      "phonetic": "/aɪ laɪk sprɪŋ best/",
+      "chinese": "我最喜欢春天。",
+      "type": "短句"
+    },
+    {
+      "id": 332,
+      "english": "It's time to get up.",
+      "phonetic": "/ɪts taɪm tuː ɡet ʌp/",
+      "chinese": "该起床了。",
+      "type": "短句"
+    },
+    {
+      "id": 333,
+      "english": "It's time for dinner.",
+      "phonetic": "/ɪts taɪm fɔː(r) ˈdɪnə(r)/",
+      "chinese": "该吃晚餐了。",
+      "type": "短句"
+    },
+    {
+      "id": 334,
+      "english": "It's 5 o'clock. Time to go home, kids.",
+      "phonetic": "/ɪts faɪv əˈklɒk taɪm tuː ɡəʊ həʊm kɪdz/",
+      "chinese": "五点了。孩子们，该回家了。",
+      "type": "短句"
+    },
+    {
+      "id": 335,
+      "english": "Don't be late for class!",
+      "phonetic": "/dəʊnt biː leɪt fɔː(r) klɑːs/",
+      "chinese": "上课别迟到！",
+      "type": "短句"
+    },
+    {
+      "id": 336,
+      "english": "I'm ready. Let's go!",
+      "phonetic": "/aɪm ˈredi lets ɡəʊ/",
+      "chinese": "我准备好了。我们走吧！",
+      "type": "短句"
+    },
+    {
+      "id": 337,
+      "english": "Who's on duty today?",
+      "phonetic": "/huːz ɒn ˈdjuːti təˈdeɪ/",
+      "chinese": "今天谁值日？",
+      "type": "短句"
+    },
+    {
+      "id": 338,
+      "english": "I can put back the desks and chairs.",
+      "phonetic": "/aɪ kæn pʊt bæk ðə desks ænd tʃeəz/",
+      "chinese": "我可以把桌椅放回原位。",
+      "type": "短句"
+    },
+    {
+      "id": 339,
+      "english": "Keep the classroom clean.",
+      "phonetic": "/kiːp ðə ˈklɑːsruːm kliːn/",
+      "chinese": "保持教室干净。",
+      "type": "短句"
+    },
+    {
+      "id": 340,
+      "english": "Follow the class rules, please.",
+      "phonetic": "/ˈfɒləʊ ðə klɑːs ruːlz pliːz/",
+      "chinese": "请遵守课堂规则。",
+      "type": "短句"
+    },
+    {
+      "id": 341,
+      "english": "Let's make class rules together.",
+      "phonetic": "/lets meɪk klɑːs ruːlz təˈɡeðə(r)/",
+      "chinese": "让我们一起制定课堂规则。",
+      "type": "短句"
+    },
+    {
+      "id": 342,
+      "english": "Where is the teachers' office?",
+      "phonetic": "/weə(r) ɪz ðə ˈtiːtʃəz ˈɒfɪs/",
+      "chinese": "教师办公室在哪里？",
+      "type": "短句"
+    },
+    {
+      "id": 343,
+      "english": "It's on the second floor.",
+      "phonetic": "/ɪts ɒn ðə ˈsekənd flɔː(r)/",
+      "chinese": "它在二楼。",
+      "type": "短句"
+    },
+    {
+      "id": 344,
+      "english": "Is this the library?",
+      "phonetic": "/ɪz ðɪs ðə ˈlaɪbrəri/",
+      "chinese": "这是图书馆吗？",
+      "type": "短句"
+    },
+    {
+      "id": 345,
+      "english": "No, it isn't. It's the art room.",
+      "phonetic": "/nəʊ ɪt ˈɪznt ɪts ði ɑːt ruːm/",
+      "chinese": "不，它不是。它是美术教室。",
+      "type": "短句"
+    },
+    {
+      "id": 346,
+      "english": "How many students are there in your class?",
+      "phonetic": "/haʊ ˈmeni ˈstjuːdnts ɑː(r) ðeə(r) ɪn jɔː(r) klɑːs/",
+      "chinese": "你们班有多少名学生？",
+      "type": "短句"
+    },
+    {
+      "id": 347,
+      "english": "Forty students.",
+      "phonetic": "/ˈfɔːti ˈstjuːdnts/",
+      "chinese": "四十名学生。",
+      "type": "短句"
+    },
+    {
+      "id": 348,
+      "english": "What time is it?",
+      "phonetic": "/wɒt taɪm ɪz ɪt/",
+      "chinese": "几点了？",
+      "type": "短句"
+    },
+    {
+      "id": 349,
+      "english": "It's nine o'clock.",
+      "phonetic": "/ɪts naɪn əˈklɒk/",
+      "chinese": "九点了。",
+      "type": "短句"
+    },
+    {
+      "id": 350,
+      "english": "It's time for English class.",
+      "phonetic": "/ɪts taɪm fɔː(r) ˈɪŋɡlɪʃ klɑːs/",
+      "chinese": "该上英语课了。",
+      "type": "短句"
+    },
+    {
+      "id": 351,
+      "english": "What's the weather like in Beijing?",
+      "phonetic": "/wɒts ðə ˈweðə(r) laɪk ɪn ˌbeɪˈdʒɪŋ/",
+      "chinese": "北京的天气怎么样？",
+      "type": "短句"
+    },
+    {
+      "id": 352,
+      "english": "It's sunny and warm.",
+      "phonetic": "/ɪts ˈsʌni ænd wɔːm/",
+      "chinese": "天气晴朗又温暖。",
+      "type": "短句"
+    },
+    {
+      "id": 353,
+      "english": "Can I go outside now?",
+      "phonetic": "/kæn aɪ ɡəʊ ˌaʊtˈsaɪd naʊ/",
+      "chinese": "我现在可以出去吗？",
+      "type": "短句"
+    },
+    {
+      "id": 354,
+      "english": "Yes, you can. / No, you can't.",
+      "phonetic": "/jes juː kæn / nəʊ juː kɑːnt/",
+      "chinese": "是的，你可以。/ 不，你不能。",
+      "type": "短句"
+    },
+    {
+      "id": 355,
+      "english": "What are these?",
+      "phonetic": "/wɒt ɑː(r) ðiːz/",
+      "chinese": "这些是什么？",
+      "type": "短句"
+    },
+    {
+      "id": 356,
+      "english": "They are tomatoes.",
+      "phonetic": "/ðeɪ ɑː(r) təˈmɑːtəʊz/",
+      "chinese": "它们是西红柿。",
+      "type": "短句"
+    },
+    {
+      "id": 357,
+      "english": "Are those carrots?",
+      "phonetic": "/ɑː(r) ðəʊz ˈkærəts/",
+      "chinese": "那些是胡萝卜吗？",
+      "type": "短句"
+    },
+    {
+      "id": 358,
+      "english": "Yes, they are.",
+      "phonetic": "/jes ðeɪ ɑː(r)/",
+      "chinese": "是的，它们是。",
+      "type": "短句"
+    },
+    {
+      "id": 359,
+      "english": "How many sheep are there?",
+      "phonetic": "/haʊ ˈmeni ʃiːp ɑː(r) ðeə(r)/",
+      "chinese": "有多少只绵羊？",
+      "type": "短句"
+    },
+    {
+      "id": 360,
+      "english": "There are ten sheep.",
+      "phonetic": "/ðeə(r) ɑː(r) ten ʃiːp/",
+      "chinese": "有十只绵羊。",
+      "type": "短句"
+    },
+    {
+      "id": 361,
+      "english": "Whose pants are these?",
+      "phonetic": "/huːz pænts ɑː(r) ðiːz/",
+      "chinese": "这是谁的裤子？",
+      "type": "短句"
+    },
+    {
+      "id": 362,
+      "english": "They're my father's.",
+      "phonetic": "/ðeə(r) maɪ ˈfɑːðəz/",
+      "chinese": "它们是我父亲的。",
+      "type": "短句"
+    },
+    {
+      "id": 363,
+      "english": "Can I help you?",
+      "phonetic": "/kæn aɪ help juː/",
+      "chinese": "我能帮你吗？",
+      "type": "短句"
+    },
+    {
+      "id": 364,
+      "english": "I want a pair of shoes.",
+      "phonetic": "/aɪ wɒnt ə peə(r) əv ʃuːz/",
+      "chinese": "我想要一双鞋。",
+      "type": "短句"
+    },
+    {
+      "id": 365,
+      "english": "How much is it?",
+      "phonetic": "/haʊ mʌtʃ ɪz ɪt/",
+      "chinese": "多少钱？",
+      "type": "短句"
+    },
+    {
+      "id": 366,
+      "english": "It's eighty dollars.",
+      "phonetic": "/ɪts ˈeɪti ˈdɒləz/",
+      "chinese": "八十美元。",
+      "type": "短句"
+    },
+    {
+      "id": 367,
+      "english": "They're too expensive.",
+      "phonetic": "/ðeə(r) tuː ɪkˈspensɪv/",
+      "chinese": "它们太贵了。",
+      "type": "短句"
+    },
+    {
+      "id": 368,
+      "english": "I'll take them.",
+      "phonetic": "/aɪl teɪk ðem/",
+      "chinese": "我买下它们了。",
+      "type": "短句"
+    },
+    {
+      "id": 369,
+      "english": "How do you like this skirt?",
+      "phonetic": "/haʊ duː juː laɪk ðɪs skɜːt/",
+      "chinese": "你觉得这条裙子怎么样？",
+      "type": "短句"
+    },
+    {
+      "id": 370,
+      "english": "It's very pretty.",
+      "phonetic": "/ɪts ˈveri ˈprɪti/",
+      "chinese": "它非常漂亮。",
+      "type": "短句"
+    },
+    {
+      "id": 371,
+      "english": "Can I try it on?",
+      "phonetic": "/kæn aɪ traɪ ɪt ɒn/",
+      "chinese": "我可以试穿吗？",
+      "type": "短句"
+    },
+    {
+      "id": 372,
+      "english": "Sure. Here you are.",
+      "phonetic": "/ʃʊə(r) hɪə(r) juː ɑː(r)/",
+      "chinese": "当然可以。给你。",
+      "type": "短句"
+    },
+    {
+      "id": 373,
+      "english": "I often cook with my family.",
+      "phonetic": "/aɪ ˈɒfn kʊk wɪð maɪ ˈfæməli/",
+      "chinese": "我经常和我的家人一起做饭。",
+      "type": "短句"
+    },
+    {
+      "id": 374,
+      "english": "I look after my sister.",
+      "phonetic": "/aɪ lʊk ˈɑːftə(r) maɪ ˈsɪstə(r)/",
+      "chinese": "我照顾我的妹妹。",
+      "type": "短句"
+    },
+    {
+      "id": 375,
+      "english": "We sweep the floor together.",
+      "phonetic": "/wiː swiːp ðə flɔː(r) təˈɡeðə(r)/",
+      "chinese": "我们一起扫地。",
+      "type": "短句"
+    },
+    {
+      "id": 376,
+      "english": "We are a happy family.",
+      "phonetic": "/wiː ɑː(r) ə ˈhæpi ˈfæməli/",
+      "chinese": "我们是一个幸福的家庭。",
+      "type": "短句"
+    },
+    {
+      "id": 377,
+      "english": "My father is a doctor.",
+      "phonetic": "/maɪ ˈfɑːðə(r) ɪz ə ˈdɒktə(r)/",
+      "chinese": "我爸爸是一名医生。",
+      "type": "短句"
+    },
+    {
+      "id": 378,
+      "english": "My mother is a teacher.",
+      "phonetic": "/maɪ ˈmʌðə(r) ɪz ə ˈtiːtʃə(r)/",
+      "chinese": "我妈妈是一名老师。",
+      "type": "短句"
+    },
+    {
+      "id": 379,
+      "english": "She's quiet and kind.",
+      "phonetic": "/ʃiːz ˈkwaɪət ænd kaɪnd/",
+      "chinese": "她很文静又友善。",
+      "type": "短句"
+    },
+    {
+      "id": 380,
+      "english": "He often reads books with me.",
+      "phonetic": "/hiː ˈɒfn riːdz bʊks wɪð miː/",
+      "chinese": "他经常和我一起读书。",
+      "type": "短句"
+    },
+    {
+      "id": 381,
+      "english": "We play games together.",
+      "phonetic": "/wiː pleɪ ɡeɪmz təˈɡeðə(r)/",
+      "chinese": "我们一起玩游戏。",
+      "type": "短句"
+    },
+    {
+      "id": 382,
+      "english": "We are best friends.",
+      "phonetic": "/wiː ɑː(r) best frendz/",
+      "chinese": "我们是最好的朋友。",
+      "type": "短句"
+    },
+    {
+      "id": 383,
+      "english": "There is a hospital in my community.",
+      "phonetic": "/ðeə(r) ɪz ə ˈhɒspɪtl ɪn maɪ kəˈmjuːnəti/",
+      "chinese": "我的社区里有一家医院。",
+      "type": "短句"
+    },
+    {
+      "id": 384,
+      "english": "There is also a playground.",
+      "phonetic": "/ðeə(r) ɪz ˈɔːlsəʊ ə ˈpleɪɡraʊnd/",
+      "chinese": "还有一个操场。",
+      "type": "短句"
+    },
+    {
+      "id": 385,
+      "english": "I often do sports there.",
+      "phonetic": "/aɪ ˈɒfn duː spɔːts ðeə(r)/",
+      "chinese": "我经常在那里做运动。",
+      "type": "短句"
+    },
+    {
+      "id": 386,
+      "english": "I often take a walk there.",
+      "phonetic": "/aɪ ˈɒfn teɪk ə wɔːk ðeə(r)/",
+      "chinese": "我经常在那里散步。",
+      "type": "短句"
+    },
+    {
+      "id": 387,
+      "english": "I go shopping there.",
+      "phonetic": "/aɪ ɡəʊ ˈʃɒpɪŋ ðeə(r)/",
+      "chinese": "我去那里购物。",
+      "type": "短句"
+    },
+    {
+      "id": 388,
+      "english": "We can read stories about them.",
+      "phonetic": "/wiː kæn riːd ˈstɔːriz əˈbaʊt ðem/",
+      "chinese": "我们可以读关于它们的故事。",
+      "type": "短句"
+    },
+    {
+      "id": 389,
+      "english": "I love my community.",
+      "phonetic": "/aɪ lʌv maɪ kəˈmjuːnəti/",
+      "chinese": "我爱我的社区。",
+      "type": "短句"
+    },
+    {
+      "id": 390,
+      "english": "It's fun to go to the park with my new friends.",
+      "phonetic": "/ɪts fʌn tuː ɡəʊ tuː ðə pɑːk wɪð maɪ njuː frendz/",
+      "chinese": "和我新朋友们一起去公园是件有趣的事情。",
+      "type": "短句"
+    },
+    {
+      "id": 391,
+      "english": "That's a good idea!",
+      "phonetic": "/ðæts ə ɡʊd aɪˈdɪə/",
+      "chinese": "好主意！",
+      "type": "短句"
+    },
+    {
+      "id": 392,
+      "english": "We can help too.",
+      "phonetic": "/wiː kæn help tuː/",
+      "chinese": "我们也能帮忙。",
+      "type": "短句"
+    },
+    {
+      "id": 393,
+      "english": "Every Saturday is a great time for the whole family on the farm.",
+      "phonetic": "/ˈevri ˈsætədeɪ ɪz ə ɡreɪt taɪm fɔː(r) ðə həʊl ˈfæməli ɒn ðə fɑːm/",
+      "chinese": "每周六都是全家在农场欢聚的好时光。",
+      "type": "短句"
+    },
+    {
+      "id": 394,
+      "english": "Spring is full of life.",
+      "phonetic": "/sprɪŋ ɪz fʊl əv laɪf/",
+      "chinese": "春天充满生机。",
+      "type": "短句"
+    },
+    {
+      "id": 395,
+      "english": "She likes weiqi, but I like ball games.",
+      "phonetic": "/ʃiː laɪks ˈweɪtʃiː bʌt aɪ laɪk bɔːl ɡeɪmz/",
+      "chinese": "她喜欢围棋，但我喜欢球类运动。",
+      "type": "短句"
+    },
+    {
+      "id": 396,
+      "english": "He often helps me with English.",
+      "phonetic": "/hiː ˈɒfn helps miː wɪð ˈɪŋɡlɪʃ/",
+      "chinese": "他经常帮我学英语。",
+      "type": "短句"
+    },
+    {
+      "id": 397,
+      "english": "Chen Jie is making the bed in the old people's home.",
+      "phonetic": "/tʃen dʒie ɪz ˈmeɪkɪŋ ðə bed ɪn ði əʊld ˈpiːplz həʊm/",
+      "chinese": "陈杰正在养老院铺床。",
+      "type": "短句"
+    },
+    {
+      "id": 398,
+      "english": "He takes us to school every day.",
+      "phonetic": "/hiː teɪks ʌs tuː skuːl ˈevri deɪ/",
+      "chinese": "他每天接送我们去学校。",
+      "type": "短句"
+    },
+    {
+      "id": 399,
+      "english": "Don't fight or hurt others.",
+      "phonetic": "/dəʊnt faɪt ɔː(r) hɜːt ˈʌðəz/",
+      "chinese": "不要打架或伤害他人。",
+      "type": "短句"
+    },
+    {
+      "id": 400,
+      "english": "Let's go and see it.",
+      "phonetic": "/lets ɡəʊ ænd siː ɪt/",
+      "chinese": "我们一起去看看吧。",
+      "type": "短句"
+    },
+    {
+      "id": 401,
+      "english": "It's hot and sunny here.",
+      "phonetic": "/ɪts hɒt ænd ˈsʌni hɪə(r)/",
+      "chinese": "这里又热又晴朗。",
+      "type": "短句"
+    },
+    {
+      "id": 402,
+      "english": "Can I have an apple, please?",
+      "phonetic": "/kæn aɪ hæv æn ˈæpl pliːz/",
+      "chinese": "请给我一个苹果，好吗？",
+      "type": "短句"
+    },
+    {
+      "id": 403,
+      "english": "Let's clean the classroom.",
+      "phonetic": "/lets kliːn ðə ˈklɑːsruːm/",
+      "chinese": "让我们一起打扫教室吧。",
+      "type": "短句"
+    },
+    {
+      "id": 404,
+      "english": "Let me clean the windows.",
+      "phonetic": "/let miː kliːn ðə ˈwɪndəʊz/",
+      "chinese": "让我来擦窗户。",
+      "type": "短句"
+    },
+    {
+      "id": 405,
+      "english": "Put up your hand, please.",
+      "phonetic": "/pʊt ʌp jɔː(r) hænd pliːz/",
+      "chinese": "请举手。",
+      "type": "短句"
+    },
+    {
+      "id": 406,
+      "english": "Listen carefully, please.",
+      "phonetic": "/ˈlɪsn ˈkeəfəli pliːz/",
+      "chinese": "请认真听。",
+      "type": "短句"
+    },
+    {
+      "id": 407,
+      "english": "Work in pairs, please.",
+      "phonetic": "/wɜːk ɪn peəz pliːz/",
+      "chinese": "请两人一组合作。",
+      "type": "短句"
+    },
+    {
+      "id": 408,
+      "english": "Read after me, please.",
+      "phonetic": "/riːd ˈɑːftə(r) miː pliːz/",
+      "chinese": "请跟我读。",
+      "type": "短句"
+    },
+    {
+      "id": 409,
+      "english": "Look at the blackboard.",
+      "phonetic": "/lʊk æt ðə ˈblækbɔːd/",
+      "chinese": "看黑板。",
+      "type": "短句"
+    },
+    {
+      "id": 410,
+      "english": "Come to the front, please.",
+      "phonetic": "/kʌm tuː ðə frʌnt pliːz/",
+      "chinese": "请到前面来。",
+      "type": "短句"
+    },
+    {
+      "id": 411,
+      "english": "Hand in your homework, please.",
+      "phonetic": "/hænd ɪn jɔː(r) ˈhəʊmwɜːk pliːz/",
+      "chinese": "请交作业。",
+      "type": "短句"
+    },
+    {
+      "id": 412,
+      "english": "Class is over. Goodbye, class.",
+      "phonetic": "/klɑːs ɪz ˈəʊvə(r) ˌɡʊdˈbaɪ klɑːs/",
+      "chinese": "下课了。同学们再见。",
+      "type": "短句"
+    }
+  ]
+}

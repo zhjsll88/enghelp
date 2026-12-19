@@ -1,0 +1,2139 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "english": "pen",
+      "phonetic": "/pen/",
+      "chinese": "钢笔",
+      "type": "单词"
+    },
+    {
+      "id": 2,
+      "english": "pencil",
+      "phonetic": "/ˈpensl/",
+      "chinese": "铅笔",
+      "type": "单词"
+    },
+    {
+      "id": 3,
+      "english": "pencil-case",
+      "phonetic": "/ˈpensl keɪs/",
+      "chinese": "铅笔盒",
+      "type": "单词"
+    },
+    {
+      "id": 4,
+      "english": "ruler",
+      "phonetic": "/ˈruːlə(r)/",
+      "chinese": "尺子",
+      "type": "单词"
+    },
+    {
+      "id": 5,
+      "english": "eraser",
+      "phonetic": "/ɪˈreɪzə(r)/",
+      "chinese": "橡皮",
+      "type": "单词"
+    },
+    {
+      "id": 6,
+      "english": "crayon",
+      "phonetic": "/ˈkreɪən/",
+      "chinese": "蜡笔",
+      "type": "单词"
+    },
+    {
+      "id": 7,
+      "english": "book",
+      "phonetic": "/bʊk/",
+      "chinese": "书",
+      "type": "单词"
+    },
+    {
+      "id": 8,
+      "english": "bag",
+      "phonetic": "/bæɡ/",
+      "chinese": "包；书包",
+      "type": "单词"
+    },
+    {
+      "id": 9,
+      "english": "schoolbag",
+      "phonetic": "/ˈskuːlbæɡ/",
+      "chinese": "书包",
+      "type": "单词"
+    },
+    {
+      "id": 10,
+      "english": "sharpener",
+      "phonetic": "/ˈʃɑːpnə(r)/",
+      "chinese": "卷笔刀",
+      "type": "单词"
+    },
+    {
+      "id": 11,
+      "english": "school",
+      "phonetic": "/skuːl/",
+      "chinese": "学校",
+      "type": "单词"
+    },
+    {
+      "id": 12,
+      "english": "head",
+      "phonetic": "/hed/",
+      "chinese": "头",
+      "type": "单词"
+    },
+    {
+      "id": 13,
+      "english": "face",
+      "phonetic": "/feɪs/",
+      "chinese": "脸",
+      "type": "单词"
+    },
+    {
+      "id": 14,
+      "english": "nose",
+      "phonetic": "/nəʊz/",
+      "chinese": "鼻子",
+      "type": "单词"
+    },
+    {
+      "id": 15,
+      "english": "mouth",
+      "phonetic": "/maʊθ/",
+      "chinese": "嘴",
+      "type": "单词"
+    },
+    {
+      "id": 16,
+      "english": "eye",
+      "phonetic": "/aɪ/",
+      "chinese": "眼睛",
+      "type": "单词"
+    },
+    {
+      "id": 17,
+      "english": "ear",
+      "phonetic": "/ɪə(r)/",
+      "chinese": "耳朵",
+      "type": "单词"
+    },
+    {
+      "id": 18,
+      "english": "arm",
+      "phonetic": "/ɑːm/",
+      "chinese": "胳膊",
+      "type": "单词"
+    },
+    {
+      "id": 19,
+      "english": "hand",
+      "phonetic": "/hænd/",
+      "chinese": "手",
+      "type": "单词"
+    },
+    {
+      "id": 20,
+      "english": "finger",
+      "phonetic": "/ˈfɪŋɡə(r)/",
+      "chinese": "手指",
+      "type": "单词"
+    },
+    {
+      "id": 21,
+      "english": "leg",
+      "phonetic": "/leɡ/",
+      "chinese": "腿",
+      "type": "单词"
+    },
+    {
+      "id": 22,
+      "english": "foot",
+      "phonetic": "/fʊt/",
+      "chinese": "脚",
+      "type": "单词"
+    },
+    {
+      "id": 23,
+      "english": "body",
+      "phonetic": "/ˈbɒdi/",
+      "chinese": "身体",
+      "type": "单词"
+    },
+    {
+      "id": 24,
+      "english": "red",
+      "phonetic": "/red/",
+      "chinese": "红色的",
+      "type": "单词"
+    },
+    {
+      "id": 25,
+      "english": "yellow",
+      "phonetic": "/ˈjeləʊ/",
+      "chinese": "黄色的",
+      "type": "单词"
+    },
+    {
+      "id": 26,
+      "english": "green",
+      "phonetic": "/ɡriːn/",
+      "chinese": "绿色的",
+      "type": "单词"
+    },
+    {
+      "id": 27,
+      "english": "blue",
+      "phonetic": "/bluː/",
+      "chinese": "蓝色的",
+      "type": "单词"
+    },
+    {
+      "id": 28,
+      "english": "purple",
+      "phonetic": "/ˈpɜːpl/",
+      "chinese": "紫色的",
+      "type": "单词"
+    },
+    {
+      "id": 29,
+      "english": "white",
+      "phonetic": "/waɪt/",
+      "chinese": "白色的",
+      "type": "单词"
+    },
+    {
+      "id": 30,
+      "english": "black",
+      "phonetic": "/blæk/",
+      "chinese": "黑色的",
+      "type": "单词"
+    },
+    {
+      "id": 31,
+      "english": "orange",
+      "phonetic": "/ˈɒrɪndʒ/",
+      "chinese": "橙色的；橙子",
+      "type": "单词"
+    },
+    {
+      "id": 32,
+      "english": "pink",
+      "phonetic": "/pɪŋk/",
+      "chinese": "粉色的",
+      "type": "单词"
+    },
+    {
+      "id": 33,
+      "english": "brown",
+      "phonetic": "/braʊn/",
+      "chinese": "棕色的",
+      "type": "单词"
+    },
+    {
+      "id": 34,
+      "english": "cat",
+      "phonetic": "/kæt/",
+      "chinese": "猫",
+      "type": "单词"
+    },
+    {
+      "id": 35,
+      "english": "dog",
+      "phonetic": "/dɒɡ/",
+      "chinese": "狗",
+      "type": "单词"
+    },
+    {
+      "id": 36,
+      "english": "monkey",
+      "phonetic": "/ˈmʌŋki/",
+      "chinese": "猴子",
+      "type": "单词"
+    },
+    {
+      "id": 37,
+      "english": "panda",
+      "phonetic": "/ˈpændə/",
+      "chinese": "大熊猫",
+      "type": "单词"
+    },
+    {
+      "id": 38,
+      "english": "rabbit",
+      "phonetic": "/ˈræbɪt/",
+      "chinese": "兔子",
+      "type": "单词"
+    },
+    {
+      "id": 39,
+      "english": "duck",
+      "phonetic": "/dʌk/",
+      "chinese": "鸭子",
+      "type": "单词"
+    },
+    {
+      "id": 40,
+      "english": "pig",
+      "phonetic": "/pɪɡ/",
+      "chinese": "猪",
+      "type": "单词"
+    },
+    {
+      "id": 41,
+      "english": "bird",
+      "phonetic": "/bɜːd/",
+      "chinese": "鸟",
+      "type": "单词"
+    },
+    {
+      "id": 42,
+      "english": "bear",
+      "phonetic": "/beə(r)/",
+      "chinese": "熊",
+      "type": "单词"
+    },
+    {
+      "id": 43,
+      "english": "elephant",
+      "phonetic": "/ˈelɪfənt/",
+      "chinese": "大象",
+      "type": "单词"
+    },
+    {
+      "id": 44,
+      "english": "mouse",
+      "phonetic": "/maʊs/",
+      "chinese": "老鼠",
+      "type": "单词"
+    },
+    {
+      "id": 45,
+      "english": "squirrel",
+      "phonetic": "/ˈskwɪrəl/",
+      "chinese": "松鼠",
+      "type": "单词"
+    },
+    {
+      "id": 46,
+      "english": "fish",
+      "phonetic": "/fɪʃ/",
+      "chinese": "鱼；鱼肉",
+      "type": "单词"
+    },
+    {
+      "id": 47,
+      "english": "tiger",
+      "phonetic": "/ˈtaɪɡə(r)/",
+      "chinese": "老虎",
+      "type": "单词"
+    },
+    {
+      "id": 48,
+      "english": "lion",
+      "phonetic": "/ˈlaɪən/",
+      "chinese": "狮子",
+      "type": "单词"
+    },
+    {
+      "id": 49,
+      "english": "giraffe",
+      "phonetic": "/dʒəˈrɑːf/",
+      "chinese": "长颈鹿",
+      "type": "单词"
+    },
+    {
+      "id": 50,
+      "english": "deer",
+      "phonetic": "/dɪə(r)/",
+      "chinese": "鹿",
+      "type": "单词"
+    },
+    {
+      "id": 51,
+      "english": "fox",
+      "phonetic": "/fɒks/",
+      "chinese": "狐狸",
+      "type": "单词"
+    },
+    {
+      "id": 52,
+      "english": "pet",
+      "phonetic": "/pet/",
+      "chinese": "宠物",
+      "type": "单词"
+    },
+    {
+      "id": 53,
+      "english": "animal",
+      "phonetic": "/ˈænɪml/",
+      "chinese": "动物",
+      "type": "单词"
+    },
+    {
+      "id": 54,
+      "english": "cake",
+      "phonetic": "/keɪk/",
+      "chinese": "蛋糕",
+      "type": "单词"
+    },
+    {
+      "id": 55,
+      "english": "bread",
+      "phonetic": "/bred/",
+      "chinese": "面包",
+      "type": "单词"
+    },
+    {
+      "id": 56,
+      "english": "hot dog",
+      "phonetic": "/hɒt dɒɡ/",
+      "chinese": "热狗",
+      "type": "单词"
+    },
+    {
+      "id": 57,
+      "english": "hamburger",
+      "phonetic": "/ˈhæmbɜːɡə(r)/",
+      "chinese": "汉堡包",
+      "type": "单词"
+    },
+    {
+      "id": 58,
+      "english": "chicken",
+      "phonetic": "/ˈtʃɪkɪn/",
+      "chinese": "鸡肉",
+      "type": "单词"
+    },
+    {
+      "id": 59,
+      "english": "French fries",
+      "phonetic": "/frentʃ fraɪz/",
+      "chinese": "炸薯条",
+      "type": "单词"
+    },
+    {
+      "id": 60,
+      "english": "Coke",
+      "phonetic": "/kəʊk/",
+      "chinese": "可乐",
+      "type": "单词"
+    },
+    {
+      "id": 61,
+      "english": "juice",
+      "phonetic": "/dʒuːs/",
+      "chinese": "果汁",
+      "type": "单词"
+    },
+    {
+      "id": 62,
+      "english": "milk",
+      "phonetic": "/mɪlk/",
+      "chinese": "牛奶",
+      "type": "单词"
+    },
+    {
+      "id": 63,
+      "english": "water",
+      "phonetic": "/ˈwɔːtə(r)/",
+      "chinese": "水",
+      "type": "单词"
+    },
+    {
+      "id": 64,
+      "english": "tea",
+      "phonetic": "/tiː/",
+      "chinese": "茶",
+      "type": "单词"
+    },
+    {
+      "id": 65,
+      "english": "coffee",
+      "phonetic": "/ˈkɒfi/",
+      "chinese": "咖啡",
+      "type": "单词"
+    },
+    {
+      "id": 66,
+      "english": "egg",
+      "phonetic": "/eɡ/",
+      "chinese": "鸡蛋",
+      "type": "单词"
+    },
+    {
+      "id": 67,
+      "english": "rice",
+      "phonetic": "/raɪs/",
+      "chinese": "米饭",
+      "type": "单词"
+    },
+    {
+      "id": 68,
+      "english": "noodle",
+      "phonetic": "/ˈnuːdl/",
+      "chinese": "面条",
+      "type": "单词"
+    },
+    {
+      "id": 69,
+      "english": "meat",
+      "phonetic": "/miːt/",
+      "chinese": "肉",
+      "type": "单词"
+    },
+    {
+      "id": 70,
+      "english": "vegetable",
+      "phonetic": "/ˈvedʒtəbl/",
+      "chinese": "蔬菜",
+      "type": "单词"
+    },
+    {
+      "id": 71,
+      "english": "fruit",
+      "phonetic": "/fruːt/",
+      "chinese": "水果",
+      "type": "单词"
+    },
+    {
+      "id": 72,
+      "english": "apple",
+      "phonetic": "/ˈæpl/",
+      "chinese": "苹果",
+      "type": "单词"
+    },
+    {
+      "id": 73,
+      "english": "banana",
+      "phonetic": "/bəˈnɑːnə/",
+      "chinese": "香蕉",
+      "type": "单词"
+    },
+    {
+      "id": 74,
+      "english": "pear",
+      "phonetic": "/peə(r)/",
+      "chinese": "梨",
+      "type": "单词"
+    },
+    {
+      "id": 75,
+      "english": "orange",
+      "phonetic": "/ˈɒrɪndʒ/",
+      "chinese": "橙子",
+      "type": "单词"
+    },
+    {
+      "id": 76,
+      "english": "watermelon",
+      "phonetic": "/ˈwɔːtəmelən/",
+      "chinese": "西瓜",
+      "type": "单词"
+    },
+    {
+      "id": 77,
+      "english": "strawberry",
+      "phonetic": "/ˈstrɔːbəri/",
+      "chinese": "草莓",
+      "type": "单词"
+    },
+    {
+      "id": 78,
+      "english": "grape",
+      "phonetic": "/ɡreɪp/",
+      "chinese": "葡萄",
+      "type": "单词"
+    },
+    {
+      "id": 79,
+      "english": "peach",
+      "phonetic": "/piːtʃ/",
+      "chinese": "桃",
+      "type": "单词"
+    },
+    {
+      "id": 80,
+      "english": "one",
+      "phonetic": "/wʌn/",
+      "chinese": "一",
+      "type": "单词"
+    },
+    {
+      "id": 81,
+      "english": "two",
+      "phonetic": "/tuː/",
+      "chinese": "二",
+      "type": "单词"
+    },
+    {
+      "id": 82,
+      "english": "three",
+      "phonetic": "/θriː/",
+      "chinese": "三",
+      "type": "单词"
+    },
+    {
+      "id": 83,
+      "english": "four",
+      "phonetic": "/fɔː(r)/",
+      "chinese": "四",
+      "type": "单词"
+    },
+    {
+      "id": 84,
+      "english": "five",
+      "phonetic": "/faɪv/",
+      "chinese": "五",
+      "type": "单词"
+    },
+    {
+      "id": 85,
+      "english": "six",
+      "phonetic": "/sɪks/",
+      "chinese": "六",
+      "type": "单词"
+    },
+    {
+      "id": 86,
+      "english": "seven",
+      "phonetic": "/ˈsevn/",
+      "chinese": "七",
+      "type": "单词"
+    },
+    {
+      "id": 87,
+      "english": "eight",
+      "phonetic": "/eɪt/",
+      "chinese": "八",
+      "type": "单词"
+    },
+    {
+      "id": 88,
+      "english": "nine",
+      "phonetic": "/naɪn/",
+      "chinese": "九",
+      "type": "单词"
+    },
+    {
+      "id": 89,
+      "english": "ten",
+      "phonetic": "/ten/",
+      "chinese": "十",
+      "type": "单词"
+    },
+    {
+      "id": 90,
+      "english": "eleven",
+      "phonetic": "/ɪˈlevn/",
+      "chinese": "十一",
+      "type": "单词"
+    },
+    {
+      "id": 91,
+      "english": "twelve",
+      "phonetic": "/twelv/",
+      "chinese": "十二",
+      "type": "单词"
+    },
+    {
+      "id": 92,
+      "english": "thirteen",
+      "phonetic": "/ˌθɜːˈtiːn/",
+      "chinese": "十三",
+      "type": "单词"
+    },
+    {
+      "id": 93,
+      "english": "fourteen",
+      "phonetic": "/ˌfɔːˈtiːn/",
+      "chinese": "十四",
+      "type": "单词"
+    },
+    {
+      "id": 94,
+      "english": "fifteen",
+      "phonetic": "/ˌfɪfˈtiːn/",
+      "chinese": "十五",
+      "type": "单词"
+    },
+    {
+      "id": 95,
+      "english": "sixteen",
+      "phonetic": "/ˌsɪksˈtiːn/",
+      "chinese": "十六",
+      "type": "单词"
+    },
+    {
+      "id": 96,
+      "english": "seventeen",
+      "phonetic": "/ˌsevnˈtiːn/",
+      "chinese": "十七",
+      "type": "单词"
+    },
+    {
+      "id": 97,
+      "english": "eighteen",
+      "phonetic": "/ˌeɪˈtiːn/",
+      "chinese": "十八",
+      "type": "单词"
+    },
+    {
+      "id": 98,
+      "english": "nineteen",
+      "phonetic": "/ˌnaɪnˈtiːn/",
+      "chinese": "十九",
+      "type": "单词"
+    },
+    {
+      "id": 99,
+      "english": "twenty",
+      "phonetic": "/ˈtwenti/",
+      "chinese": "二十",
+      "type": "单词"
+    },
+    {
+      "id": 100,
+      "english": "father",
+      "phonetic": "/ˈfɑːðə(r)/",
+      "chinese": "父亲；爸爸",
+      "type": "单词"
+    },
+    {
+      "id": 101,
+      "english": "dad",
+      "phonetic": "/dæd/",
+      "chinese": "爸爸（口语）",
+      "type": "单词"
+    },
+    {
+      "id": 102,
+      "english": "mother",
+      "phonetic": "/ˈmʌðə(r)/",
+      "chinese": "母亲；妈妈",
+      "type": "单词"
+    },
+    {
+      "id": 103,
+      "english": "mum",
+      "phonetic": "/mʌm/",
+      "chinese": "妈妈（口语）",
+      "type": "单词"
+    },
+    {
+      "id": 104,
+      "english": "grandfather",
+      "phonetic": "/ˈɡrænfɑːðə(r)/",
+      "chinese": "（外）祖父；爷爷；外公",
+      "type": "单词"
+    },
+    {
+      "id": 105,
+      "english": "grandpa",
+      "phonetic": "/ˈɡrænpɑː/",
+      "chinese": "爷爷；外公（口语）",
+      "type": "单词"
+    },
+    {
+      "id": 106,
+      "english": "grandmother",
+      "phonetic": "/ˈɡrænmʌðə(r)/",
+      "chinese": "（外）祖母；奶奶；外婆",
+      "type": "单词"
+    },
+    {
+      "id": 107,
+      "english": "grandma",
+      "phonetic": "/ˈɡrænmɑː/",
+      "chinese": "奶奶；外婆（口语）",
+      "type": "单词"
+    },
+    {
+      "id": 108,
+      "english": "sister",
+      "phonetic": "/ˈsɪstə(r)/",
+      "chinese": "姐；妹",
+      "type": "单词"
+    },
+    {
+      "id": 109,
+      "english": "brother",
+      "phonetic": "/ˈbrʌðə(r)/",
+      "chinese": "哥；弟",
+      "type": "单词"
+    },
+    {
+      "id": 110,
+      "english": "uncle",
+      "phonetic": "/ˈʌŋkl/",
+      "chinese": "伯父；叔父；舅父；姑父；姨父",
+      "type": "单词"
+    },
+    {
+      "id": 111,
+      "english": "aunt",
+      "phonetic": "/ɑːnt/",
+      "chinese": "伯母；婶母；舅母；姑母；姨母",
+      "type": "单词"
+    },
+    {
+      "id": 112,
+      "english": "cousin",
+      "phonetic": "/ˈkʌzn/",
+      "chinese": "堂（表）兄弟；堂（表）姐妹",
+      "type": "单词"
+    },
+    {
+      "id": 113,
+      "english": "baby",
+      "phonetic": "/ˈbeɪbi/",
+      "chinese": "婴儿",
+      "type": "单词"
+    },
+    {
+      "id": 114,
+      "english": "family",
+      "phonetic": "/ˈfæməli/",
+      "chinese": "家；家庭",
+      "type": "单词"
+    },
+    {
+      "id": 115,
+      "english": "friend",
+      "phonetic": "/frend/",
+      "chinese": "朋友",
+      "type": "单词"
+    },
+    {
+      "id": 116,
+      "english": "boy",
+      "phonetic": "/bɔɪ/",
+      "chinese": "男孩",
+      "type": "单词"
+    },
+    {
+      "id": 117,
+      "english": "girl",
+      "phonetic": "/ɡɜːl/",
+      "chinese": "女孩",
+      "type": "单词"
+    },
+    {
+      "id": 118,
+      "english": "teacher",
+      "phonetic": "/ˈtiːtʃə(r)/",
+      "chinese": "教师",
+      "type": "单词"
+    },
+    {
+      "id": 119,
+      "english": "student",
+      "phonetic": "/ˈstjuːdnt/",
+      "chinese": "学生",
+      "type": "单词"
+    },
+    {
+      "id": 120,
+      "english": "classmate",
+      "phonetic": "/ˈklɑːsmeɪt/",
+      "chinese": "同班同学",
+      "type": "单词"
+    },
+    {
+      "id": 121,
+      "english": "man",
+      "phonetic": "/mæn/",
+      "chinese": "成年男子；男人",
+      "type": "单词"
+    },
+    {
+      "id": 122,
+      "english": "woman",
+      "phonetic": "/ˈwʊmən/",
+      "chinese": "成年女子；妇女",
+      "type": "单词"
+    },
+    {
+      "id": 123,
+      "english": "neighbour",
+      "phonetic": "/ˈneɪbə(r)/",
+      "chinese": "邻居",
+      "type": "单词"
+    },
+    {
+      "id": 124,
+      "english": "Miss",
+      "phonetic": "/mɪs/",
+      "chinese": "老师；女士（对女教师的称呼）",
+      "type": "单词"
+    },
+    {
+      "id": 125,
+      "english": "Mr",
+      "phonetic": "/ˈmɪstə(r)/",
+      "chinese": "先生",
+      "type": "单词"
+    },
+    {
+      "id": 126,
+      "english": "toy",
+      "phonetic": "/tɔɪ/",
+      "chinese": "玩具",
+      "type": "单词"
+    },
+    {
+      "id": 127,
+      "english": "doll",
+      "phonetic": "/dɒl/",
+      "chinese": "玩具娃娃",
+      "type": "单词"
+    },
+    {
+      "id": 128,
+      "english": "boat",
+      "phonetic": "/bəʊt/",
+      "chinese": "小船",
+      "type": "单词"
+    },
+    {
+      "id": 129,
+      "english": "ball",
+      "phonetic": "/bɔːl/",
+      "chinese": "球",
+      "type": "单词"
+    },
+    {
+      "id": 130,
+      "english": "kite",
+      "phonetic": "/kaɪt/",
+      "chinese": "风筝",
+      "type": "单词"
+    },
+    {
+      "id": 131,
+      "english": "balloon",
+      "phonetic": "/bəˈluːn/",
+      "chinese": "气球",
+      "type": "单词"
+    },
+    {
+      "id": 132,
+      "english": "car",
+      "phonetic": "/kɑː(r)/",
+      "chinese": "小汽车",
+      "type": "单词"
+    },
+    {
+      "id": 133,
+      "english": "plane",
+      "phonetic": "/pleɪn/",
+      "chinese": "飞机",
+      "type": "单词"
+    },
+    {
+      "id": 134,
+      "english": "bus",
+      "phonetic": "/bʌs/",
+      "chinese": "公共汽车",
+      "type": "单词"
+    },
+    {
+      "id": 135,
+      "english": "bike",
+      "phonetic": "/baɪk/",
+      "chinese": "自行车",
+      "type": "单词"
+    },
+    {
+      "id": 136,
+      "english": "taxi",
+      "phonetic": "/ˈtæksi/",
+      "chinese": "出租车",
+      "type": "单词"
+    },
+    {
+      "id": 137,
+      "english": "jeep",
+      "phonetic": "/dʒiːp/",
+      "chinese": "吉普车",
+      "type": "单词"
+    },
+    {
+      "id": 138,
+      "english": "desk",
+      "phonetic": "/desk/",
+      "chinese": "课桌",
+      "type": "单词"
+    },
+    {
+      "id": 139,
+      "english": "chair",
+      "phonetic": "/tʃeə(r)/",
+      "chinese": "椅子",
+      "type": "单词"
+    },
+    {
+      "id": 140,
+      "english": "lamp",
+      "phonetic": "/læmp/",
+      "chinese": "台灯",
+      "type": "单词"
+    },
+    {
+      "id": 141,
+      "english": "computer",
+      "phonetic": "/kəmˈpjuːtə(r)/",
+      "chinese": "计算机；电脑",
+      "type": "单词"
+    },
+    {
+      "id": 142,
+      "english": "zoo",
+      "phonetic": "/zuː/",
+      "chinese": "动物园",
+      "type": "单词"
+    },
+    {
+      "id": 143,
+      "english": "farm",
+      "phonetic": "/fɑːm/",
+      "chinese": "农场",
+      "type": "单词"
+    },
+    {
+      "id": 144,
+      "english": "home",
+      "phonetic": "/həʊm/",
+      "chinese": "家",
+      "type": "单词"
+    },
+    {
+      "id": 145,
+      "english": "big",
+      "phonetic": "/bɪɡ/",
+      "chinese": "大的",
+      "type": "单词"
+    },
+    {
+      "id": 146,
+      "english": "small",
+      "phonetic": "/smɔːl/",
+      "chinese": "小的",
+      "type": "单词"
+    },
+    {
+      "id": 147,
+      "english": "long",
+      "phonetic": "/lɒŋ/",
+      "chinese": "长的",
+      "type": "单词"
+    },
+    {
+      "id": 148,
+      "english": "short",
+      "phonetic": "/ʃɔːt/",
+      "chinese": "短的；矮的",
+      "type": "单词"
+    },
+    {
+      "id": 149,
+      "english": "tall",
+      "phonetic": "/tɔːl/",
+      "chinese": "高的",
+      "type": "单词"
+    },
+    {
+      "id": 150,
+      "english": "cute",
+      "phonetic": "/kjuːt/",
+      "chinese": "可爱的",
+      "type": "单词"
+    },
+    {
+      "id": 151,
+      "english": "nice",
+      "phonetic": "/naɪs/",
+      "chinese": "令人愉快的；友好的",
+      "type": "单词"
+    },
+    {
+      "id": 152,
+      "english": "good",
+      "phonetic": "/ɡʊd/",
+      "chinese": "好的",
+      "type": "单词"
+    },
+    {
+      "id": 153,
+      "english": "happy",
+      "phonetic": "/ˈhæpi/",
+      "chinese": "快乐的",
+      "type": "单词"
+    },
+    {
+      "id": 154,
+      "english": "new",
+      "phonetic": "/njuː/",
+      "chinese": "新的",
+      "type": "单词"
+    },
+    {
+      "id": 155,
+      "english": "old",
+      "phonetic": "/əʊld/",
+      "chinese": "旧的；年老的",
+      "type": "单词"
+    },
+    {
+      "id": 156,
+      "english": "fat",
+      "phonetic": "/fæt/",
+      "chinese": "肥的；胖的",
+      "type": "单词"
+    },
+    {
+      "id": 157,
+      "english": "thin",
+      "phonetic": "/θɪn/",
+      "chinese": "瘦的",
+      "type": "单词"
+    },
+    {
+      "id": 158,
+      "english": "slow",
+      "phonetic": "/sləʊ/",
+      "chinese": "缓慢的",
+      "type": "单词"
+    },
+    {
+      "id": 159,
+      "english": "fast",
+      "phonetic": "/fɑːst/",
+      "chinese": "快的",
+      "type": "单词"
+    },
+    {
+      "id": 160,
+      "english": "lovely",
+      "phonetic": "/ˈlʌvli/",
+      "chinese": "可爱的；美丽的",
+      "type": "单词"
+    },
+    {
+      "id": 161,
+      "english": "funny",
+      "phonetic": "/ˈfʌni/",
+      "chinese": "有趣的；滑稽的",
+      "type": "单词"
+    },
+    {
+      "id": 162,
+      "english": "healthy",
+      "phonetic": "/ˈhelθi/",
+      "chinese": "健康的",
+      "type": "单词"
+    },
+    {
+      "id": 163,
+      "english": "yummy",
+      "phonetic": "/ˈjʌmi/",
+      "chinese": "很好吃的",
+      "type": "单词"
+    },
+    {
+      "id": 164,
+      "english": "colourful",
+      "phonetic": "/ˈkʌləfl/",
+      "chinese": "五彩缤纷的",
+      "type": "单词"
+    },
+    {
+      "id": 165,
+      "english": "hello",
+      "phonetic": "/həˈləʊ/",
+      "chinese": "你好",
+      "type": "单词"
+    },
+    {
+      "id": 166,
+      "english": "hi",
+      "phonetic": "/haɪ/",
+      "chinese": "嗨；你好",
+      "type": "单词"
+    },
+    {
+      "id": 167,
+      "english": "goodbye",
+      "phonetic": "/ˌɡʊdˈbaɪ/",
+      "chinese": "再见",
+      "type": "单词"
+    },
+    {
+      "id": 168,
+      "english": "bye",
+      "phonetic": "/baɪ/",
+      "chinese": "再见",
+      "type": "单词"
+    },
+    {
+      "id": 169,
+      "english": "name",
+      "phonetic": "/neɪm/",
+      "chinese": "名字",
+      "type": "单词"
+    },
+    {
+      "id": 170,
+      "english": "me",
+      "phonetic": "/miː/",
+      "chinese": "我",
+      "type": "单词"
+    },
+    {
+      "id": 171,
+      "english": "he",
+      "phonetic": "/hiː/",
+      "chinese": "他",
+      "type": "单词"
+    },
+    {
+      "id": 172,
+      "english": "she",
+      "phonetic": "/ʃiː/",
+      "chinese": "她",
+      "type": "单词"
+    },
+    {
+      "id": 173,
+      "english": "it",
+      "phonetic": "/ɪt/",
+      "chinese": "它",
+      "type": "单词"
+    },
+    {
+      "id": 174,
+      "english": "they",
+      "phonetic": "/ðeɪ/",
+      "chinese": "他们；它们",
+      "type": "单词"
+    },
+    {
+      "id": 175,
+      "english": "we",
+      "phonetic": "/wiː/",
+      "chinese": "我们",
+      "type": "单词"
+    },
+    {
+      "id": 176,
+      "english": "my",
+      "phonetic": "/maɪ/",
+      "chinese": "我的",
+      "type": "单词"
+    },
+    {
+      "id": 177,
+      "english": "your",
+      "phonetic": "/jɔː(r)/",
+      "chinese": "你的；你们的",
+      "type": "单词"
+    },
+    {
+      "id": 178,
+      "english": "his",
+      "phonetic": "/hɪz/",
+      "chinese": "他的",
+      "type": "单词"
+    },
+    {
+      "id": 179,
+      "english": "her",
+      "phonetic": "/hɜː(r)/",
+      "chinese": "她的",
+      "type": "单词"
+    },
+    {
+      "id": 180,
+      "english": "can",
+      "phonetic": "/kən, kæn/",
+      "chinese": "可以；能够",
+      "type": "单词"
+    },
+    {
+      "id": 181,
+      "english": "like",
+      "phonetic": "/laɪk/",
+      "chinese": "喜欢",
+      "type": "单词"
+    },
+    {
+      "id": 182,
+      "english": "have",
+      "phonetic": "/hæv/",
+      "chinese": "有",
+      "type": "单词"
+    },
+    {
+      "id": 183,
+      "english": "go",
+      "phonetic": "/ɡəʊ/",
+      "chinese": "去；走",
+      "type": "单词"
+    },
+    {
+      "id": 184,
+      "english": "come",
+      "phonetic": "/kʌm/",
+      "chinese": "来",
+      "type": "单词"
+    },
+    {
+      "id": 185,
+      "english": "help",
+      "phonetic": "/help/",
+      "chinese": "帮助",
+      "type": "单词"
+    },
+    {
+      "id": 186,
+      "english": "share",
+      "phonetic": "/ʃeə(r)/",
+      "chinese": "分享",
+      "type": "单词"
+    },
+    {
+      "id": 187,
+      "english": "smile",
+      "phonetic": "/smaɪl/",
+      "chinese": "微笑；笑",
+      "type": "单词"
+    },
+    {
+      "id": 188,
+      "english": "listen",
+      "phonetic": "/ˈlɪsn/",
+      "chinese": "听；倾听",
+      "type": "单词"
+    },
+    {
+      "id": 189,
+      "english": "say",
+      "phonetic": "/seɪ/",
+      "chinese": "说；讲",
+      "type": "单词"
+    },
+    {
+      "id": 190,
+      "english": "sing",
+      "phonetic": "/sɪŋ/",
+      "chinese": "唱（歌）",
+      "type": "单词"
+    },
+    {
+      "id": 191,
+      "english": "dance",
+      "phonetic": "/dɑːns/",
+      "chinese": "跳舞",
+      "type": "单词"
+    },
+    {
+      "id": 192,
+      "english": "talk",
+      "phonetic": "/tɔːk/",
+      "chinese": "说话；谈话",
+      "type": "单词"
+    },
+    {
+      "id": 193,
+      "english": "see",
+      "phonetic": "/siː/",
+      "chinese": "看见",
+      "type": "单词"
+    },
+    {
+      "id": 194,
+      "english": "look",
+      "phonetic": "/lʊk/",
+      "chinese": "看",
+      "type": "单词"
+    },
+    {
+      "id": 195,
+      "english": "find",
+      "phonetic": "/faɪnd/",
+      "chinese": "找到；找回",
+      "type": "单词"
+    },
+    {
+      "id": 196,
+      "english": "learn",
+      "phonetic": "/lɜːn/",
+      "chinese": "学；学习",
+      "type": "单词"
+    },
+    {
+      "id": 197,
+      "english": "love",
+      "phonetic": "/lʌv/",
+      "chinese": "喜爱；爱",
+      "type": "单词"
+    },
+    {
+      "id": 198,
+      "english": "want",
+      "phonetic": "/wɒnt/",
+      "chinese": "想要",
+      "type": "单词"
+    },
+    {
+      "id": 199,
+      "english": "touch",
+      "phonetic": "/tʌtʃ/",
+      "chinese": "触摸；碰",
+      "type": "单词"
+    },
+    {
+      "id": 200,
+      "english": "smell",
+      "phonetic": "/smel/",
+      "chinese": "闻（气味）",
+      "type": "单词"
+    },
+    {
+      "id": 201,
+      "english": "taste",
+      "phonetic": "/teɪst/",
+      "chinese": "尝（味道）",
+      "type": "单词"
+    },
+    {
+      "id": 202,
+      "english": "hear",
+      "phonetic": "/hɪə(r)/",
+      "chinese": "听见；听到",
+      "type": "单词"
+    },
+    {
+      "id": 203,
+      "english": "put",
+      "phonetic": "/pʊt/",
+      "chinese": "放",
+      "type": "单词"
+    },
+    {
+      "id": 204,
+      "english": "open",
+      "phonetic": "/ˈəʊpən/",
+      "chinese": "打开",
+      "type": "单词"
+    },
+    {
+      "id": 205,
+      "english": "close",
+      "phonetic": "/kləʊz/",
+      "chinese": "关闭",
+      "type": "单词"
+    },
+    {
+      "id": 206,
+      "english": "stand",
+      "phonetic": "/stænd/",
+      "chinese": "站",
+      "type": "单词"
+    },
+    {
+      "id": 207,
+      "english": "sit",
+      "phonetic": "/sɪt/",
+      "chinese": "坐",
+      "type": "单词"
+    },
+    {
+      "id": 208,
+      "english": "clap",
+      "phonetic": "/klæp/",
+      "chinese": "拍（手）",
+      "type": "单词"
+    },
+    {
+      "id": 209,
+      "english": "nod",
+      "phonetic": "/nɒd/",
+      "chinese": "点头",
+      "type": "单词"
+    },
+    {
+      "id": 210,
+      "english": "today",
+      "phonetic": "/təˈdeɪ/",
+      "chinese": "今天",
+      "type": "单词"
+    },
+    {
+      "id": 211,
+      "english": "where",
+      "phonetic": "/weə(r)/",
+      "chinese": "在哪里；到哪里",
+      "type": "单词"
+    },
+    {
+      "id": 212,
+      "english": "who",
+      "phonetic": "/huː/",
+      "chinese": "谁",
+      "type": "单词"
+    },
+    {
+      "id": 213,
+      "english": "from",
+      "phonetic": "/frɒm/",
+      "chinese": "来自；从……来",
+      "type": "单词"
+    },
+    {
+      "id": 214,
+      "english": "about",
+      "phonetic": "/əˈbaʊt/",
+      "chinese": "大约；左右",
+      "type": "单词"
+    },
+    {
+      "id": 215,
+      "english": "very",
+      "phonetic": "/ˈveri/",
+      "chinese": "很；非常",
+      "type": "单词"
+    },
+    {
+      "id": 216,
+      "english": "too",
+      "phonetic": "/tuː/",
+      "chinese": "也；太",
+      "type": "单词"
+    },
+    {
+      "id": 217,
+      "english": "and",
+      "phonetic": "/ənd/",
+      "chinese": "和；与",
+      "type": "单词"
+    },
+    {
+      "id": 218,
+      "english": "or",
+      "phonetic": "/ɔː(r)/",
+      "chinese": "或；或者",
+      "type": "单词"
+    },
+    {
+      "id": 219,
+      "english": "much",
+      "phonetic": "/mʌtʃ/",
+      "chinese": "许多；大量",
+      "type": "单词"
+    },
+    {
+      "id": 220,
+      "english": "all",
+      "phonetic": "/ɔːl/",
+      "chinese": "所有；全部",
+      "type": "单词"
+    },
+    {
+      "id": 221,
+      "english": "some",
+      "phonetic": "/sʌm/",
+      "chinese": "一些；某些",
+      "type": "单词"
+    },
+    {
+      "id": 222,
+      "english": "these",
+      "phonetic": "/ðiːz/",
+      "chinese": "这些",
+      "type": "单词"
+    },
+    {
+      "id": 223,
+      "english": "those",
+      "phonetic": "/ðəʊz/",
+      "chinese": "那些",
+      "type": "单词"
+    },
+    {
+      "id": 224,
+      "english": "this",
+      "phonetic": "/ðɪs/",
+      "chinese": "这个",
+      "type": "单词"
+    },
+    {
+      "id": 225,
+      "english": "that",
+      "phonetic": "/ðæt/",
+      "chinese": "那个",
+      "type": "单词"
+    },
+    {
+      "id": 226,
+      "english": "China",
+      "phonetic": "/ˈtʃaɪnə/",
+      "chinese": "中国",
+      "type": "单词"
+    },
+    {
+      "id": 227,
+      "english": "UK",
+      "phonetic": "/ˌjuː ˈkeɪ/",
+      "chinese": "英国",
+      "type": "单词"
+    },
+    {
+      "id": 228,
+      "english": "Canada",
+      "phonetic": "/ˈkænədə/",
+      "chinese": "加拿大",
+      "type": "单词"
+    },
+    {
+      "id": 229,
+      "english": "USA",
+      "phonetic": "/ˌjuː es ˈeɪ/",
+      "chinese": "美国",
+      "type": "单词"
+    },
+    {
+      "id": 230,
+      "english": "English",
+      "phonetic": "/ˈɪŋɡlɪʃ/",
+      "chinese": "英语；英语的",
+      "type": "单词"
+    },
+    {
+      "id": 231,
+      "english": "Good morning",
+      "phonetic": "/ɡʊd ˈmɔːnɪŋ/",
+      "chinese": "早上好",
+      "type": "短语"
+    },
+    {
+      "id": 232,
+      "english": "Good afternoon",
+      "phonetic": "/ɡʊd ˌɑːftəˈnuːn/",
+      "chinese": "下午好",
+      "type": "短语"
+    },
+    {
+      "id": 233,
+      "english": "Good evening",
+      "phonetic": "/ɡʊd ˈiːvnɪŋ/",
+      "chinese": "晚上好",
+      "type": "短语"
+    },
+    {
+      "id": 234,
+      "english": "Thank you",
+      "phonetic": "/θæŋk juː/",
+      "chinese": "谢谢你",
+      "type": "短语"
+    },
+    {
+      "id": 235,
+      "english": "You're welcome",
+      "phonetic": "/jʊə(r) ˈwelkəm/",
+      "chinese": "不用谢",
+      "type": "短语"
+    },
+    {
+      "id": 236,
+      "english": "Excuse me",
+      "phonetic": "/ɪkˈskjuːz miː/",
+      "chinese": "打扰一下；对不起",
+      "type": "短语"
+    },
+    {
+      "id": 237,
+      "english": "Nice to meet you",
+      "phonetic": "/naɪs tuː miːt juː/",
+      "chinese": "很高兴见到你",
+      "type": "短语"
+    },
+    {
+      "id": 238,
+      "english": "See you",
+      "phonetic": "/siː juː/",
+      "chinese": "再见",
+      "type": "短语"
+    },
+    {
+      "id": 239,
+      "english": "Here you are",
+      "phonetic": "/hɪə(r) juː ɑː(r)/",
+      "chinese": "给你",
+      "type": "短语"
+    },
+    {
+      "id": 240,
+      "english": "Thank you very much",
+      "phonetic": "/θæŋk juː ˈveri mʌtʃ/",
+      "chinese": "非常感谢",
+      "type": "短语"
+    },
+    {
+      "id": 241,
+      "english": "in the morning",
+      "phonetic": "/ɪn ðə ˈmɔːnɪŋ/",
+      "chinese": "在早上",
+      "type": "词组"
+    },
+    {
+      "id": 242,
+      "english": "in the afternoon",
+      "phonetic": "/ɪn ði ˌɑːftəˈnuːn/",
+      "chinese": "在下午",
+      "type": "词组"
+    },
+    {
+      "id": 243,
+      "english": "go home",
+      "phonetic": "/ɡəʊ həʊm/",
+      "chinese": "回家",
+      "type": "词组"
+    },
+    {
+      "id": 244,
+      "english": "go to school",
+      "phonetic": "/ɡəʊ tuː skuːl/",
+      "chinese": "去上学",
+      "type": "词组"
+    },
+    {
+      "id": 245,
+      "english": "go to bed",
+      "phonetic": "/ɡəʊ tuː bed/",
+      "chinese": "上床睡觉",
+      "type": "词组"
+    },
+    {
+      "id": 246,
+      "english": "play football",
+      "phonetic": "/pleɪ ˈfʊtbɔːl/",
+      "chinese": "踢足球",
+      "type": "词组"
+    },
+    {
+      "id": 247,
+      "english": "play a game",
+      "phonetic": "/pleɪ ə ɡeɪm/",
+      "chinese": "玩游戏",
+      "type": "词组"
+    },
+    {
+      "id": 248,
+      "english": "make a cake",
+      "phonetic": "/meɪk ə keɪk/",
+      "chinese": "做蛋糕",
+      "type": "词组"
+    },
+    {
+      "id": 249,
+      "english": "take a look at",
+      "phonetic": "/teɪk ə lʊk æt/",
+      "chinese": "看一看",
+      "type": "词组"
+    },
+    {
+      "id": 250,
+      "english": "go out",
+      "phonetic": "/ɡəʊ aʊt/",
+      "chinese": "出去",
+      "type": "词组"
+    },
+    {
+      "id": 251,
+      "english": "welcome to",
+      "phonetic": "/ˈwelkəm tuː/",
+      "chinese": "欢迎到……",
+      "type": "词组"
+    },
+    {
+      "id": 252,
+      "english": "be from",
+      "phonetic": "/biː frɒm/",
+      "chinese": "来自",
+      "type": "词组"
+    },
+    {
+      "id": 253,
+      "english": "come from",
+      "phonetic": "/kʌm frɒm/",
+      "chinese": "来自",
+      "type": "词组"
+    },
+    {
+      "id": 254,
+      "english": "after you",
+      "phonetic": "/ˈɑːftə(r) juː/",
+      "chinese": "您先请",
+      "type": "词组"
+    },
+    {
+      "id": 255,
+      "english": "help yourself",
+      "phonetic": "/help jɔːˈself/",
+      "chinese": "请自便",
+      "type": "词组"
+    },
+    {
+      "id": 256,
+      "english": "how many",
+      "phonetic": "/haʊ ˈmeni/",
+      "chinese": "多少",
+      "type": "词组"
+    },
+    {
+      "id": 257,
+      "english": "how old",
+      "phonetic": "/haʊ əʊld/",
+      "chinese": "几岁",
+      "type": "词组"
+    },
+    {
+      "id": 258,
+      "english": "how about",
+      "phonetic": "/haʊ əˈbaʊt/",
+      "chinese": "……怎么样",
+      "type": "词组"
+    },
+    {
+      "id": 259,
+      "english": "look at",
+      "phonetic": "/lʊk æt/",
+      "chinese": "看；瞧",
+      "type": "词组"
+    },
+    {
+      "id": 260,
+      "english": "put on",
+      "phonetic": "/pʊt ɒn/",
+      "chinese": "穿上",
+      "type": "词组"
+    },
+    {
+      "id": 261,
+      "english": "take off",
+      "phonetic": "/teɪk ɒf/",
+      "chinese": "脱下",
+      "type": "词组"
+    },
+    {
+      "id": 262,
+      "english": "stand up",
+      "phonetic": "/stænd ʌp/",
+      "chinese": "起立",
+      "type": "词组"
+    },
+    {
+      "id": 263,
+      "english": "sit down",
+      "phonetic": "/sɪt daʊn/",
+      "chinese": "坐下",
+      "type": "词组"
+    },
+    {
+      "id": 264,
+      "english": "come here",
+      "phonetic": "/kʌm hɪə(r)/",
+      "chinese": "过来",
+      "type": "词组"
+    },
+    {
+      "id": 265,
+      "english": "go back",
+      "phonetic": "/ɡəʊ bæk/",
+      "chinese": "回去",
+      "type": "词组"
+    },
+    {
+      "id": 266,
+      "english": "put up your hand",
+      "phonetic": "/pʊt ʌp jɔː(r) hænd/",
+      "chinese": "举手",
+      "type": "词组"
+    },
+    {
+      "id": 267,
+      "english": "put down your hand",
+      "phonetic": "/pʊt daʊn jɔː(r) hænd/",
+      "chinese": "放下手",
+      "type": "词组"
+    },
+    {
+      "id": 268,
+      "english": "clap your hands",
+      "phonetic": "/klæp jɔː(r) hændz/",
+      "chinese": "拍手",
+      "type": "词组"
+    },
+    {
+      "id": 269,
+      "english": "nod your head",
+      "phonetic": "/nɒd jɔː(r) hed/",
+      "chinese": "点头",
+      "type": "词组"
+    },
+    {
+      "id": 270,
+      "english": "touch your ear",
+      "phonetic": "/tʌtʃ jɔː(r) ɪə(r)/",
+      "chinese": "摸你的耳朵",
+      "type": "词组"
+    },
+    {
+      "id": 271,
+      "english": "What's your name?",
+      "phonetic": "/wɒts jɔː(r) ˈneɪm/",
+      "chinese": "你叫什么名字？",
+      "type": "短句"
+    },
+    {
+      "id": 272,
+      "english": "My name is",
+      "phonetic": "/maɪ ˈneɪm ɪz/",
+      "chinese": "我叫……",
+      "type": "短句"
+    },
+    {
+      "id": 273,
+      "english": "How are you?",
+      "phonetic": "/haʊ ɑː(r) juː/",
+      "chinese": "你好吗？",
+      "type": "短句"
+    },
+    {
+      "id": 274,
+      "english": "I'm fine, thank you.",
+      "phonetic": "/aɪm faɪn θæŋk juː/",
+      "chinese": "我很好，谢谢你。",
+      "type": "短句"
+    },
+    {
+      "id": 275,
+      "english": "How old are you?",
+      "phonetic": "/haʊ əʊld ɑː(r) juː/",
+      "chinese": "你几岁了？",
+      "type": "短句"
+    },
+    {
+      "id": 276,
+      "english": "I'm nine years old.",
+      "phonetic": "/aɪm naɪn jɪəz əʊld/",
+      "chinese": "我九岁了。",
+      "type": "短句"
+    },
+    {
+      "id": 277,
+      "english": "What color is it?",
+      "phonetic": "/wɒt ˈkʌlə(r) ɪz ɪt/",
+      "chinese": "它是什么颜色的？",
+      "type": "短句"
+    },
+    {
+      "id": 278,
+      "english": "It's red.",
+      "phonetic": "/ɪts red/",
+      "chinese": "它是红色的。",
+      "type": "短句"
+    },
+    {
+      "id": 279,
+      "english": "Where are you from?",
+      "phonetic": "/weə(r) ɑː(r) juː frɒm/",
+      "chinese": "你来自哪里？",
+      "type": "短句"
+    },
+    {
+      "id": 280,
+      "english": "I'm from China.",
+      "phonetic": "/aɪm frɒm ˈtʃaɪnə/",
+      "chinese": "我来自中国。",
+      "type": "短句"
+    },
+    {
+      "id": 281,
+      "english": "Who's this?",
+      "phonetic": "/huːz ðɪs/",
+      "chinese": "这是谁？",
+      "type": "短句"
+    },
+    {
+      "id": 282,
+      "english": "This is my sister.",
+      "phonetic": "/ðɪs ɪz maɪ ˈsɪstə(r)/",
+      "chinese": "这是我的姐妹。",
+      "type": "短句"
+    },
+    {
+      "id": 283,
+      "english": "What's this?",
+      "phonetic": "/wɒts ðɪs/",
+      "chinese": "这是什么？",
+      "type": "短句"
+    },
+    {
+      "id": 284,
+      "english": "It's a pencil.",
+      "phonetic": "/ɪts ə ˈpensl/",
+      "chinese": "它是一支铅笔。",
+      "type": "短句"
+    },
+    {
+      "id": 285,
+      "english": "Is this your book?",
+      "phonetic": "/ɪz ðɪs jɔː(r) bʊk/",
+      "chinese": "这是你的书吗？",
+      "type": "短句"
+    },
+    {
+      "id": 286,
+      "english": "Yes, it is.",
+      "phonetic": "/jes ɪt ɪz/",
+      "chinese": "是的，它是。",
+      "type": "短句"
+    },
+    {
+      "id": 287,
+      "english": "No, it isn't.",
+      "phonetic": "/nəʊ ɪt ˈɪznt/",
+      "chinese": "不，它不是。",
+      "type": "短句"
+    },
+    {
+      "id": 288,
+      "english": "Do you like apples?",
+      "phonetic": "/duː juː laɪk ˈæplz/",
+      "chinese": "你喜欢苹果吗？",
+      "type": "短句"
+    },
+    {
+      "id": 289,
+      "english": "Yes, I do.",
+      "phonetic": "/jes aɪ duː/",
+      "chinese": "是的，我喜欢。",
+      "type": "短句"
+    },
+    {
+      "id": 290,
+      "english": "No, I don't.",
+      "phonetic": "/nəʊ aɪ dəʊnt/",
+      "chinese": "不，我不喜欢。",
+      "type": "短句"
+    },
+    {
+      "id": 291,
+      "english": "What do you want?",
+      "phonetic": "/wɒt duː juː wɒnt/",
+      "chinese": "你想要什么？",
+      "type": "短句"
+    },
+    {
+      "id": 292,
+      "english": "I want some milk.",
+      "phonetic": "/aɪ wɒnt sʌm mɪlk/",
+      "chinese": "我想要一些牛奶。",
+      "type": "短句"
+    },
+    {
+      "id": 293,
+      "english": "Would you like some juice?",
+      "phonetic": "/wʊd juː laɪk sʌm dʒuːs/",
+      "chinese": "你想要一些果汁吗？",
+      "type": "短句"
+    },
+    {
+      "id": 294,
+      "english": "Yes, please.",
+      "phonetic": "/jes pliːz/",
+      "chinese": "好的，请给我。",
+      "type": "短句"
+    },
+    {
+      "id": 295,
+      "english": "No, thank you.",
+      "phonetic": "/nəʊ θæŋk juː/",
+      "chinese": "不用了，谢谢你。",
+      "type": "短句"
+    },
+    {
+      "id": 296,
+      "english": "Let's go to school.",
+      "phonetic": "/lets ɡəʊ tuː skuːl/",
+      "chinese": "让我们一起去学校吧。",
+      "type": "短句"
+    },
+    {
+      "id": 297,
+      "english": "Can you see the bird?",
+      "phonetic": "/kæn juː siː ðə bɜːd/",
+      "chinese": "你能看见那只鸟吗？",
+      "type": "短句"
+    },
+    {
+      "id": 298,
+      "english": "Yes, I can.",
+      "phonetic": "/jes aɪ kæn/",
+      "chinese": "是的，我能。",
+      "type": "短句"
+    },
+    {
+      "id": 299,
+      "english": "No, I can't.",
+      "phonetic": "/nəʊ aɪ kɑːnt/",
+      "chinese": "不，我不能。",
+      "type": "短句"
+    },
+    {
+      "id": 300,
+      "english": "How many rabbits can you see?",
+      "phonetic": "/haʊ ˈmeni ˈræbɪts kæn juː siː/",
+      "chinese": "你能看见多少只兔子？",
+      "type": "短句"
+    },
+    {
+      "id": 301,
+      "english": "I can see twelve.",
+      "phonetic": "/aɪ kæn siː twelv/",
+      "chinese": "我能看见十二只。",
+      "type": "短句"
+    },
+    {
+      "id": 302,
+      "english": "These are lions.",
+      "phonetic": "/ðiːz ɑː(r) ˈlaɪənz/",
+      "chinese": "这些是狮子。",
+      "type": "短句"
+    },
+    {
+      "id": 303,
+      "english": "Those are elephants.",
+      "phonetic": "/ðəʊz ɑː(r) ˈelɪfənts/",
+      "chinese": "那些是大象。",
+      "type": "短句"
+    },
+    {
+      "id": 304,
+      "english": "The monkey is cute.",
+      "phonetic": "/ðə ˈmʌŋki ɪz kjuːt/",
+      "chinese": "这只猴子很可爱。",
+      "type": "短句"
+    },
+    {
+      "id": 305,
+      "english": "I love my family.",
+      "phonetic": "/aɪ lʌv maɪ ˈfæməli/",
+      "chinese": "我爱我的家庭。",
+      "type": "短句"
+    }
+  ]
+}

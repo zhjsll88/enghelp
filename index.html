@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="berry">
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="berry">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+
+    <title>小莓英语 · 英语音标与单词默写练习</title>
+
+    <!-- ===== 页面内容描述 ===== -->
+    <meta name="description"
+          content="小莓英语是一款轻量的英语学习小工具：48 个国际音标知识卡随点随读，按小学、初中、高中、四级、六级分级的词库随机出题，空格分词自动判分，答对放烟花，答错自动收进错题集，还能一键导出 txt 复习。"/>
+    <meta name="keywords"
+          content="英语单词默写,单词听写,单词填空练习,48个国际音标,音标学习,音标发音,小学英语单词,初中英语单词,高中英语单词,四级词汇,六级词汇,成人英语,背单词工具,在线英语练习,错题集,英语学习"/>
+    <meta name="author" content="小莓英语"/>
+    <meta name="application-name" content="小莓英语"/>
+    <meta name="subject" content="英语音标与单词默写练习"/>
+    <meta name="classification" content="教育 / 语言学习 / 英语"/>
+
+    <!-- ===== 收录与抓取 ===== -->
+    <meta name="robots" content="index, follow"/>
+    <meta name="googlebot" content="index, follow"/>
+    <meta name="referrer" content="strict-origin-when-cross-origin"/>
+
+    <!-- ===== 配色与渲染 ===== -->
+    <meta name="theme-color" content="#FF2E4D"/>
+    <meta name="color-scheme" content="light"/>
+    <meta name="msapplication-TileColor" content="#FF2E4D"/>
+    <meta name="msapplication-navbutton-color" content="#FF2E4D"/>
+
+    <!-- ===== 移动端与「添加到主屏」 ===== -->
+    <meta name="mobile-web-app-capable" content="yes"/>
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <meta name="apple-mobile-web-app-status-bar-style" content="default"/>
+    <meta name="apple-mobile-web-app-title" content="小莓笔记"/>
+    <meta name="format-detection" content="telephone=no, email=no, address=no"/>
+
+    <!-- ===== 社交分享 ===== -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:site_name" content="小莓英语"/>
+    <meta property="og:title" content="小莓英语 · 英语音标与单词默写练习"/>
+    <meta property="og:description"
+          content="48 个国际音标知识卡 + 分级词库单词默写：自动判分、语音朗读、正确率统计、错题集导出，打开就能练。"/>
+    <meta property="og:locale" content="zh_CN"/>
+    <meta name="twitter:card" content="summary"/>
+    <meta name="twitter:title" content="小莓英语 · 英语音标与单词默写练习"/>
+    <meta name="twitter:description"
+          content="音标卡片随点随读，单词默写自动判分，答错自动进错题集。"/>
+    <link rel="stylesheet"
+          href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap"/>
+    <link rel="stylesheet" href="classs/class.css"/>
+</head>
+<body>
+
+<!-- ===== TOP：工具栏 ===== -->
+<header class="top">
+    <!-- 保留：Logo -->
+    <div class="brand">
+        <div class="brand-mark">莓</div>
+        <div>
+            <div class="brand-name">小莓英语</div>
+            <div class="brand-tip">MY LITTLE BOARD</div>
+        </div>
+    </div>
+
+    <!-- 右侧：设置（内容暂空） + 主题色选择 -->
+    <div class="top-actions">
+
+        <!-- 打赏：爱心 + 星芒（矢量，任意倍率下无损） -->
+        <button class="icon-btn" id="tipBtn" type="button" aria-label="打赏" title="打赏">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <defs>
+                    <linearGradient id="tipGrad" x1="4" y1="4" x2="20" y2="21" gradientUnits="userSpaceOnUse">
+                        <stop offset="0" stop-color="var(--accent-l)"/>
+                        <stop offset="1" stop-color="var(--accent-d)"/>
+                    </linearGradient>
+                </defs>
+                <!-- 爱心主体（略微内缩，给右上星芒留位置） -->
+                <g transform="translate(11.4 12.4) scale(.86) translate(-11.4 -12.4)">
+                    <path d="M12 20.7 3.9 12.6C1.9 10.6 2 7.4 4 5.6c2-1.8 5.05-1.7 6.9.2l1.1 1.1 1.1-1.1c1.85-1.9 4.9-2 6.9-.2 2 1.8 2.1 5 .1 7z"
+                          fill="url(#tipGrad)"/>
+                    <!-- 左上高光，让爱心更立体 -->
+                    <path d="M7.5 8.2c.66-.66 1.72-.68 2.34-.04l.46.46-2.3 2.3-.46-.46c-.64-.64-.66-1.68-.04-2.26z"
+                          fill="#FFFFFF" opacity=".5"/>
+                </g>
+                <!-- 右上四角星芒，表达「打赏 / 赞赏」 -->
+                <path d="M19.9 1.5c.34 2.3 1.16 3.12 3.46 3.46-2.3.34-3.12 1.16-3.46 3.46-.34-2.3-1.16-3.12-3.46-3.46 2.3-.34 3.12-1.16 3.46-3.46z"
+                      fill="url(#tipGrad)"/>
+            </svg>
+        </button>
+
+        <!-- 设置：齿轮（矢量，任意倍率下无损） -->
+        <button class="icon-btn" type="button" aria-label="设置" title="设置">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <defs>
+                    <linearGradient id="gearGrad" x1="3" y1="2" x2="21" y2="22" gradientUnits="userSpaceOnUse">
+                        <stop offset="0" stop-color="var(--accent-l)"/>
+                        <stop offset="1" stop-color="var(--accent-d)"/>
+                    </linearGradient>
+                </defs>
+                <!-- 8 枚齿 -->
+                <g fill="url(#gearGrad)" transform="translate(12 12)">
+                    <rect x="-1.35" y="-10.6" width="2.7" height="4.1" rx="1.35"/>
+                    <rect x="-1.35" y="-10.6" width="2.7" height="4.1" rx="1.35" transform="rotate(45)"/>
+                    <rect x="-1.35" y="-10.6" width="2.7" height="4.1" rx="1.35" transform="rotate(90)"/>
+                    <rect x="-1.35" y="-10.6" width="2.7" height="4.1" rx="1.35" transform="rotate(135)"/>
+                    <rect x="-1.35" y="-10.6" width="2.7" height="4.1" rx="1.35" transform="rotate(180)"/>
+                    <rect x="-1.35" y="-10.6" width="2.7" height="4.1" rx="1.35" transform="rotate(225)"/>
+                    <rect x="-1.35" y="-10.6" width="2.7" height="4.1" rx="1.35" transform="rotate(270)"/>
+                    <rect x="-1.35" y="-10.6" width="2.7" height="4.1" rx="1.35" transform="rotate(315)"/>
+                </g>
+                <!-- 齿盘 -->
+                <circle cx="12" cy="12" r="7.5" fill="#fff" stroke="url(#gearGrad)" stroke-width="1.9"/>
+                <!-- 中孔 -->
+                <circle cx="12" cy="12" r="2.5" fill="none" stroke="url(#gearGrad)" stroke-width="1.9"/>
+            </svg>
+        </button>
+
+        <!-- 主题色：六色色轮 -->
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换主题配色" title="切换主题配色"
+                aria-expanded="false" aria-controls="themePop">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <g stroke="#fff" stroke-width="0.75" stroke-linejoin="round">
+                    <path d="M12 12 L12 3.4 A8.6 8.6 0 0 1 19.45 7.7 Z" fill="#FF2E4D"/>
+                    <path d="M12 12 L19.45 7.7 A8.6 8.6 0 0 1 19.45 16.3 Z" fill="#EE6C8E"/>
+                    <path d="M12 12 L19.45 16.3 A8.6 8.6 0 0 1 12 20.6 Z" fill="#9B7BD4"/>
+                    <path d="M12 12 L12 20.6 A8.6 8.6 0 0 1 4.55 16.3 Z" fill="#F58463"/>
+                    <path d="M12 12 L4.55 16.3 A8.6 8.6 0 0 1 4.55 7.7 Z" fill="#6FA887"/>
+                    <path d="M12 12 L4.55 7.7 A8.6 8.6 0 0 1 12 3.4 Z" fill="#5F9BC4"/>
+                </g>
+                <circle cx="12" cy="12" r="2.3" fill="#fff"/>
+            </svg>
+        </button>
+
+        <!-- 主题浮层 -->
+        <div class="theme-pop" id="themePop" hidden role="dialog" aria-label="主题配色">
+            <div class="pop-head"><b>主题配色</b><span>6 款</span></div>
+            <div class="pop-grid">
+                <button class="swatch active" data-theme="berry" type="button">
+                    <span class="sw-name">莓果红 <em>✓</em></span>
+                    <span class="sw-dots">
+            <i style="background:#FF2E4D"></i><i style="background:#FFE3E8"></i><i style="background:#FFF8F6"></i>
+          </span>
+                </button>
+                <button class="swatch" data-theme="sakura" type="button">
+                    <span class="sw-name">樱花粉 <em>✓</em></span>
+                    <span class="sw-dots">
+            <i style="background:#EE6C8E"></i><i style="background:#FFE3EC"></i><i style="background:#FFF8FA"></i>
+          </span>
+                </button>
+                <button class="swatch" data-theme="lavender" type="button">
+                    <span class="sw-name">薰衣草紫 <em>✓</em></span>
+                    <span class="sw-dots">
+            <i style="background:#9B7BD4"></i><i style="background:#E9E1FF"></i><i style="background:#FAF8FF"></i>
+          </span>
+                </button>
+                <button class="swatch" data-theme="peach" type="button">
+                    <span class="sw-name">蜜桃橘 <em>✓</em></span>
+                    <span class="sw-dots">
+            <i style="background:#F58463"></i><i style="background:#FFE6D6"></i><i style="background:#FFF9F5"></i>
+          </span>
+                </button>
+                <button class="swatch" data-theme="matcha" type="button">
+                    <span class="sw-name">抹茶绿 <em>✓</em></span>
+                    <span class="sw-dots">
+            <i style="background:#6FA887"></i><i style="background:#DDF0E3"></i><i style="background:#F8FCF9"></i>
+          </span>
+                </button>
+                <button class="swatch" data-theme="seablue" type="button">
+                    <span class="sw-name">海盐蓝 <em>✓</em></span>
+                    <span class="sw-dots">
+            <i style="background:#5F9BC4"></i><i style="background:#DDEEF9"></i><i style="background:#F7FBFE"></i>
+          </span>
+                </button>
+            </div>
+        </div>
+
+    </div>
+</header>
+
+<!-- ===== MAIN ===== -->
+<div class="main">
+
+    <!-- --- 左 1：窄栏 --- -->
+    <aside class="left">
+        <div class="left-inner">
+            <div class="tree">
+                <div class="tree-title">学 习 目 录</div>
+                <div class="tree-scroll">
+                    <a class="node active" id="rootNode" title="数据源：dict/ipa.json">
+          <span class="node-caret">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 3h7v7"/><path d="M21 3l-9 9"/>
+              <path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/>
+            </svg>
+          </span>
+                        <span class="node-text">48个国际音标</span>
+                        <span class="node-count" id="rootCount">48</span>
+                        <span class="node-go">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 5l7 7-7 7"/>
+            </svg>
+          </span>
+                    </a>
+                    <a class="node leaf-root" href="#" data-leaf="成人英语" title="数据源：dict/adult.json">
+          <span class="node-caret">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 3h7v7"/><path d="M21 3l-9 9"/>
+              <path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/>
+            </svg>
+          </span>
+                        <span class="node-text">成人英语</span>
+                        <span class="node-count" id="adultCount"></span>
+                        <span class="node-go">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 5l7 7-7 7"/>
+            </svg>
+          </span>
+                    </a>
+                    <button class="node node-parent" type="button" data-branch="br-en"
+                            aria-expanded="true" aria-controls="br-en">
+                        <span class="node-caret">
+                            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                 stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </span>
+                        <span class="node-text">基础英语</span>
+                        <span class="node-count">10</span>
+                    </button>
+                    <div class="branch" id="br-en" data-open="true">
+                        <div class="branch-inner">
+
+                            <!-- 小学英语 -->
+                            <button class="node node-parent lv2" type="button" data-branch="br-en-pri"
+                                    aria-expanded="true" aria-controls="br-en-pri">
+                                <span class="node-caret">
+                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                         stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M9 5l7 7-7 7"/>
+                                    </svg>
+                                </span>
+                                <span class="node-text">小学英语</span>
+
+                            </button>
+                            <div class="branch" id="br-en-pri" data-open="true">
+                                <div class="branch-inner">
+                                    <a class="node lv3" href="#" data-leaf="三年级">三年级</a>
+                                    <a class="node lv3" href="#" data-leaf="四年级">四年级</a>
+                                    <a class="node lv3" href="#" data-leaf="五年级">五年级</a>
+                                    <a class="node lv3" href="#" data-leaf="六年级">六年级</a>
+                                </div>
+                            </div>
+
+                            <!-- 初中英语 -->
+                            <button class="node node-parent lv2" type="button" data-branch="br-en-jun"
+                                    aria-expanded="false" aria-controls="br-en-jun">
+                                <span class="node-caret">
+                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                         stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M9 5l7 7-7 7"/>
+                                    </svg>
+                                </span>
+                                <span class="node-text">初中英语</span>
+
+                            </button>
+                            <div class="branch" id="br-en-jun" data-open="false">
+                                <div class="branch-inner">
+                                    <a class="node lv3" href="#" data-leaf="初一">初一</a>
+                                    <a class="node lv3" href="#" data-leaf="初二">初二</a>
+                                    <a class="node lv3" href="#" data-leaf="初三">初三</a>
+                                </div>
+                            </div>
+
+                            <!-- 高中英语 -->
+                            <button class="node node-parent lv2" type="button" data-branch="br-en-sen"
+                                    aria-expanded="false" aria-controls="br-en-sen">
+                                <span class="node-caret">
+                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                         stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M9 5l7 7-7 7"/>
+                                    </svg>
+                                </span>
+                                <span class="node-text">高中英语</span>
+
+                            </button>
+                            <div class="branch" id="br-en-sen" data-open="false">
+                                <div class="branch-inner">
+                                    <a class="node lv3" href="#" data-leaf="高一">高一</a>
+                                    <a class="node lv3" href="#" data-leaf="高二">高二</a>
+                                    <a class="node lv3" href="#" data-leaf="高三">高三</a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- 父亲节点 3：进阶英语 -->
+                    <button class="node node-parent" type="button" data-branch="br-adv"
+                            aria-expanded="true" aria-controls="br-adv">
+                        <span class="node-caret">
+                            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                 stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </span>
+                        <span class="node-text">进阶英语</span>
+                        <span class="node-count">2</span>
+                    </button>
+
+                    <div class="branch" id="br-adv" data-open="true">
+                        <div class="branch-inner">
+                            <a class="node lv2-leaf" href="#" data-leaf="四级">四级</a>
+                            <a class="node lv2-leaf" href="#" data-leaf="六级">六级</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- 折叠 / 展开把手 -->
+    <button class="toggle" id="toggleBtn" type="button" aria-label="收起左1" title="收起左1">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 5l7 7-7 7"/>
+        </svg>
+    </button>
+
+    <!-- --- 右 1：重要区域（知识卡） --- -->
+    <main class="right">
+        <div class="board-shell">
+            <!-- 右11：原有的知识卡 / 单词卡 / 进度条都放在这一块 -->
+            <div class="board-left">
+                <!-- 右11 右上角：错题集图标 + 这份 json 的答题正确率 -->
+                <div class="acc-wrap" id="accWrap">
+                    <button class="mistake-btn" id="mistakeBtn" type="button" title="错题集" aria-label="错题集">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M7 3.5h9.5A1.5 1.5 0 0 1 18 5v14a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.5 19V5A1.5 1.5 0 0 1 7 3.5z"/>
+                            <path d="M8.4 3.5v17"/>
+                            <path d="M11.3 9.3l3.6 3.6M14.9 9.3l-3.6 3.6"/>
+                        </svg>
+                    </button>
+                    <div class="acc-badge" id="accBox" aria-live="polite">正确率 0%</div>
+                </div>
+
+                <!-- 加载进度条：显示在右11 的正中心 -->
+                <div class="loadbar" id="loadbar" aria-hidden="true">
+                    <div class="loadbar-track"><i class="loadbar-fill" id="loadbarFill"></i></div>
+                    <span class="loadbar-text" id="loadbarText">0%</span>
+                </div>
+
+                <!-- 右11 中心：随机抽到的单词卡 -->
+                <div class="word-card" id="wordCard" aria-live="polite">
+                    <img class="wc-img" id="wcImg" alt="">
+                    <div class="wc-zh" id="wcZh"></div>
+                    <div class="wc-ph" id="wcPh"></div>
+                    <div class="wc-blanks" id="wcBlanks"></div>
+                </div>
+
+                <div class="board" id="boardScroller">
+                    <div class="board-head">
+                        <h1>知识卡</h1>
+                        <span class="src-chip">数据源：国际音标</span>
+                    </div>
+
+                    <div id="board">
+                        <div class="board-loading">正在读取 dict/ipa.json …</div>
+                    </div>
+                </div>
+
+                <!-- 纵向滚动条（自定义，跟随滚动位置） -->
+                <div class="vbar" id="vbar" aria-hidden="true">
+                    <i id="vthumb"></i>
+                </div>
+            </div>
+
+            <!-- 右12：26 个字母键，按物理键盘的样子排 -->
+            <div class="keypad" id="keypad" aria-label="字母键盘"></div>
+        </div>
+    </main>
+</div>
+
+<!-- ===== 打赏弹层 ===== -->
+<div class="mask" id="tipMask" hidden>
+    <div class="modal modal-tip" role="dialog" aria-modal="true" aria-labelledby="tipTitle">
+        <button class="modal-x" id="tipClose" type="button" aria-label="关闭">✕</button>
+
+        <div class="modal-head">
+            <span class="kicker">THANK YOU</span>
+            <h2 id="tipTitle">打赏支持</h2>
+            <p>如果这个小工具帮到了你，欢迎请我喝一杯奶茶，你的心意是它继续变好的动力。</p>
+        </div>
+
+        <!-- 收款码：图片放在 assets 下，换图时替换同名文件即可 -->
+
+        <div class="qr-card">
+            <div class="qr-pair">
+
+                <div class="qr-item">
+                    <img class="qr-img" src="./assets/qrcode.jpg" alt="微信收款二维码">
+                    <div class="qr-fallback">
+                        <div>
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <rect x="3.2" y="3.2" width="6.6" height="6.6" rx="1.6" stroke="currentColor"
+                                      stroke-width="1.7"/>
+                                <rect x="14.2" y="3.2" width="6.6" height="6.6" rx="1.6" stroke="currentColor"
+                                      stroke-width="1.7"/>
+                                <rect x="3.2" y="14.2" width="6.6" height="6.6" rx="1.6" stroke="currentColor"
+                                      stroke-width="1.7"/>
+                                <path d="M14.4 14.4h2.6v2.6h-2.6zM18.4 18.4h2.4v2.4h-2.4z" fill="currentColor"
+                                      opacity=".7"/>
+                            </svg>
+                            <div>微信码未放好<br>qrcode.jpg</div>
+                        </div>
+                    </div>
+                    <p class="qr-cap">微信</p>
+                </div>
+            </div>
+            <p class="qr-note">扫码打赏 · 金额随意，心意最重要</p>
+        </div>
+    </div>
+</div>
+
+<!-- ===== 错题集弹层 ===== -->
+<div class="mask" id="mistakeMask" hidden>
+    <div class="modal modal-mistake" role="dialog" aria-modal="true" aria-labelledby="mistakeTitle">
+        <button class="modal-x" id="mistakeClose" type="button" aria-label="关闭">✕</button>
+
+        <div class="modal-head">
+            <span class="kicker">MISTAKES</span>
+            <h2 id="mistakeTitle">错题集</h2>
+            <p>这里收着你答错过的单词，改正之后再练一遍就记住了。</p>
+        </div>
+
+        <div class="mistake-table-wrap">
+            <table class="mistake-table">
+                <thead>
+                    <tr><th>序号</th><th>错误单词</th><th>正确单词</th></tr>
+                </thead>
+                <tbody id="mistakeBody"></tbody>
+            </table>
+            <p class="mistake-empty" id="mistakeEmpty">还没有错题，继续保持。</p>
+        </div>
+
+        <div class="mistake-foot">
+            <button class="mistake-download" id="mistakeDownload" type="button">下载错题集</button>
+        </div>
+    </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="jss/bjs.js"></script>
+</body>
+</html>
