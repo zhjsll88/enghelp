@@ -1,7 +1,5 @@
 <!DOCTYPE html>
 <html lang="zh-CN" data-theme="berry">
-<!DOCTYPE html>
-<html lang="zh-CN" data-theme="berry">
 <head>
     <meta charset="UTF-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -23,7 +21,7 @@
     <meta name="robots" content="index, follow"/>
     <meta name="googlebot" content="index, follow"/>
     <meta name="referrer" content="strict-origin-when-cross-origin"/>
-    <meta name="applicable-device" content="pc,mobile">
+
     <!-- ===== 配色与渲染 ===== -->
     <meta name="theme-color" content="#FF2E4D"/>
     <meta name="color-scheme" content="light"/>
@@ -65,8 +63,22 @@
         </div>
     </div>
 
-    <!-- 右侧：设置（内容暂空） + 主题色选择 -->
+    <!-- 右侧：站长统计 + 打赏 + 设置 + 主题色 -->
     <div class="top-actions">
+
+        <!-- 站点访问量：hits.sh 徽章（保留了原链接与统计地址） -->
+        <a class="stat-link" id="siteStat"
+           href="https://hits.sh/zhjsll88.github.io/enghelp/"
+           target="_blank" rel="noopener noreferrer"
+           title="站长统计 · 查看站点访问数据" aria-label="站长统计">
+            <span class="stat-dot" aria-hidden="true"></span>
+            <img src="https://hits.sh/zhjsll88.github.io/enghelp.svg?label=%E7%AB%99%E9%95%BF%E7%BB%9F%E8%AE%A1&amp;extraCount=37821"
+                 alt="Hits" width="104" height="20"
+                 onerror="this.closest('.stat-link').classList.add('is-failed');"/>
+            <span class="stat-fallback" aria-hidden="true">站长统计</span>
+        </a>
+
+        <span class="top-sep" aria-hidden="true"></span>
 
         <!-- 打赏：爱心 + 星芒（矢量，任意倍率下无损） -->
         <button class="icon-btn" id="tipBtn" type="button" aria-label="打赏" title="打赏">
@@ -92,7 +104,7 @@
         </button>
 
         <!-- 设置：齿轮（矢量，任意倍率下无损） -->
-        <button class="icon-btn" type="button" aria-label="设置" title="设置">
+        <button class="icon-btn settings-btn" type="button" aria-label="设置" title="设置">
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <defs>
                     <linearGradient id="gearGrad" x1="3" y1="2" x2="21" y2="22" gradientUnits="userSpaceOnUse">
@@ -405,7 +417,7 @@
             <div class="qr-pair">
 
                 <div class="qr-item">
-                    <img class="qr-img" src="./assets/qrcode.jpg" alt="微信收款二维码">
+                    <img class="qr-img" src="assets/qrcode.jpg" alt="微信收款二维码">
                     <div class="qr-fallback">
                         <div>
                             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -443,7 +455,11 @@
         <div class="mistake-table-wrap">
             <table class="mistake-table">
                 <thead>
-                    <tr><th>序号</th><th>错误单词</th><th>正确单词</th></tr>
+                <tr>
+                    <th>序号</th>
+                    <th>错误单词</th>
+                    <th>正确单词</th>
+                </tr>
                 </thead>
                 <tbody id="mistakeBody"></tbody>
             </table>
